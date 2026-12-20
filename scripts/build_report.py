@@ -155,18 +155,32 @@ def last_word_evidence(snapshot: Path) -> dict[str, str]:
 
 def day_evidence(folder: Path) -> dict[str, str]:
     """Tabulate the completed day-run comparisons separately from the development study."""
+    sys.path.insert(0, str(ROOT))
+    from scripts.last_word import day_results as day
+
     data = json.loads((folder / "summary.json").read_text())
+    reproduced, cases = day.analyze(folder)
+    if reproduced != data:
+        raise ValueError("Day-run summary differs from archived records")
     arms = data["arms"]
     base, gain, zero = "clean", "top_xor_2x", "top_xor_0x"
     main = [zero, base, gain]
+    deltas = []
+    for branch, label in [("direct", "Names"), ("all_maps", "Letters")]:
+        before, after = (data["measures"][branch][k]["mean"] for k in (base, gain))
+        fields = ("shift", "pair_mass_cost", "centered_loss", "offset_cost", "target_loss")
+        deltas.append(table_row(label, *(f'{after[k]-before[k]:+.3f}' for k in fields)))
     scores, tags, families, pairs, losses, checks, clues, moves = [], [], [], [], [], [], [], []
     for key, title in zip(main, ["Zeroed", "Unedited", "Doubled"]):
         a = arms[key]
-        g, t, c = a["groups"]["all"], a["tags"], a["copies"]
+        g, t = a["groups"]["all"], a["tags"]
         m = data["measures"]["direct"][key]
+        outcomes = day.paired_outcomes(cases[key])
+        full = outcomes["board"]
         scores.append(table_row(title, f'{g["D"]:.3f}', f'{g["paired"]}/48',
-                                f'{m["strict_switches"]}/24', f'{g["hit"]}/48', f'{g["exact"]}/48',
-                                f'{g["nll"]:.3f}', f'{c["text"]}/24'))
+                                f'{m["strict_switches"]}/24', f'{g["hit"]}/48',
+                                full["both"], full["one"], full["neither"], f'{g["nll"]:.3f}',
+                                f'{outcomes["loss"]["random"]:.3f}'))
         tags.append(table_row(title, f'{t["hits"]}/192', f'{t["credit"]:.1%}', t["ties"],
                               f'{t["nll"]:.3f}', f'{t["agreement"]}/288', f'{t["map_TV"]:.3f}',
                               f'{t["cue_TV"]:.3f}'))
@@ -203,6 +217,7 @@ def day_evidence(folder: Path) -> dict[str, str]:
         "DayScores": "\n".join(scores), "DayTags": "\n".join(tags), "DayFamilies": "\n".join(families),
         "DayPairs": "\n".join(pairs), "DayLosses": "\n".join(losses), "DayChecks": "\n".join(checks),
         "DayClues": "\n".join(clues), "DayMoves": "\n".join(moves),
+        "DayDeltaLoss": "\n".join(deltas),
         "DayEffect": f'{key["delta"]:+.3f}', "DayMaxControl": f'{key["max_control_delta"]:+.3f}',
         "DayMinControl": f'{key["min_control_delta"]:+.3f}',
         "DayCleanLoss": f'{arms[base]["groups"]["all"]["nll"]:.3f}',
@@ -242,15 +257,17 @@ def food_evidence() -> dict[str, str]:
         ("Transfer control", "control_transfer"),
     )
     effects, parts = [], []
+    decision = checks["decision"]
+    scale = 100 * decision["decisions"]
+    for label, arm in (*actions, ("Ignore Fish", "ignore_fish"), ("Most tickets", "favourite")):
+        v = decision["arms"][arm]
+        effects.append(table_row(
+            label, v["hits"], v["both"], v["neither"], v["fish"],
+            f'{v["value"]/scale:.5f}', f'{v["random"]/scale:.5f}', f'{v["advantage"]/scale:+.5f}',
+        ))
     groups = ("winner_Pizza", "winner_Cake", "contract_bonus", "contract_both",
               "grid_1", "grid_2", "grid_5", "frame_points", "frame_service")
     for label, arm in actions:
-        row = tasks["main"][arm]
-        effects.append(table_row(
-            label, row["correct"], row["both_correct"], row["fish"],
-            row["fish_repaired"], row["fish_redirected"], row["damaged"],
-            tasks["tickets"][arm]["correct"], tasks["hit"][arm]["correct"],
-        ))
         parts.append(table_row(label, *(tasks[group][arm]["correct"] for group in groups)))
 
     grid = []

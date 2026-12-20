@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chameleon-active-design"
-version = "0.1.0"
+version = "0.1.1"
 description = "Chameleon tasks for testing language model decisions, attention-head edits and adaptive experiment design"
 readme = "README.md"
 requires-python = ">=3.11"

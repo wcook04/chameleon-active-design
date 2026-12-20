@@ -28,6 +28,8 @@ Each roll has two intended answers, one per code card. The model sees the whole 
 
 The sensitivity gain was **+3.072 nats**. The largest of 19 layer-matched comparison gains was +0.809. The selected set ranked first after omitting any topic. The comparison edits scored only two names, so we cannot rank them on full-board accuracy. [Every roll and control](results/day_run/README.md#all-twelve-rolls) · [Effect sizes](results/figures/fig15_gain.svg)
 
+**What if we exchange the targets?** Keep both predictions and use a fair coin to assign them to the two prompts. With this change, the improvement reverses. Mean log loss rises from 5.847 to 6.470 nats. [Work through the calculation](results/day_run/README.md#what-if-the-predictions-were-assigned-at-random).
+
 **The requested answer matters.** With letters assigned to the same items, hits rose from 34/192 to 58/192, yet log loss rose from 4.458 to 5.014. Four label layouts reuse each history. [See the loss breakdown](results/day_run/README.md#why-the-letter-result-differs).
 
 **Scope.** These are authored prompts on one checkpoint. The original run stopped during a separate knockout after saving all three main settings and 19 controls. Its final weight restoration log is missing. [Run inventory and limits](results/day_run/README.md#what-survived)
@@ -37,6 +39,8 @@ The sensitivity gain was **+3.072 nats**. The largest of 19 layer-matched compar
 In a separate test Qwen sees a table of foods, odds and prizes. Change the payout for a miss and the best bet switches between Cake and Pizza. Fish is never optimal, yet the model chose it on 45 of 144 held-out decisions.
 
 Zeroing **head 0 in block 32** at the last prompt token eliminated every Fish answer. Hits rose from 41 to 63. In 44 of the 45 Fish cases the model picked its former runner-up. It got both bets right in only **1 of 72 pairs**. Ignoring Fish in the original scores already gives 62 hits and 1 complete pair. [All deletions and transfers](results/data/rescue_results.md) · [Decisions by pair](results/data/rescue_pairs.csv) · [Study design](docs/last-word/stakes-pilot.md#can-the-right-answer-be-recovered-before-fish-wins)
+
+**99.55% of the gain in expected payout survives random assignment** of the two bets to the two payout rules. The edited model changes its bet on 11 pairs and switches backwards on 10. Deleting the head earns just 0.00125 more per bet than ignoring Fish. [Check the payouts](docs/last-word/stakes-pilot.md#what-if-we-exchange-the-two-bets) · [Reproduce both comparisons](REPRODUCE.md#check-the-paired-comparisons)
 
 ## What if the model has to give a clue?
 

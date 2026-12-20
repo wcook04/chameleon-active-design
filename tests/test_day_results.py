@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from scripts.last_word.day_results import (
-    ARMS, BASE, BOOST, ZERO, DEFAULT, PARTIAL, analyze, controls, render_cases,
+    ARMS, BASE, BOOST, ZERO, DEFAULT, PARTIAL, analyze, controls, paired_outcomes, render_cases,
 )
 from scripts.last_word.run_v3_part_a import summarize_part_a
 
@@ -29,6 +29,24 @@ class DayEvidence(unittest.TestCase):
                          "b1ad0b355ca4e840850c2aeecbaa99f32d08364ecb5f63f81bf3aeb886e816f8")
         self.assertEqual(len(self.cases[PARTIAL]), 20)
         self.assertNotIn(PARTIAL, self.report["measures"]["direct"])
+
+    def test_both_sides_on_the_full_board(self):
+        for arm, counts in [(ZERO, (7, 11, 6)), (BASE, (12, 9, 3)), (BOOST, (15, 8, 1))]:
+            outcomes = paired_outcomes(self.cases[arm][::-1])
+            board = outcomes["board"]
+            self.assertEqual(tuple(board[k] for k in ("both", "one", "neither")), counts)
+            self.assertEqual(board["hits"], self.main[arm]["groups"]["all"]["hit"])
+            self.assertEqual(outcomes["rival"]["both"], 11 if arm == ZERO else 19)
+            scores = self.main[arm]["groups"]["all"]
+            self.assertAlmostEqual(outcomes["loss"]["advantage"], scores["D"])
+            self.assertAlmostEqual(outcomes["loss"]["random"], scores["nll"] + scores["D"]/2)
+        before, after = (paired_outcomes(self.cases[k])["loss"] for k in (BASE, BOOST))
+        self.assertAlmostEqual(after["random"] - before["random"], 0.6227873655)
+        rows = self.cases[BASE]
+        with self.assertRaisesRegex(ValueError, "incomplete"):
+            paired_outcomes(rows[1:])
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            paired_outcomes(rows + rows[:1])
 
     def test_all_competitors(self):
         from scripts.last_word.day_results import render_rivals

@@ -211,6 +211,38 @@ class ArchivedDecisions(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "score file"):
             replay.baseline(base)
 
+    def test_payout_exchange_on_held_out_grids(self):
+        patch = h.tc.load(replay.DATA / replay.PATCHES)
+        _, _, rows = replay.interventions(self.rows, self.scores, patch)
+        totals = replay.decision_values(rows[::-1])
+        self.assertEqual(totals["decisions"], 144)
+        self.assertTrue(totals["same_completions"])
+        self.assertEqual(sorted(totals["deletion_minus_mask"]), [-18, 18, 18])
+        for arm, expected in [
+            ("clean", (41, 0, 31, 33528, -1020)),
+            ("target_1", (63, 1, 10, 38862, -972)),
+            ("ignore_fish", (62, 1, 11, 38844, -1080)),
+            ("favourite", (72, 0, 0, 41040, 0)),
+        ]:
+            r = totals["arms"][arm]
+            fields = ("hits", "both", "neither", "value", "advantage")
+            self.assertEqual(tuple(r[k] for k in fields), expected)
+            self.assertEqual(r["regret"] + r["value"], 72 * (216 + 372))
+        edited = totals["arms"]["target_1"]
+        base = totals["arms"]["clean"]
+        self.assertEqual(edited["random"] - base["random"], 5310)
+        self.assertEqual(edited["advantage"] - base["advantage"], 48)
+        self.assertEqual((edited["positive"], edited["negative"], edited["unchanged"]),
+                         (1, 10, 61))
+        r = next(r for r in rows if h.diagnostic(r["key"]))
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            replay.decision_values(rows + [r])
+        with self.assertRaisesRegex(ValueError, "Missing"):
+            replay.decision_values([s for s in rows if s is not r])
+        r["key"] = {**r["key"], "hundredths": {**r["key"]["hundredths"], "Fish": 0}}
+        with self.assertRaisesRegex(ValueError, "Inconsistent"):
+            replay.decision_values(rows)
+
     def test_every_intervention_and_pair(self):
         patch = h.tc.load(replay.DATA / replay.PATCHES)
         sel, report, validation = replay.interventions(self.rows, self.scores, patch)

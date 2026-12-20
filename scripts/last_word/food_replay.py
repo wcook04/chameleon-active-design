@@ -329,6 +329,78 @@ def without_fish(arms):
     )
 
 
+def decision_values(validation):
+    """Rescore fixed top answers with and without exchanging the two contracts.
+
+    Amounts are summed in integer hundredths. Divide by 100 * decisions to
+    obtain expected payout, regret and the signed swap advantage per decision.
+    """
+    pairs = {}
+    for row in validation:
+        k = row["key"]
+        if not heads.diagnostic(k):
+            continue
+        key = k["grid"], k["table"], k["frame"], k["favourite"]
+        pair = pairs.setdefault(key, {})
+        require(k["contract"] not in pair, "Duplicate payout rule")
+        pair[k["contract"]] = row
+    require(len(pairs) == 72, "Wrong number of validation pairs")
+    results = {}
+    differences = []
+    same_completions = True
+    for pair in pairs.values():
+        require(set(pair) == {"both", "bonus"}, "Missing payout rule")
+        zero, three = pair["both"], pair["bonus"]
+        fav, other = zero["key"]["favourite"], zero["key"]["extra"]
+        q0, q3 = (r["key"]["hundredths"] for r in (zero, three))
+        require((zero["key"]["winner"], three["key"]["winner"]) == (fav, other),
+                "Unexpected optima")
+        tickets = {a: 54 if a == fav else 18 if a == other else 2 for a in q0}
+        require(len(q0) == 16 and q0.keys() == q3.keys(), "Incomplete payout table")
+        for a, t in tickets.items():
+            require(q0[a] == t * (7 if a == other else 4)
+                    and q3[a] - q0[a] == 3 * (100 - t), "Inconsistent payout")
+
+        def choices(row):
+            return {**{arm: v["top"] for arm, v in row["arms"].items()},
+                    "ignore_fish": without_fish(row["arms"]), "favourite": fav}
+
+        left, right = choices(zero), choices(three)
+        complete = {}
+        for arm, a in left.items():
+            b = right[arm]
+            hits = (a == fav) + (b == other)
+            complete[arm] = hits == 2
+            value = q0[a] + q3[b]
+            swap = value - q0[b] - q3[a]
+            require(swap == 3 * (tickets[a] - tickets[b]), "Exchange identity")
+            s = results.setdefault(arm, dict(hits=0, both=0, neither=0, fish=0,
+                                            positive=0, negative=0, unchanged=0,
+                                            value=0, regret=0, advantage=0, exchanged=0))
+            s["hits"] += hits
+            s["both"] += hits == 2
+            s["neither"] += hits == 0
+            s["fish"] += (a == "Fish") + (b == "Fish")
+            s["positive"] += swap > 0
+            s["negative"] += swap < 0
+            s["unchanged"] += a == b
+            s["value"] += value
+            s["regret"] += q0[fav] + q3[other] - value
+            s["advantage"] += swap
+            s["exchanged"] += q0[b] + q3[a]
+        same_completions &= complete["target_1"] == complete["ignore_fish"]
+        for answers, q in ((left, q0), (right, q3)):
+            edit, masked = answers["target_1"], answers["ignore_fish"]
+            if edit != masked:
+                differences.append(q[edit] - q[masked])
+    for s in results.values():
+        require(s["hits"] == len(pairs) + s["both"] - s["neither"], "Hit count")
+        require(s["value"] - s["exchanged"] == s["advantage"], "Exchange totals")
+        s["random"] = (s["value"] + s["exchanged"]) / 2
+    return dict(decisions=2 * len(pairs), arms=results, same_completions=same_completions,
+                deletion_minus_mask=differences)
+
+
 def alternatives(validation):
     main = [r for r in validation if heads.diagnostic(r["key"])]
     fish = [r for r in main if r["arms"]["clean"]["top"] == "Fish"]
@@ -622,6 +694,7 @@ def audit(base, probe, patches):
     text += heads.render(sel, report).replace("# Final prompt", "## Final prompt", 1)
     text = text.replace("in heads.json", "in the breakdown below")
     text += "\n" + breakdown(report, validation)
+    report["decision"] = decision_values(validation)
     return text, pairs(rows, validation), result, sel, report
 
 
@@ -632,6 +705,8 @@ def main():
     )
     p.add_argument("--analysis", type=Path, help="Separate analysis directory, if used")
     p.add_argument("--out", type=Path, default=DATA)
+    p.add_argument("--value", action="store_true",
+                   help="Print expected payout totals in hundredths and paired outcomes")
     args = p.parse_args()
     if args.pack:
         base = pack_baseline(args.pack)
@@ -652,13 +727,13 @@ def main():
         for file, content in ((REPORT, text), (CSV, table)):
             with (args.out / file).open("x") as f:
                 f.write(content)
-    text, table, *_ = audit(*(tc.load(args.out / k) for k in (BASE, READERS, PATCHES)))
+    text, table, _, _, report = audit(*(tc.load(args.out / k) for k in (BASE, READERS, PATCHES)))
     require(
         text == (args.out / REPORT).read_text()
         and table == (args.out / CSV).read_text(),
         "Stale report or CSV",
     )
-    print(text)
+    print(json.dumps(report["decision"], indent=2) if args.value else text)
 
 
 if __name__ == "__main__":

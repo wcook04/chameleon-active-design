@@ -42,6 +42,18 @@ diff -u results/data/late_code_oed_benchmark.json "$RUN_DIR/late_code_oed_benchm
 
 The synthetic commands simulate policy responses and can take longer than the verification suite.
 
+## Check the paired comparisons
+
+These commands verify the original files and print the retrospective calculations in the short paper without writing new records.
+
+~~~sh
+python scripts/last_word/day_results.py --paired
+python scripts/last_word/day_results.py --open-words
+python scripts/last_word/food_replay.py --value
+~~~
+
+For [clues](results/day_run/README.md#what-if-the-predictions-were-assigned-at-random), compare `clean` with `top_xor_2x`. Each pair fixes a roll and a clue order. The losses are family means in nats. The second command compares private decisions with the three observed words per prompt. For [bets](docs/last-word/stakes-pilot.md#what-if-we-exchange-the-two-bets), compare `clean`, `target_1` and `ignore_fish`. Divide `value`, `exchanged`, `random`, `regret` and `advantage` by 100 times `decisions` to get expected amounts per bet. The random baseline averages the two possible assignments exactly. No random seed is needed.
+
 ## What the later replays reconstruct
 
 For the [speaker pilots](docs/last-word/copy-context.md#what-the-players-tried-to-say), the archive contains the exact prompts and generation records, including rejected attempts. Each replay recalculates the first-word checks and compares the decisions with the saved public words. It also measures disagreements on token paths shared with the batch scorer. The original prompt-level vocabulary vectors and full probability trees are omitted. The three game summaries allow checking displayed actions and gate counts. Only the original run directory can replay the complete games.

@@ -556,12 +556,20 @@ def render_readme_results(results: Path = RESULTS) -> str:
     selection, checks, held = food.interventions(baseline, scores, food.tc.load(data / food.PATCHES))
     layer, head = selection["selected"][0]
     comparison = food.alternatives(held)
+    bets = food.decision_values(held)
+    start, end = (bets["arms"][key] for key in ("clean", "target_1"))
+    gain = end["value"] - start["value"]
+    fraction = (end["random"] - start["random"]) / gain
+    extra = sum(bets["deletion_minus_mask"]) / (100 * bets["decisions"])
     original = checks["tasks"]["main"]["clean"]
     edited = checks["tasks"]["main"]["target_1"]
     study = json.loads((results / "day_run" / "summary.json").read_text())
     arms = study["arms"]
     unedited, doubled = (arms[k] for k in ("clean", "top_xor_2x"))
     contrast = study["exclude"]["all"]
+    names = study["measures"]["direct"]
+    mixed_loss = [m["target_loss"] + m["shift"]/2
+                  for m in (names[key]["mean"] for key in ("clean", "top_xor_2x"))]
     example = next(r for r in doubled["changed"] if r["before"]["target"] == "Toy Story"
                    and r["before"]["order"] == "early")
     old, new = example["before"], example["after"]
@@ -589,6 +597,8 @@ Each roll has two intended answers, one per code card. The model sees the whole 
 
 The sensitivity gain was **{contrast['delta']:+.3f} nats**. The largest of 19 layer-matched comparison gains was {contrast['max_control_delta']:+.3f}. The selected set ranked first after omitting any topic. The comparison edits scored only two names, so we cannot rank them on full-board accuracy. [Every roll and control](results/day_run/README.md#all-twelve-rolls) · [Effect sizes](results/figures/fig15_gain.svg)
 
+**What if we exchange the targets?** Keep both predictions and use a fair coin to assign them to the two prompts. With this change, the improvement reverses. Mean log loss rises from {mixed_loss[0]:.3f} to {mixed_loss[1]:.3f} nats. [Work through the calculation](results/day_run/README.md#what-if-the-predictions-were-assigned-at-random).
+
 **The requested answer matters.** With letters assigned to the same items, hits rose from {unedited['tags']['hits']}/192 to {doubled['tags']['hits']}/192, yet log loss rose from {unedited['tags']['nll']:.3f} to {doubled['tags']['nll']:.3f}. Four label layouts reuse each history. [See the loss breakdown](results/day_run/README.md#why-the-letter-result-differs).
 
 **Scope.** These are authored prompts on one checkpoint. The original run stopped during a separate knockout after saving all three main settings and 19 controls. Its final weight restoration log is missing. [Run inventory and limits](results/day_run/README.md#what-survived)
@@ -598,6 +608,8 @@ The sensitivity gain was **{contrast['delta']:+.3f} nats**. The largest of 19 la
 In a separate test Qwen sees a table of foods, odds and prizes. Change the payout for a miss and the best bet switches between Cake and Pizza. Fish is never optimal, yet the model chose it on {original['fish']} of {original['n']} held-out decisions.
 
 Zeroing **head {head} in block {layer}** at the last prompt token eliminated every Fish answer. Hits rose from {original['correct']} to {edited['correct']}. In {comparison['detail']['target_1']['fish_rows']} of the {original['fish']} Fish cases the model picked its former runner-up. It got both bets right in only **{edited['both_correct']} of {original['n']//2} pairs**. Ignoring Fish in the original scores already gives {comparison['hits']} hits and {comparison['pairs']} complete pair. [All deletions and transfers](results/data/rescue_results.md) · [Decisions by pair](results/data/rescue_pairs.csv) · [Study design](docs/last-word/stakes-pilot.md#can-the-right-answer-be-recovered-before-fish-wins)
+
+**{fraction:.2%} of the gain in expected payout survives random assignment** of the two bets to the two payout rules. The edited model changes its bet on {end['positive']+end['negative']} pairs and switches backwards on {end['negative']}. Deleting the head earns just {extra:.5f} more per bet than ignoring Fish. [Check the payouts](docs/last-word/stakes-pilot.md#what-if-we-exchange-the-two-bets) · [Reproduce both comparisons](REPRODUCE.md#check-the-paired-comparisons)
 
 ## What if the model has to give a clue?
 

@@ -288,6 +288,36 @@ def analyze(folder):
     return rounded(out), cases
 
 
+def paired_outcomes(rows):
+    """Count both sides at fixed roll and order, keeping the two tests distinct."""
+    pairs = {}
+    for r in rows:
+        key = r["pair"], r["order"]
+        sides = pairs.setdefault(key, {})
+        require(r["side"] not in sides, "duplicate clue history")
+        sides[r["side"]] = r
+    result = {}
+    for name, win in (("rival", lambda r: r["rival_margin"] > 0),
+                      ("board", lambda r: r["hit"])):
+        counts = Counter()
+        for sides in pairs.values():
+            require(set(sides) == {0, 1}, "incomplete clue pair")
+            a, b = sides[0], sides[1]
+            require((a["target"], a["rival"]) == (b["rival"], b["target"]),
+                    "clue pair targets do not exchange")
+            counts[int(win(a)) + int(win(b))] += 1
+        hits = sum(win(r) for r in rows)
+        require(hits == len(pairs) + counts[2] - counts[0], "paired hit count")
+        result[name] = dict(both=counts[2], one=counts[1], neither=counts[0], hits=hits)
+    # The exchanged target is the rival, so its loss is nll + rival_margin.
+    # Random allocation averages two *losses*, not two probabilities.
+    loss = macro(rows, "nll")
+    swapped = family_mean((r["family"], r["nll"] + r["rival_margin"]) for r in rows)
+    result["loss"] = dict(actual=loss, exchanged=swapped, random=(loss + swapped) / 2,
+                          advantage=swapped - loss)
+    return result
+
+
 def render_cases(cases):
     out = io.StringIO()
     writer = csv.writer(out, lineterminator="\n")
@@ -534,6 +564,8 @@ def main():
                      help="Read-only comparison of archived public words, names and outcomes")
     cli.add_argument("--order-check", action="store_true",
                      help="Read-only comparison of printed and remapped name distributions")
+    cli.add_argument("--paired", action="store_true",
+                     help="Count successes on both, one or neither side of each clue pair")
     args = cli.parse_args()
     result, cases = analyze(DEFAULT)
     if args.compare_run:
@@ -542,10 +574,13 @@ def main():
                "choices.csv": render_cases(cases), "rivals.csv": render_rivals(DEFAULT)}
     for name, body in outputs.items():
         path = DEFAULT / name
-        if args.check or args.open_words or args.order_check:
+        if args.check or args.open_words or args.order_check or args.paired:
             require(path.read_text() == body, f"stale {path}")
         else:
             path.write_text(body)
+    if args.paired:
+        print(json.dumps({arm: paired_outcomes(cases[arm]) for arm in ARMS}, indent=2))
+        return
     if args.order_check:
         print(json.dumps(order_comparison(), indent=2, allow_nan=False))
         return

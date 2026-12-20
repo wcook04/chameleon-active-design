@@ -260,9 +260,9 @@ Board guess & 1.378 & 1.352 & 1.146 & 40.0\% & 1.441 \\
 Both channels & 1.307 & 1.352 & 1.223 & 41.3\% & 1.569 \\}
 \newcommand{\LWGateRows}{Gemma 4 E2B-it & 29/36 & 31/36 & 8/12 & 7/36 & 4/6 \\
 Qwen3-4B & 24/36 & 24/36 & 5/12 & 28/36 & 6/6 \\}
-\newcommand{\DayScores}{Zeroed & 2.850 & 35/48 & 11/24 & 25/48 & 25/48 & 3.799 & 24/24 \\
-Unedited & 7.084 & 43/48 & 19/24 & 33/48 & 33/48 & 2.305 & 24/24 \\
-Doubled & 10.156 & 43/48 & 19/24 & 38/48 & 38/48 & 1.392 & 24/24 \\}
+\newcommand{\DayScores}{Zeroed & 2.850 & 35/48 & 11/24 & 25/48 & 7 & 11 & 6 & 3.799 & 5.223 \\
+Unedited & 7.084 & 43/48 & 19/24 & 33/48 & 12 & 9 & 3 & 2.305 & 5.847 \\
+Doubled & 10.156 & 43/48 & 19/24 & 38/48 & 15 & 8 & 1 & 1.392 & 6.470 \\}
 \newcommand{\DayTags}{Zeroed & 24/192 & 13.3\% & 27 & 3.550 & 50/288 & 0.554 & 0.116 \\
 Unedited & 34/192 & 18.3\% & 15 & 4.458 & 79/288 & 0.602 & 0.329 \\
 Doubled & 58/192 & 29.3\% & 15 & 5.014 & 93/288 & 0.592 & 0.525 \\}
@@ -310,6 +310,8 @@ rescue, pixar, cowboy & Toy Story & The Matrix & The Godfather & 9 to 4 \\
 braid, maiden, prince & Rapunzel & Beauty and the Beast & Snow White & 7 to 5 \\
 prince, maiden, braid & Rapunzel & Beauty and the Beast & \textbf{Rapunzel} & 2 to 1 \\
 dancing, ensemble, whiskers & Cats & Hamilton & \textbf{Cats} & 2 to 1 \\}
+\newcommand{\DayDeltaLoss}{Names & +3.072 & -0.659 & -0.016 & -0.238 & -0.913 \\
+Letters & +2.204 & +0.189 & -0.119 & +0.486 & +0.556 \\}
 \newcommand{\DayEffect}{+3.072}
 \newcommand{\DayMaxControl}{+0.809}
 \newcommand{\DayMinControl}{-1.161}
@@ -319,13 +321,15 @@ dancing, ensemble, whiskers & Cats & Hamilton & \textbf{Cats} & 2 to 1 \\}
 Selected heads doubled & 13 & 0 & 9 \\
 Matched group A doubled & 4 & 1 & 2 \\
 Matched group B doubled & 2 & 6 & 3 \\}
-\newcommand{\FoodEdits}{Unedited & 41 & 0 & 45 & 0 & 0 & 0 & 52 & 20 \\
-Delete L32 H0 & 63 & 1 & 0 & 22 & 23 & 1 & 59 & 22 \\
-Delete L32 H22 & 41 & 0 & 45 & 0 & 0 & 0 & 52 & 20 \\
-Delete selected & 64 & 1 & 0 & 23 & 22 & 1 & 57 & 25 \\
-Delete control & 37 & 0 & 44 & 0 & 4 & 6 & 53 & 19 \\
-Transfer selected & 55 & 0 & 26 & 11 & 9 & 0 & 55 & 20 \\
-Transfer control & 41 & 1 & 45 & 0 & 0 & 1 & 52 & 19 \\}
+\newcommand{\FoodEdits}{Unedited & 41 & 0 & 31 & 45 & 2.32833 & 2.36375 & -0.07083 \\
+Delete L32 H0 & 63 & 1 & 10 & 0 & 2.69875 & 2.73250 & -0.06750 \\
+Delete L32 H22 & 41 & 0 & 31 & 45 & 2.32833 & 2.36375 & -0.07083 \\
+Delete selected & 64 & 1 & 9 & 0 & 2.70000 & 2.73000 & -0.06000 \\
+Delete control & 37 & 0 & 35 & 44 & 2.32694 & 2.38278 & -0.11167 \\
+Transfer selected & 55 & 0 & 17 & 26 & 2.49069 & 2.51278 & -0.04417 \\
+Transfer control & 41 & 1 & 32 & 45 & 2.33333 & 2.36875 & -0.07083 \\
+Ignore Fish & 62 & 1 & 11 & 0 & 2.69750 & 2.73500 & -0.07500 \\
+Most tickets & 72 & 0 & 0 & 0 & 2.85000 & 2.85000 & +0.00000 \\}
 \newcommand{\FoodParts}{Unedited & 13 & 28 & 12 & 29 & 16 & 13 & 12 & 17 & 24 \\
 Delete L32 H0 & 19 & 44 & 19 & 44 & 22 & 19 & 22 & 33 & 30 \\
 Delete L32 H22 & 13 & 28 & 12 & 29 & 16 & 13 & 12 & 17 & 24 \\

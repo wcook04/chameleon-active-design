@@ -6,11 +6,11 @@ repository-code: "https://github.com/wcook04/chameleon-active-design"
 authors:
   - family-names: Cook
     given-names: Will
-version: 0.1.0
+version: 0.1.1
 license: Apache-2.0
 preferred-citation:
   type: report
-  url: "https://github.com/wcook04/chameleon-active-design/blob/v0.1.0/paper/report.pdf"
+  url: "https://github.com/wcook04/chameleon-active-design/blob/v0.1.1/paper/report.pdf"
   title: "What Pairwise Accuracy Misses in a Language Model Intervention"
   authors:
     - family-names: Cook

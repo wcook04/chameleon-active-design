@@ -17,6 +17,22 @@ On roll 01, find `payload.histories.side0_early` in the [original record](record
 
 Reverse the clues (`side0_late`). The rank improves from 9 to 4. The answer changes from The Matrix to The Godfather. This is one of two wrong-to-wrong transitions. The [CSV](choices.csv) includes all seven changed answers and 41 unchanged answers.
 
+## What if the predictions were assigned at random?
+
+Fix the roll and the order of the clues. Keep the model's two probability distributions. Score each against its own target and then against the other target. In the Movies example, exchanging targets adds 1.000 nats of loss for the *cowboy* prompt and 2.125 for *clownfish*. Average those numbers to get the cue sensitivity $D$ for this pair.
+
+If a fair coin decides whether to exchange targets, the expected loss is the original loss plus $D/2$. We average the losses of the two assignments. Averaging probabilities before taking logarithms would answer a different question. This is a retrospective calculation on the same scores.
+
+| Eight heads | Both correct | One | Neither | Actual loss | Loss under random assignment |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Zeroed | 7 | 11 | 6 | 3.799 | 5.223 |
+| Unedited | 12 | 9 | 3 | 2.305 | 5.847 |
+| Doubled | 15 | 8 | 1 | 1.392 | 6.470 |
+
+The first three columns count outcomes on the full board for 24 pairs. A pair with one correct answer contributes one hit, so hits equal 24 plus both minus neither. Doubling completed three more pairs and reduced double misses by two. The last two columns weight topics equally. With the original assignment, mean loss falls by 0.913 nats. With random assignment, it rises by 0.623. Compare the [same check on the bets](../../docs/last-word/stakes-pilot.md#what-if-we-exchange-the-two-bets).
+
+Run `python scripts/last_word/day_results.py --paired` to check the archive and print both the two-name and full-board counts, followed by the losses in nats.
+
 ## What if we had picked a different rival?
 
 The [complete comparison table](rivals.csv) holds the target fixed and compares it with every other name, using the same recorded log probabilities. Positive margins favour the target. Of 720 comparisons, 23 turn into wins for the target and two turn into losses. The 48 rivals from the other code card account for none of the changes.
@@ -113,6 +129,14 @@ The intervention improves name accuracy and reduces name loss. With four label a
 | Total | 48 | −0.913 | 192 | +0.556 |
 
 There are 15 tied letter maxima in each of the unedited and doubled conditions. With split credit and equal topic weights the hit rates are 18.3% and 29.3%. Changing the requested form also changes prompt wording, visible labels and tokenization. A causal attribution to one of those differences requires another comparison.
+
+There is also a way to see this reversal without grouping prompts by their winners. Let $m$ be the total probability on the two designated items. Let $b$ be half the difference between the two signed target margins, whose average is $D$. With $g(x)=\log(1+e^{-x})$, the average loss on a pair is
+
+$$
+\overline{-\log m} + g(D) + \left(\frac{g(D+b)+g(D-b)}{2}-g(D)\right).
+$$
+
+The parentheses measure the extra loss from unequal margins. They are nonnegative because $g$ is convex. For names the three terms change by −0.659, −0.016 and −0.238 nats. For letters they change by +0.189, −0.119 and +0.486. The middle term improves in both cases. The other two account for the reversal. [Supplement B](../../paper/annex.pdf) gives the levels before rounding the changes.
 
 ## Where each calculation lives
 

@@ -230,6 +230,34 @@ Each pair contributes $I_{ij}=D(\{i,j\})-D(\{i\})-D(\{j\})$. The remaining third
 
 **Further controls.** Rotate fresh names and a different card through the same roles. To isolate the zero threshold, add a common positive amount to every outcome in each frame and compare against a second shift between two positive floors. These changes leave every expected-value gap intact.
 
+#### What if we exchange the two bets?
+
+This retrospective calculation uses the 72 held-out pairs in the [decision table](../../results/data/rescue_pairs.csv). Keep the two top choices fixed. What would they earn if we assigned each to the other payout rule? The calculation uses the printed odds. It involves no new inference or simulated draws.
+
+Write $t_a$ for the ticket fraction of choice $a$ and $c_a$ for its payment on a hit. A miss pays $w$ regardless of the guess. Then $Q_w(a)=t_a c_a+(1-t_a)w$. Let $a_0,a_3$ be the top choices when a miss pays 0 or 3 respectively. The advantage per bet of the actual assignment over the reverse is
+
+$$
+A=\frac{Q_0(a_0)+Q_3(a_3)-Q_0(a_3)-Q_3(a_0)}{2}
+=\frac{3}{2}(t_{a_0}-t_{a_3}).
+$$
+
+The payments on hits cancel. At 54 and 18 tickets the right switch gives +0.54 per bet. Reversing it gives −0.54. A repeated choice gives zero even if it is a terrible choice. Choosing two different items with equal ticket counts also gives zero. A positive advantage alone does not establish optimality.
+
+Give each assignment probability one half, as in the [paired vote comparison](head-interactions.md#which-switch-can-a-vote-reveal). The mean payout under random assignment is the actual payout minus half the mean advantage. This separates changes in the bets selected from changes in how well those bets match the two rules.
+
+| Rule | Both right | Neither right | Expected payout | Random assignment | Mean advantage |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original | 0 | 31 | 2.32833 | 2.36375 | −0.07083 |
+| Ignore Fish | 1 | 11 | 2.69750 | 2.73500 | −0.07500 |
+| Delete block 32 head 0 | 1 | 10 | 2.69875 | 2.73250 | −0.06750 |
+| Most tickets | 0 | 0 | 2.85000 | 2.85000 | 0 |
+
+After deletion, 61 pairs repeat a choice and eleven switch. One switch is optimal and ten run backwards, giving $A$ averaged over pairs of $(1-10)0.54/72=-0.0675$. Of the gain over the original model, $0.36875$ per bet survives random assignment and $0.00167$ comes from the smaller disadvantage of the actual assignment. This is an accounting identity on the observed choices. A head could affect several computations at once.
+
+Ignoring Fish and deleting the head complete the same pair and disagree on three of 144 choices. The deletion gains 0.18 on two and loses 0.18 on the third, a net 0.00125 per bet. In the [clue study](../../results/day_run/README.md#what-if-the-predictions-were-assigned-at-random), the improvement in log loss reverses under the same random assignment check.
+
+Run `python scripts/last_word/food_replay.py --value` for the underlying integer totals in hundredths. Divide each monetary total by 14,400 for the mean per decision. Counts need no rescaling.
+
 ### Earlier result with the priority label
 
 

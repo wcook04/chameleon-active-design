@@ -1,0 +1,80 @@
+{
+  "model": "qwen3_4b",
+  "regime": "pure_semantic",
+  "use_table": false,
+  "n_layers": 36,
+  "hidden_size": 2560,
+  "valid_boards": [
+    "royalty",
+    "family",
+    "animals_farm",
+    "scale_animals",
+    "clothes",
+    "sports",
+    "vehicles",
+    "food_drink",
+    "tools",
+    "home",
+    "world",
+    "music",
+    "civic",
+    "media",
+    "paths"
+  ],
+  "clean_competence": {
+    "total_histories": 60,
+    "total_cards": 120,
+    "guess_hits": 39,
+    "guess_rate": 0.65,
+    "card_inferred_hits": 62,
+    "card_inferred_rate": 0.5166666666666667,
+    "card_stated_hits": 120,
+    "card_stated_rate": 1.0,
+    "all3_hits": 16,
+    "all3_rate": 0.26666666666666666,
+    "clean_clue1_directions": 0,
+    "clean_clue2_directions": 2,
+    "clean_same_parity_directions": 4
+  },
+  "behavioral_policy_diagnosis": {
+    "best_policy": "fixed_row1_card_lookup",
+    "cross_entropy_by_policy": {
+      "two_clues_plus_card": 0.9961296814513789,
+      "ignore_clue1_use_card": 1.149636296300264,
+      "ignore_clue2_use_card": 1.040214923834316,
+      "fixed_row0_card_lookup": 1.7060936638835926,
+      "fixed_row1_card_lookup": 0.3535452505000635,
+      "clue_parity_ignore_card": 1.0322258752619438,
+      "constant_signal_a": 0.9489327134194885
+    }
+  },
+  "compositional_failure_rescue": {
+    "total_guess_ok_card_fail_histories": 23,
+    "n_evaluated_histories": 12,
+    "n_evaluated_cards": 24,
+    "clean_baseline_hits": 5,
+    "clean_baseline_rate": 0.20833333333333334,
+    "recirculation": {
+      "source_layer": 16,
+      "dest_layer": 8,
+      "alpha": 0.08,
+      "hits": 5,
+      "rate": 0.20833333333333334,
+      "mean_margin_delta": -0.09375
+    },
+    "backpatch_signal_pos": {
+      "source_layer": 19,
+      "dest_layer": 5,
+      "hits": 8,
+      "rate": 0.3333333333333333,
+      "mean_margin_delta": 1.9544270833333333
+    },
+    "frozen_backpatch_signal_pos": {
+      "source_layer": 19,
+      "dest_layer": 5,
+      "hits": 5,
+      "rate": 0.20833333333333334,
+      "mean_margin_delta": -0.10416666666666667
+    }
+  }
+}

@@ -1,0 +1,1816 @@
+{
+  "manifest_hash": "fb49b5d4d88bdba51ebe86c19ac2f9b0e8dafaf0f259706efbe7a88049b2fd0d",
+  "created_at_utc": "2026-12-12T07:54:21.979991+00:00",
+  "software_versions": {
+    "python": "3.12.9",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "transformers": "5.27.0",
+    "scipy": "not_installed"
+  },
+  "disk_preflight": {
+    "free_mb": 4837.05,
+    "run_used_mb": 0.0,
+    "cap_mb": 250.0
+  },
+  "budget": {
+    "total_hours": 22.0,
+    "reserve_minutes": 20.0,
+    "trace_cap_mb": 250.0
+  },
+  "tokenizer_preflight": {
+    "qwen3_4b": {
+      "ok": true,
+      "model_key": "qwen3_4b",
+      "turn_end_token_id": 151645,
+      "turn_end_token_str": "<|im_end|>",
+      "ap_token_ids": {
+        "A": 362,
+        "B": 425,
+        "C": 356,
+        "D": 422,
+        "E": 468,
+        "F": 434,
+        "G": 479,
+        "H": 472,
+        "I": 358,
+        "J": 619,
+        "K": 730,
+        "L": 444,
+        "M": 386,
+        "N": 451,
+        "O": 506,
+        "P": 393
+      },
+      "vote_token_ids": {
+        "1": 16,
+        "2": 17,
+        "3": 18,
+        "4": 19
+      },
+      "n_direct_items_verified": 96,
+      "min_item_tokens": 1,
+      "max_item_tokens": 6
+    },
+    "gemma4_e2b": {
+      "ok": true,
+      "model_key": "gemma4_e2b",
+      "turn_end_token_id": 106,
+      "turn_end_token_str": "<turn|>",
+      "ap_token_ids": {
+        "A": 562,
+        "B": 603,
+        "C": 565,
+        "D": 622,
+        "E": 645,
+        "F": 633,
+        "G": 667,
+        "H": 640,
+        "I": 564,
+        "J": 730,
+        "K": 751,
+        "L": 639,
+        "M": 587,
+        "N": 646,
+        "O": 708,
+        "P": 593
+      },
+      "vote_token_ids": {
+        "1": 236770,
+        "2": 236778,
+        "3": 236800,
+        "4": 236812
+      },
+      "n_direct_items_verified": 96,
+      "min_item_tokens": 1,
+      "max_item_tokens": 6
+    }
+  },
+  "schema": "last_word_v3",
+  "n_pairs": 12,
+  "n_secrets": 24,
+  "families": [
+    "food",
+    "movies",
+    "countries",
+    "fairy_tales",
+    "musicals"
+  ],
+  "source_hashes": {
+    "src/chameleon_active_design/last_word_design.py": "de27cbfd8dee3c07a34f90eb608ada5930b1c707bab5297cd07cf3a302f918ff",
+    "src/chameleon_active_design/gate0_spec.py": "4fd98637e2862267a414feee71773b4f0ae1cb62444ac01db4715be07a3a000d",
+    "src/chameleon_active_design/full_chameleon_game.py": "c6d789419014224ebc885f6ec1158471594267ad2137ca2738eaaa85a1adc25c",
+    "results/data/head_circuit_parameters_qwen3_4b.json": "e2329c4db9aee64fe3eeed6518ec3802cb2b98a826bad17d2f0bc87dba883832",
+    "results/last_word/screen.json": "72dd9211d079afd2177784fee9b7c6c7e898ceecf0031b2991cb166f76b60630",
+    "docs/last-word/next-experiment.md": "b469c544355f855c7912c63da64bda56e62052330dc50e9972980379947765ef"
+  },
+  "qwen_snapshot": {
+    "checkpoint_name": "qwen3-4b",
+    "file_hashes": {
+      "config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "model.safetensors.index.json": "6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2"
+    },
+    "snapshot_hash": "dee7d8d4de81b0c4"
+  },
+  "gemma_snapshot": {
+    "checkpoint_name": "gemma-4-E2B-it",
+    "file_hashes": {
+      "config.json": "1b28f3d2c3100f6c594754b81107428bd7b822a7f48272ca681dae9d2ec38330",
+      "tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+      "generation_config.json": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de"
+    },
+    "snapshot_hash": "5e036c1772c9afe1"
+  },
+  "head_config": {
+    "top_xor_heads": [
+      [
+        23,
+        26
+      ],
+      [
+        35,
+        25
+      ],
+      [
+        21,
+        19
+      ],
+      [
+        29,
+        6
+      ],
+      [
+        22,
+        11
+      ],
+      [
+        29,
+        11
+      ],
+      [
+        30,
+        5
+      ],
+      [
+        24,
+        29
+      ]
+    ],
+    "xor_specific_heads": [
+      [
+        35,
+        25
+      ],
+      [
+        29,
+        11
+      ],
+      [
+        29,
+        6
+      ],
+      [
+        30,
+        5
+      ],
+      [
+        21,
+        19
+      ],
+      [
+        29,
+        5
+      ],
+      [
+        34,
+        28
+      ],
+      [
+        24,
+        5
+      ]
+    ],
+    "naming_specific_heads": [
+      [
+        24,
+        29
+      ],
+      [
+        22,
+        11
+      ],
+      [
+        30,
+        7
+      ],
+      [
+        32,
+        8
+      ],
+      [
+        22,
+        0
+      ],
+      [
+        22,
+        10
+      ],
+      [
+        35,
+        26
+      ],
+      [
+        25,
+        15
+      ]
+    ],
+    "n_boost_controls": 19,
+    "boost_control_seeds": [
+      53001,
+      53002,
+      53003,
+      53004,
+      53005,
+      53006,
+      53007,
+      53008,
+      53009,
+      53010,
+      53011,
+      53012,
+      53013,
+      53014,
+      53015,
+      53016,
+      53017,
+      53018,
+      53019
+    ],
+    "random_knockout_unknown": {
+      "seed": 51001,
+      "heads": [
+        [
+          21,
+          31
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          29,
+          14
+        ],
+        [
+          29,
+          22
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          30,
+          11
+        ],
+        [
+          34,
+          16
+        ],
+        [
+          35,
+          30
+        ]
+      ]
+    }
+  },
+  "decoding_seeds": {
+    "greedy": 0,
+    "sampled": [
+      1701,
+      2903
+    ],
+    "temperature": 0.6,
+    "top_p": 0.9
+  },
+  "intended_contrasts": {
+    "primary_A": "D(top_xor_2x) - D(clean) on direct printed items (no labels), equal-family mean",
+    "directionality_A": "D(top_xor_0x) - D(clean) on the exact same 8 top-XOR heads",
+    "secondary_A": "xor_specific_0x vs naming_specific_0x disjoint knockouts",
+    "primary_B": "2x2 Repeat effect = [risk(xx)+risk(yy)-risk(xy)-risk(yx)]/2 (immediate & pos-1), conditional on isolated gate",
+    "primary_C": "Native Qwen L12 direct-item D gate (>=4/5 families & D>0), then rank-reduced Gemma L19->Qwen L12 vs 19 within-family shuffles",
+    "primary_D": "Blind 3-way LOFO NLL & accuracy at budget 4 (and 2) vs fixed, balanced, random, uniform log(3), and raw-letter nuisance baseline"
+  },
+  "exclusion_rules": {
+    "no_truncation_or_dropped_failures": true,
+    "out_of_board_greedy_direct_counts_as_miss": true,
+    "secret_name_in_clue_counts_as_failed_clue": true,
+    "failed_gate_blocks_downstream_only": true,
+    "sentinel_max_abs_diff_limit": 0.001
+  },
+  "pairs": [
+    {
+      "pair_idx": 0,
+      "card": "food",
+      "family": "food",
+      "roll": [
+        1,
+        1
+      ],
+      "cells": [
+        "D4",
+        "B1"
+      ],
+      "items": [
+        "Beef",
+        "Potatoes"
+      ],
+      "cues": [
+        "steak",
+        "tuber"
+      ],
+      "common": [
+        "roast",
+        "dinner"
+      ],
+      "alternatives": [
+        "brisket",
+        "fries"
+      ],
+      "histories": {
+        "side0_early": [
+          "steak",
+          "roast",
+          "dinner"
+        ],
+        "side0_late": [
+          "dinner",
+          "roast",
+          "steak"
+        ],
+        "side1_early": [
+          "tuber",
+          "roast",
+          "dinner"
+        ],
+        "side1_late": [
+          "dinner",
+          "roast",
+          "tuber"
+        ]
+      },
+      "layouts": [
+        {
+          "C2": "P",
+          "B4": "O",
+          "A3": "I",
+          "B2": "J",
+          "C1": "B",
+          "C4": "D",
+          "A1": "L",
+          "D3": "G",
+          "D2": "A",
+          "A4": "K",
+          "D1": "C",
+          "B3": "N",
+          "B1": "E",
+          "A2": "F",
+          "D4": "M",
+          "C3": "H"
+        },
+        {
+          "C2": "O",
+          "B4": "P",
+          "A3": "J",
+          "B2": "I",
+          "C1": "D",
+          "C4": "B",
+          "A1": "G",
+          "D3": "L",
+          "D2": "K",
+          "A4": "A",
+          "D1": "N",
+          "B3": "C",
+          "B1": "F",
+          "A2": "E",
+          "D4": "H",
+          "C3": "M"
+        },
+        {
+          "C2": "A",
+          "B4": "K",
+          "A3": "C",
+          "B2": "N",
+          "C1": "E",
+          "C4": "F",
+          "A1": "M",
+          "D3": "H",
+          "D2": "P",
+          "A4": "O",
+          "D1": "I",
+          "B3": "J",
+          "B1": "B",
+          "A2": "D",
+          "D4": "L",
+          "C3": "G"
+        },
+        {
+          "C2": "K",
+          "B4": "A",
+          "A3": "N",
+          "B2": "C",
+          "C1": "F",
+          "C4": "E",
+          "A1": "H",
+          "D3": "M",
+          "D2": "O",
+          "A4": "P",
+          "D1": "J",
+          "B3": "I",
+          "B1": "D",
+          "A2": "B",
+          "D4": "G",
+          "C3": "L"
+        }
+      ]
+    },
+    {
+      "pair_idx": 1,
+      "card": "movies",
+      "family": "movies",
+      "roll": [
+        2,
+        1
+      ],
+      "cells": [
+        "B2",
+        "C4"
+      ],
+      "items": [
+        "Toy Story",
+        "Finding Nemo"
+      ],
+      "cues": [
+        "cowboy",
+        "clownfish"
+      ],
+      "common": [
+        "pixar",
+        "rescue"
+      ],
+      "alternatives": [
+        "buzz",
+        "reef"
+      ],
+      "histories": {
+        "side0_early": [
+          "cowboy",
+          "pixar",
+          "rescue"
+        ],
+        "side0_late": [
+          "rescue",
+          "pixar",
+          "cowboy"
+        ],
+        "side1_early": [
+          "clownfish",
+          "pixar",
+          "rescue"
+        ],
+        "side1_late": [
+          "rescue",
+          "pixar",
+          "clownfish"
+        ]
+      },
+      "layouts": [
+        {
+          "C4": "P",
+          "D1": "K",
+          "A3": "C",
+          "B3": "B",
+          "C3": "F",
+          "A4": "N",
+          "B2": "I",
+          "A2": "O",
+          "B1": "D",
+          "C1": "E",
+          "A1": "M",
+          "D3": "H",
+          "D2": "L",
+          "C2": "A",
+          "D4": "G",
+          "B4": "J"
+        },
+        {
+          "C4": "K",
+          "D1": "P",
+          "A3": "B",
+          "B3": "C",
+          "C3": "N",
+          "A4": "F",
+          "B2": "O",
+          "A2": "I",
+          "B1": "E",
+          "C1": "D",
+          "A1": "H",
+          "D3": "M",
+          "D2": "A",
+          "C2": "L",
+          "D4": "J",
+          "B4": "G"
+        },
+        {
+          "C4": "D",
+          "D1": "E",
+          "A3": "M",
+          "B3": "H",
+          "C3": "L",
+          "A4": "A",
+          "B2": "G",
+          "A2": "J",
+          "B1": "P",
+          "C1": "K",
+          "A1": "C",
+          "D3": "B",
+          "D2": "F",
+          "C2": "N",
+          "D4": "I",
+          "B4": "O"
+        },
+        {
+          "C4": "E",
+          "D1": "D",
+          "A3": "H",
+          "B3": "M",
+          "C3": "A",
+          "A4": "L",
+          "B2": "J",
+          "A2": "G",
+          "B1": "K",
+          "C1": "P",
+          "A1": "B",
+          "D3": "C",
+          "D2": "N",
+          "C2": "F",
+          "D4": "O",
+          "B4": "I"
+        }
+      ]
+    },
+    {
+      "pair_idx": 2,
+      "card": "countries_01",
+      "family": "countries",
+      "roll": [
+        1,
+        8
+      ],
+      "cells": [
+        "B4",
+        "C1"
+      ],
+      "items": [
+        "China",
+        "Japan"
+      ],
+      "cues": [
+        "panda",
+        "samurai"
+      ],
+      "common": [
+        "asia",
+        "tea"
+      ],
+      "alternatives": [
+        "beijing",
+        "tokyo"
+      ],
+      "histories": {
+        "side0_early": [
+          "panda",
+          "asia",
+          "tea"
+        ],
+        "side0_late": [
+          "tea",
+          "asia",
+          "panda"
+        ],
+        "side1_early": [
+          "samurai",
+          "asia",
+          "tea"
+        ],
+        "side1_late": [
+          "tea",
+          "asia",
+          "samurai"
+        ]
+      },
+      "layouts": [
+        {
+          "D1": "D",
+          "D4": "F",
+          "A3": "E",
+          "A1": "L",
+          "C1": "H",
+          "D2": "O",
+          "B2": "N",
+          "C3": "J",
+          "C2": "B",
+          "A2": "I",
+          "B3": "M",
+          "B4": "A",
+          "A4": "C",
+          "D3": "K",
+          "C4": "G",
+          "B1": "P"
+        },
+        {
+          "D1": "F",
+          "D4": "D",
+          "A3": "L",
+          "A1": "E",
+          "C1": "O",
+          "D2": "H",
+          "B2": "J",
+          "C3": "N",
+          "C2": "I",
+          "A2": "B",
+          "B3": "A",
+          "B4": "M",
+          "A4": "K",
+          "D3": "C",
+          "C4": "P",
+          "B1": "G"
+        },
+        {
+          "D1": "B",
+          "D4": "I",
+          "A3": "M",
+          "A1": "A",
+          "C1": "C",
+          "D2": "K",
+          "B2": "G",
+          "C3": "P",
+          "C2": "D",
+          "A2": "F",
+          "B3": "E",
+          "B4": "L",
+          "A4": "H",
+          "D3": "O",
+          "C4": "N",
+          "B1": "J"
+        },
+        {
+          "D1": "I",
+          "D4": "B",
+          "A3": "A",
+          "A1": "M",
+          "C1": "K",
+          "D2": "C",
+          "B2": "P",
+          "C3": "G",
+          "C2": "F",
+          "A2": "D",
+          "B3": "L",
+          "B4": "E",
+          "A4": "O",
+          "D3": "H",
+          "C4": "J",
+          "B1": "N"
+        }
+      ]
+    },
+    {
+      "pair_idx": 3,
+      "card": "fairy_tales",
+      "family": "fairy_tales",
+      "roll": [
+        1,
+        2
+      ],
+      "cells": [
+        "A2",
+        "B2"
+      ],
+      "items": [
+        "Snow White",
+        "Rapunzel"
+      ],
+      "cues": [
+        "dwarfs",
+        "braid"
+      ],
+      "common": [
+        "maiden",
+        "prince"
+      ],
+      "alternatives": [
+        "apple",
+        "tower"
+      ],
+      "histories": {
+        "side0_early": [
+          "dwarfs",
+          "maiden",
+          "prince"
+        ],
+        "side0_late": [
+          "prince",
+          "maiden",
+          "dwarfs"
+        ],
+        "side1_early": [
+          "braid",
+          "maiden",
+          "prince"
+        ],
+        "side1_late": [
+          "prince",
+          "maiden",
+          "braid"
+        ]
+      },
+      "layouts": [
+        {
+          "B3": "I",
+          "C1": "C",
+          "B1": "B",
+          "A2": "A",
+          "C4": "H",
+          "C3": "K",
+          "D3": "D",
+          "B2": "G",
+          "C2": "N",
+          "A4": "P",
+          "D2": "F",
+          "A3": "O",
+          "D4": "M",
+          "D1": "J",
+          "A1": "E",
+          "B4": "L"
+        },
+        {
+          "B3": "C",
+          "C1": "I",
+          "B1": "A",
+          "A2": "B",
+          "C4": "K",
+          "C3": "H",
+          "D3": "G",
+          "B2": "D",
+          "C2": "P",
+          "A4": "N",
+          "D2": "O",
+          "A3": "F",
+          "D4": "J",
+          "D1": "M",
+          "A1": "L",
+          "B4": "E"
+        },
+        {
+          "B3": "N",
+          "C1": "P",
+          "B1": "F",
+          "A2": "O",
+          "C4": "M",
+          "C3": "J",
+          "D3": "E",
+          "B2": "L",
+          "C2": "I",
+          "A4": "C",
+          "D2": "B",
+          "A3": "A",
+          "D4": "H",
+          "D1": "K",
+          "A1": "D",
+          "B4": "G"
+        },
+        {
+          "B3": "P",
+          "C1": "N",
+          "B1": "O",
+          "A2": "F",
+          "C4": "J",
+          "C3": "M",
+          "D3": "L",
+          "B2": "E",
+          "C2": "C",
+          "A4": "I",
+          "D2": "A",
+          "A3": "B",
+          "D4": "K",
+          "D1": "H",
+          "A1": "G",
+          "B4": "D"
+        }
+      ]
+    },
+    {
+      "pair_idx": 4,
+      "card": "musicals",
+      "family": "musicals",
+      "roll": [
+        4,
+        5
+      ],
+      "cells": [
+        "A3",
+        "D2"
+      ],
+      "items": [
+        "Chicago",
+        "Hamilton"
+      ],
+      "cues": [
+        "jazz",
+        "duel"
+      ],
+      "common": [
+        "history",
+        "scandal"
+      ],
+      "alternatives": [
+        "cabaret",
+        "washington"
+      ],
+      "histories": {
+        "side0_early": [
+          "jazz",
+          "history",
+          "scandal"
+        ],
+        "side0_late": [
+          "scandal",
+          "history",
+          "jazz"
+        ],
+        "side1_early": [
+          "duel",
+          "history",
+          "scandal"
+        ],
+        "side1_late": [
+          "scandal",
+          "history",
+          "duel"
+        ]
+      },
+      "layouts": [
+        {
+          "A2": "L",
+          "A1": "D",
+          "C1": "O",
+          "D1": "G",
+          "B4": "K",
+          "C2": "N",
+          "B1": "C",
+          "D3": "H",
+          "B3": "B",
+          "A3": "P",
+          "D2": "M",
+          "B2": "E",
+          "C3": "A",
+          "C4": "J",
+          "D4": "I",
+          "A4": "F"
+        },
+        {
+          "A2": "D",
+          "A1": "L",
+          "C1": "G",
+          "D1": "O",
+          "B4": "N",
+          "C2": "K",
+          "B1": "H",
+          "D3": "C",
+          "B3": "P",
+          "A3": "B",
+          "D2": "E",
+          "B2": "M",
+          "C3": "J",
+          "C4": "A",
+          "D4": "F",
+          "A4": "I"
+        },
+        {
+          "A2": "B",
+          "A1": "P",
+          "C1": "M",
+          "D1": "E",
+          "B4": "A",
+          "C2": "J",
+          "B1": "I",
+          "D3": "F",
+          "B3": "L",
+          "A3": "D",
+          "D2": "O",
+          "B2": "G",
+          "C3": "K",
+          "C4": "N",
+          "D4": "C",
+          "A4": "H"
+        },
+        {
+          "A2": "P",
+          "A1": "B",
+          "C1": "E",
+          "D1": "M",
+          "B4": "J",
+          "C2": "A",
+          "B1": "F",
+          "D3": "I",
+          "B3": "D",
+          "A3": "L",
+          "D2": "G",
+          "B2": "O",
+          "C3": "N",
+          "C4": "K",
+          "D4": "H",
+          "A4": "C"
+        }
+      ]
+    },
+    {
+      "pair_idx": 5,
+      "card": "countries_02",
+      "family": "countries",
+      "roll": [
+        2,
+        2
+      ],
+      "cells": [
+        "A4",
+        "D1"
+      ],
+      "items": [
+        "Iceland",
+        "Kenya"
+      ],
+      "cues": [
+        "geysers",
+        "safari"
+      ],
+      "common": [
+        "landscape",
+        "tourism"
+      ],
+      "alternatives": [
+        "volcano",
+        "nairobi"
+      ],
+      "histories": {
+        "side0_early": [
+          "geysers",
+          "landscape",
+          "tourism"
+        ],
+        "side0_late": [
+          "tourism",
+          "landscape",
+          "geysers"
+        ],
+        "side1_early": [
+          "safari",
+          "landscape",
+          "tourism"
+        ],
+        "side1_late": [
+          "tourism",
+          "landscape",
+          "safari"
+        ]
+      },
+      "layouts": [
+        {
+          "A4": "P",
+          "B4": "B",
+          "C4": "J",
+          "A2": "G",
+          "D3": "K",
+          "C2": "C",
+          "D2": "F",
+          "B1": "M",
+          "A1": "A",
+          "D4": "N",
+          "C1": "D",
+          "C3": "E",
+          "B3": "L",
+          "B2": "H",
+          "A3": "O",
+          "D1": "I"
+        },
+        {
+          "A4": "B",
+          "B4": "P",
+          "C4": "G",
+          "A2": "J",
+          "D3": "C",
+          "C2": "K",
+          "D2": "M",
+          "B1": "F",
+          "A1": "N",
+          "D4": "A",
+          "C1": "E",
+          "C3": "D",
+          "B3": "H",
+          "B2": "L",
+          "A3": "I",
+          "D1": "O"
+        },
+        {
+          "A4": "A",
+          "B4": "N",
+          "C4": "D",
+          "A2": "E",
+          "D3": "L",
+          "C2": "H",
+          "D2": "O",
+          "B1": "I",
+          "A1": "P",
+          "D4": "B",
+          "C1": "J",
+          "C3": "G",
+          "B3": "K",
+          "B2": "C",
+          "A3": "F",
+          "D1": "M"
+        },
+        {
+          "A4": "N",
+          "B4": "A",
+          "C4": "E",
+          "A2": "D",
+          "D3": "H",
+          "C2": "L",
+          "D2": "I",
+          "B1": "O",
+          "A1": "B",
+          "D4": "P",
+          "C1": "G",
+          "C3": "J",
+          "B3": "C",
+          "B2": "K",
+          "A3": "M",
+          "D1": "F"
+        }
+      ]
+    },
+    {
+      "pair_idx": 6,
+      "card": "food",
+      "family": "food",
+      "roll": [
+        5,
+        8
+      ],
+      "cells": [
+        "D1",
+        "A1"
+      ],
+      "items": [
+        "Cake",
+        "Pizza"
+      ],
+      "cues": [
+        "candles",
+        "pepperoni"
+      ],
+      "common": [
+        "slice",
+        "party"
+      ],
+      "alternatives": [
+        "frosting",
+        "mozzarella"
+      ],
+      "histories": {
+        "side0_early": [
+          "candles",
+          "slice",
+          "party"
+        ],
+        "side0_late": [
+          "party",
+          "slice",
+          "candles"
+        ],
+        "side1_early": [
+          "pepperoni",
+          "slice",
+          "party"
+        ],
+        "side1_late": [
+          "party",
+          "slice",
+          "pepperoni"
+        ]
+      },
+      "layouts": [
+        {
+          "D4": "J",
+          "C2": "L",
+          "A2": "O",
+          "B2": "A",
+          "C1": "E",
+          "D1": "P",
+          "D3": "B",
+          "A1": "C",
+          "B1": "M",
+          "B3": "I",
+          "B4": "N",
+          "C4": "K",
+          "A4": "H",
+          "D2": "F",
+          "A3": "D",
+          "C3": "G"
+        },
+        {
+          "D4": "L",
+          "C2": "J",
+          "A2": "A",
+          "B2": "O",
+          "C1": "P",
+          "D1": "E",
+          "D3": "C",
+          "A1": "B",
+          "B1": "I",
+          "B3": "M",
+          "B4": "K",
+          "C4": "N",
+          "A4": "F",
+          "D2": "H",
+          "A3": "G",
+          "C3": "D"
+        },
+        {
+          "D4": "M",
+          "C2": "I",
+          "A2": "N",
+          "B2": "K",
+          "C1": "H",
+          "D1": "F",
+          "D3": "D",
+          "A1": "G",
+          "B1": "J",
+          "B3": "L",
+          "B4": "O",
+          "C4": "A",
+          "A4": "E",
+          "D2": "P",
+          "A3": "B",
+          "C3": "C"
+        },
+        {
+          "D4": "I",
+          "C2": "M",
+          "A2": "K",
+          "B2": "N",
+          "C1": "F",
+          "D1": "H",
+          "D3": "G",
+          "A1": "D",
+          "B1": "L",
+          "B3": "J",
+          "B4": "A",
+          "C4": "O",
+          "A4": "P",
+          "D2": "E",
+          "A3": "C",
+          "C3": "B"
+        }
+      ]
+    },
+    {
+      "pair_idx": 7,
+      "card": "movies",
+      "family": "movies",
+      "roll": [
+        4,
+        5
+      ],
+      "cells": [
+        "A3",
+        "D2"
+      ],
+      "items": [
+        "E.T.",
+        "Titanic"
+      ],
+      "cues": [
+        "alien",
+        "iceberg"
+      ],
+      "common": [
+        "farewell",
+        "tears"
+      ],
+      "alternatives": [
+        "bicycle",
+        "ship"
+      ],
+      "histories": {
+        "side0_early": [
+          "alien",
+          "farewell",
+          "tears"
+        ],
+        "side0_late": [
+          "tears",
+          "farewell",
+          "alien"
+        ],
+        "side1_early": [
+          "iceberg",
+          "farewell",
+          "tears"
+        ],
+        "side1_late": [
+          "tears",
+          "farewell",
+          "iceberg"
+        ]
+      },
+      "layouts": [
+        {
+          "B1": "L",
+          "A2": "F",
+          "B4": "H",
+          "B3": "N",
+          "D1": "G",
+          "B2": "A",
+          "C3": "C",
+          "D2": "J",
+          "A1": "M",
+          "A4": "O",
+          "C2": "B",
+          "C4": "P",
+          "D4": "E",
+          "A3": "K",
+          "D3": "D",
+          "C1": "I"
+        },
+        {
+          "B1": "F",
+          "A2": "L",
+          "B4": "N",
+          "B3": "H",
+          "D1": "A",
+          "B2": "G",
+          "C3": "J",
+          "D2": "C",
+          "A1": "O",
+          "A4": "M",
+          "C2": "P",
+          "C4": "B",
+          "D4": "K",
+          "A3": "E",
+          "D3": "I",
+          "C1": "D"
+        },
+        {
+          "B1": "M",
+          "A2": "O",
+          "B4": "B",
+          "B3": "P",
+          "D1": "E",
+          "B2": "K",
+          "C3": "D",
+          "D2": "I",
+          "A1": "L",
+          "A4": "F",
+          "C2": "H",
+          "C4": "N",
+          "D4": "G",
+          "A3": "A",
+          "D3": "C",
+          "C1": "J"
+        },
+        {
+          "B1": "O",
+          "A2": "M",
+          "B4": "P",
+          "B3": "B",
+          "D1": "K",
+          "B2": "E",
+          "C3": "I",
+          "D2": "D",
+          "A1": "F",
+          "A4": "L",
+          "C2": "N",
+          "C4": "H",
+          "D4": "A",
+          "A3": "G",
+          "D3": "J",
+          "C1": "C"
+        }
+      ]
+    },
+    {
+      "pair_idx": 8,
+      "card": "countries_01",
+      "family": "countries",
+      "roll": [
+        5,
+        8
+      ],
+      "cells": [
+        "D1",
+        "A1"
+      ],
+      "items": [
+        "Brazil",
+        "UK"
+      ],
+      "cues": [
+        "samba",
+        "london"
+      ],
+      "common": [
+        "football",
+        "rain"
+      ],
+      "alternatives": [
+        "rio",
+        "westminster"
+      ],
+      "histories": {
+        "side0_early": [
+          "samba",
+          "football",
+          "rain"
+        ],
+        "side0_late": [
+          "rain",
+          "football",
+          "samba"
+        ],
+        "side1_early": [
+          "london",
+          "football",
+          "rain"
+        ],
+        "side1_late": [
+          "rain",
+          "football",
+          "london"
+        ]
+      },
+      "layouts": [
+        {
+          "B4": "M",
+          "D3": "P",
+          "C1": "A",
+          "A4": "K",
+          "B3": "O",
+          "D1": "C",
+          "A3": "I",
+          "B2": "H",
+          "D2": "G",
+          "D4": "F",
+          "B1": "J",
+          "C4": "D",
+          "C3": "N",
+          "C2": "L",
+          "A2": "B",
+          "A1": "E"
+        },
+        {
+          "B4": "P",
+          "D3": "M",
+          "C1": "K",
+          "A4": "A",
+          "B3": "C",
+          "D1": "O",
+          "A3": "H",
+          "B2": "I",
+          "D2": "F",
+          "D4": "G",
+          "B1": "D",
+          "C4": "J",
+          "C3": "L",
+          "C2": "N",
+          "A2": "E",
+          "A1": "B"
+        },
+        {
+          "B4": "G",
+          "D3": "F",
+          "C1": "J",
+          "A4": "D",
+          "B3": "N",
+          "D1": "L",
+          "A3": "B",
+          "B2": "E",
+          "D2": "M",
+          "D4": "P",
+          "B1": "A",
+          "C4": "K",
+          "C3": "O",
+          "C2": "C",
+          "A2": "I",
+          "A1": "H"
+        },
+        {
+          "B4": "F",
+          "D3": "G",
+          "C1": "D",
+          "A4": "J",
+          "B3": "L",
+          "D1": "N",
+          "A3": "E",
+          "B2": "B",
+          "D2": "P",
+          "D4": "M",
+          "B1": "K",
+          "C4": "A",
+          "C3": "C",
+          "C2": "O",
+          "A2": "H",
+          "A1": "I"
+        }
+      ]
+    },
+    {
+      "pair_idx": 9,
+      "card": "fairy_tales",
+      "family": "fairy_tales",
+      "roll": [
+        1,
+        4
+      ],
+      "cells": [
+        "B3",
+        "A3"
+      ],
+      "items": [
+        "Little Red Riding Hood",
+        "Peter Pan"
+      ],
+      "cues": [
+        "wolf",
+        "neverland"
+      ],
+      "common": [
+        "child",
+        "forest"
+      ],
+      "alternatives": [
+        "basket",
+        "hook"
+      ],
+      "histories": {
+        "side0_early": [
+          "wolf",
+          "child",
+          "forest"
+        ],
+        "side0_late": [
+          "forest",
+          "child",
+          "wolf"
+        ],
+        "side1_early": [
+          "neverland",
+          "child",
+          "forest"
+        ],
+        "side1_late": [
+          "forest",
+          "child",
+          "neverland"
+        ]
+      },
+      "layouts": [
+        {
+          "C1": "L",
+          "D2": "J",
+          "D3": "A",
+          "C4": "F",
+          "B4": "P",
+          "A2": "C",
+          "A1": "H",
+          "C3": "I",
+          "D1": "B",
+          "B2": "G",
+          "D4": "D",
+          "A3": "M",
+          "C2": "K",
+          "A4": "O",
+          "B1": "E",
+          "B3": "N"
+        },
+        {
+          "C1": "J",
+          "D2": "L",
+          "D3": "F",
+          "C4": "A",
+          "B4": "C",
+          "A2": "P",
+          "A1": "I",
+          "C3": "H",
+          "D1": "G",
+          "B2": "B",
+          "D4": "M",
+          "A3": "D",
+          "C2": "O",
+          "A4": "K",
+          "B1": "N",
+          "B3": "E"
+        },
+        {
+          "C1": "B",
+          "D2": "G",
+          "D3": "D",
+          "C4": "M",
+          "B4": "K",
+          "A2": "O",
+          "A1": "E",
+          "C3": "N",
+          "D1": "L",
+          "B2": "J",
+          "D4": "A",
+          "A3": "F",
+          "C2": "P",
+          "A4": "C",
+          "B1": "H",
+          "B3": "I"
+        },
+        {
+          "C1": "G",
+          "D2": "B",
+          "D3": "M",
+          "C4": "D",
+          "B4": "O",
+          "A2": "K",
+          "A1": "N",
+          "C3": "E",
+          "D1": "J",
+          "B2": "L",
+          "D4": "F",
+          "A3": "A",
+          "C2": "C",
+          "A4": "P",
+          "B1": "I",
+          "B3": "H"
+        }
+      ]
+    },
+    {
+      "pair_idx": 10,
+      "card": "musicals",
+      "family": "musicals",
+      "roll": [
+        1,
+        1
+      ],
+      "cells": [
+        "D4",
+        "B1"
+      ],
+      "items": [
+        "Mamma Mia",
+        "Cats"
+      ],
+      "cues": [
+        "abba",
+        "whiskers"
+      ],
+      "common": [
+        "ensemble",
+        "dancing"
+      ],
+      "alternatives": [
+        "donna",
+        "feline"
+      ],
+      "histories": {
+        "side0_early": [
+          "abba",
+          "ensemble",
+          "dancing"
+        ],
+        "side0_late": [
+          "dancing",
+          "ensemble",
+          "abba"
+        ],
+        "side1_early": [
+          "whiskers",
+          "ensemble",
+          "dancing"
+        ],
+        "side1_late": [
+          "dancing",
+          "ensemble",
+          "whiskers"
+        ]
+      },
+      "layouts": [
+        {
+          "D2": "H",
+          "C1": "O",
+          "B3": "G",
+          "C3": "B",
+          "C4": "P",
+          "C2": "N",
+          "A1": "M",
+          "B1": "F",
+          "B4": "A",
+          "D3": "J",
+          "D4": "D",
+          "A2": "E",
+          "A3": "K",
+          "A4": "I",
+          "D1": "C",
+          "B2": "L"
+        },
+        {
+          "D2": "O",
+          "C1": "H",
+          "B3": "B",
+          "C3": "G",
+          "C4": "N",
+          "C2": "P",
+          "A1": "F",
+          "B1": "M",
+          "B4": "J",
+          "D3": "A",
+          "D4": "E",
+          "A2": "D",
+          "A3": "I",
+          "A4": "K",
+          "D1": "L",
+          "B2": "C"
+        },
+        {
+          "D2": "A",
+          "C1": "J",
+          "B3": "D",
+          "C3": "E",
+          "C4": "K",
+          "C2": "I",
+          "A1": "C",
+          "B1": "L",
+          "B4": "H",
+          "D3": "O",
+          "D4": "G",
+          "A2": "B",
+          "A3": "P",
+          "A4": "N",
+          "D1": "M",
+          "B2": "F"
+        },
+        {
+          "D2": "J",
+          "C1": "A",
+          "B3": "E",
+          "C3": "D",
+          "C4": "I",
+          "C2": "K",
+          "A1": "L",
+          "B1": "C",
+          "B4": "O",
+          "D3": "H",
+          "D4": "B",
+          "A2": "G",
+          "A3": "N",
+          "A4": "P",
+          "D1": "F",
+          "B2": "M"
+        }
+      ]
+    },
+    {
+      "pair_idx": 11,
+      "card": "countries_02",
+      "family": "countries",
+      "roll": [
+        2,
+        4
+      ],
+      "cells": [
+        "D2",
+        "C1"
+      ],
+      "items": [
+        "Greece",
+        "Thailand"
+      ],
+      "cues": [
+        "athens",
+        "bangkok"
+      ],
+      "common": [
+        "beaches",
+        "islands"
+      ],
+      "alternatives": [
+        "olympus",
+        "phuket"
+      ],
+      "histories": {
+        "side0_early": [
+          "athens",
+          "beaches",
+          "islands"
+        ],
+        "side0_late": [
+          "islands",
+          "beaches",
+          "athens"
+        ],
+        "side1_early": [
+          "bangkok",
+          "beaches",
+          "islands"
+        ],
+        "side1_late": [
+          "islands",
+          "beaches",
+          "bangkok"
+        ]
+      },
+      "layouts": [
+        {
+          "A3": "L",
+          "A1": "D",
+          "C2": "H",
+          "C1": "C",
+          "D1": "I",
+          "B2": "M",
+          "D4": "J",
+          "C4": "A",
+          "A4": "E",
+          "B4": "B",
+          "B1": "P",
+          "C3": "O",
+          "A2": "K",
+          "D2": "N",
+          "B3": "G",
+          "D3": "F"
+        },
+        {
+          "A3": "D",
+          "A1": "L",
+          "C2": "C",
+          "C1": "H",
+          "D1": "M",
+          "B2": "I",
+          "D4": "A",
+          "C4": "J",
+          "A4": "B",
+          "B4": "E",
+          "B1": "O",
+          "C3": "P",
+          "A2": "N",
+          "D2": "K",
+          "B3": "F",
+          "D3": "G"
+        },
+        {
+          "A3": "E",
+          "A1": "B",
+          "C2": "P",
+          "C1": "O",
+          "D1": "K",
+          "B2": "N",
+          "D4": "G",
+          "C4": "F",
+          "A4": "L",
+          "B4": "D",
+          "B1": "H",
+          "C3": "C",
+          "A2": "I",
+          "D2": "M",
+          "B3": "J",
+          "D3": "A"
+        },
+        {
+          "A3": "B",
+          "A1": "E",
+          "C2": "O",
+          "C1": "P",
+          "D1": "N",
+          "B2": "K",
+          "D4": "F",
+          "C4": "G",
+          "A4": "D",
+          "B4": "L",
+          "B1": "C",
+          "C3": "H",
+          "A2": "M",
+          "D2": "I",
+          "B3": "A",
+          "D3": "J"
+        }
+      ]
+    }
+  ]
+}

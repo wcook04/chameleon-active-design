@@ -1,0 +1,48 @@
+{
+  "parity_theorem": {
+    "ignore_clue1_max_acc": 0.5,
+    "ignore_clue2_max_acc": 0.5,
+    "ignore_card_max_acc": 0.5,
+    "constant_signal_max_acc": 0.5,
+    "combine_all_three_max_acc": 1.0
+  },
+  "policy_exact_accuracies": {
+    "two_clues_plus_card": 1.0,
+    "ignore_clue1_use_card": 0.5,
+    "ignore_clue2_use_card": 0.5,
+    "fixed_row0_card_lookup": 0.5,
+    "fixed_row1_card_lookup": 0.5,
+    "clue_parity_ignore_card": 0.5,
+    "constant_signal_a": 0.5
+  },
+  "selector_benchmark": {
+    "eig": {
+      "n_runs": 210,
+      "recovery_rate_95": 0.9761904761904762,
+      "median_rounds_to_95": 5.0,
+      "mean_rounds_to_95_capped": 6.752380952380952,
+      "mean_block_nll": 0.3741283665851464
+    },
+    "atlas_kl": {
+      "n_runs": 210,
+      "recovery_rate_95": 0.9857142857142858,
+      "median_rounds_to_95": 5.0,
+      "mean_rounds_to_95_capped": 6.776190476190476,
+      "mean_block_nll": 0.37309345912227304
+    },
+    "random": {
+      "n_runs": 210,
+      "recovery_rate_95": 0.8666666666666667,
+      "median_rounds_to_95": 9.0,
+      "mean_rounds_to_95_capped": 9.952380952380953,
+      "mean_block_nll": 0.39384158493501753
+    },
+    "fixed_card1_only": {
+      "n_runs": 210,
+      "recovery_rate_95": 0.4,
+      "median_rounds_to_95": 16.0,
+      "mean_rounds_to_95_capped": 13.10952380952381,
+      "mean_block_nll": 0.46831200513386534
+    }
+  }
+}

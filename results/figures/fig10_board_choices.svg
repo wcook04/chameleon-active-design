@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 527" width="1020" height="527" style="background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;">
+<title>Qwen3-4B grid choices and four-query recognition</title>
+<desc>Each grid counts top choices on the same 80 histories. The table below compares three decoders on four balanced queries. The letter-only decoder has no clue or secret input.</desc>
+<rect width="1020" height="527" fill="#fff"/>
+<text x="10.0" y="24.0" text-anchor="start" font-size="23" fill="#10283f" font-weight="700">A   Which cell wins?</text>
+<text x="1010.0" y="24.0" text-anchor="end" font-size="18" fill="#334155">80 histories per grid  /  one fixed letter assignment</text>
+<text x="114.0" y="58.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">Clean</text>
+<text x="52.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">A</text>
+<text x="93.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">B</text>
+<text x="134.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">C</text>
+<text x="175.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">D</text>
+<text x="24.0" y="112.0" text-anchor="end" font-size="16" fill="#43586a">1</text>
+<rect x="32" y="91" width="40" height="30" fill="#d0dbea"/>
+<text x="52.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="73" y="91" width="40" height="30" fill="#dce5f0"/>
+<text x="93.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<rect x="114" y="91" width="40" height="30" fill="#d0dbea"/>
+<text x="134.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="155" y="91" width="40" height="30" fill="#f2f6fa"/>
+<text x="175.5" y="112.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="24.0" y="143.0" text-anchor="end" font-size="16" fill="#43586a">2</text>
+<rect x="32" y="122" width="40" height="30" fill="#f2f6fa"/>
+<text x="52.5" y="143.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<rect x="73" y="122" width="40" height="30" fill="#b4c5dc"/>
+<text x="93.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">5</text>
+<rect x="114" y="122" width="40" height="30" fill="#adbfd9"/>
+<text x="134.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">6</text>
+<rect x="155" y="122" width="40" height="30" fill="#f2f6fa"/>
+<text x="175.5" y="143.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="24.0" y="174.0" text-anchor="end" font-size="16" fill="#43586a">3</text>
+<rect x="32" y="153" width="40" height="30" fill="#d0dbea"/>
+<text x="52.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="73" y="153" width="40" height="30" fill="#bdcce0"/>
+<text x="93.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">4</text>
+<rect x="114" y="153" width="40" height="30" fill="#bdcce0"/>
+<text x="134.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">4</text>
+<rect x="155" y="153" width="40" height="30" fill="#bdcce0"/>
+<text x="175.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">4</text>
+<text x="24.0" y="205.0" text-anchor="end" font-size="16" fill="#43586a">4</text>
+<rect x="32" y="184" width="40" height="30" fill="#a5b9d5"/>
+<text x="52.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">7</text>
+<rect x="73" y="184" width="40" height="30" fill="#c6d3e5"/>
+<text x="93.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">3</text>
+<rect x="114" y="184" width="40" height="30" fill="#1c4c93"/>
+<text x="134.5" y="205.0" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">34</text>
+<rect x="155" y="184" width="40" height="30" fill="#adbfd9"/>
+<text x="175.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">6</text>
+<text x="114.0" y="239.0" text-anchor="middle" font-size="16" fill="#334155">20/80 on candidate 1</text>
+<text x="316.0" y="58.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">XOR knockout</text>
+<text x="254.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">A</text>
+<text x="295.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">B</text>
+<text x="336.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">C</text>
+<text x="377.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">D</text>
+<text x="226.0" y="112.0" text-anchor="end" font-size="16" fill="#43586a">1</text>
+<rect x="234" y="91" width="40" height="30" fill="#f2f6fa"/>
+<text x="254.5" y="112.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<rect x="275" y="91" width="40" height="30" fill="#dce5f0"/>
+<text x="295.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<rect x="316" y="91" width="40" height="30" fill="#dce5f0"/>
+<text x="336.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<rect x="357" y="91" width="40" height="30" fill="#f2f6fa"/>
+<text x="377.5" y="112.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="226.0" y="143.0" text-anchor="end" font-size="16" fill="#43586a">2</text>
+<rect x="234" y="122" width="40" height="30" fill="#9eb3d2"/>
+<text x="254.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">8</text>
+<rect x="275" y="122" width="40" height="30" fill="#adbfd9"/>
+<text x="295.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">6</text>
+<rect x="316" y="122" width="40" height="30" fill="#d0dbea"/>
+<text x="336.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="357" y="122" width="40" height="30" fill="#f2f6fa"/>
+<text x="377.5" y="143.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="226.0" y="174.0" text-anchor="end" font-size="16" fill="#43586a">3</text>
+<rect x="234" y="153" width="40" height="30" fill="#d0dbea"/>
+<text x="254.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="275" y="153" width="40" height="30" fill="#7f9bc3"/>
+<text x="295.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">13</text>
+<rect x="316" y="153" width="40" height="30" fill="#a5b9d5"/>
+<text x="336.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">7</text>
+<rect x="357" y="153" width="40" height="30" fill="#7492bd"/>
+<text x="377.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">15</text>
+<text x="226.0" y="205.0" text-anchor="end" font-size="16" fill="#43586a">4</text>
+<rect x="234" y="184" width="40" height="30" fill="#d0dbea"/>
+<text x="254.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="275" y="184" width="40" height="30" fill="#f2f6fa"/>
+<text x="295.5" y="205.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<rect x="316" y="184" width="40" height="30" fill="#dce5f0"/>
+<text x="336.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<rect x="357" y="184" width="40" height="30" fill="#5176ac"/>
+<text x="377.5" y="205.0" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">22</text>
+<text x="316.0" y="239.0" text-anchor="middle" font-size="16" fill="#334155">17/80 on candidate 1</text>
+<text x="518.0" y="58.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">Naming knockout</text>
+<text x="456.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">A</text>
+<text x="497.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">B</text>
+<text x="538.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">C</text>
+<text x="579.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">D</text>
+<text x="428.0" y="112.0" text-anchor="end" font-size="16" fill="#43586a">1</text>
+<rect x="436" y="91" width="40" height="30" fill="#f2f6fa"/>
+<text x="456.5" y="112.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<rect x="477" y="91" width="40" height="30" fill="#f2f6fa"/>
+<text x="497.5" y="112.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<rect x="518" y="91" width="40" height="30" fill="#f2f6fa"/>
+<text x="538.5" y="112.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<rect x="559" y="91" width="40" height="30" fill="#f2f6fa"/>
+<text x="579.5" y="112.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="428.0" y="143.0" text-anchor="end" font-size="16" fill="#43586a">2</text>
+<rect x="436" y="122" width="40" height="30" fill="#98aecf"/>
+<text x="456.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">9</text>
+<rect x="477" y="122" width="40" height="30" fill="#adbfd9"/>
+<text x="497.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">6</text>
+<rect x="518" y="122" width="40" height="30" fill="#d0dbea"/>
+<text x="538.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="559" y="122" width="40" height="30" fill="#f2f6fa"/>
+<text x="579.5" y="143.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="428.0" y="174.0" text-anchor="end" font-size="16" fill="#43586a">3</text>
+<rect x="436" y="153" width="40" height="30" fill="#f2f6fa"/>
+<text x="456.5" y="174.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<rect x="477" y="153" width="40" height="30" fill="#f2f6fa"/>
+<text x="497.5" y="174.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<rect x="518" y="153" width="40" height="30" fill="#8ba4c8"/>
+<text x="538.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">11</text>
+<rect x="559" y="153" width="40" height="30" fill="#d0dbea"/>
+<text x="579.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<text x="428.0" y="205.0" text-anchor="end" font-size="16" fill="#43586a">4</text>
+<rect x="436" y="184" width="40" height="30" fill="#5176ac"/>
+<text x="456.5" y="205.0" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">22</text>
+<rect x="477" y="184" width="40" height="30" fill="#f2f6fa"/>
+<text x="497.5" y="205.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<rect x="518" y="184" width="40" height="30" fill="#35609f"/>
+<text x="538.5" y="205.0" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">28</text>
+<rect x="559" y="184" width="40" height="30" fill="#f2f6fa"/>
+<text x="579.5" y="205.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="518.0" y="239.0" text-anchor="middle" font-size="16" fill="#334155">5/80 on candidate 1</text>
+<text x="720.0" y="58.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">Random knockout</text>
+<text x="658.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">A</text>
+<text x="699.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">B</text>
+<text x="740.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">C</text>
+<text x="781.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">D</text>
+<text x="630.0" y="112.0" text-anchor="end" font-size="16" fill="#43586a">1</text>
+<rect x="638" y="91" width="40" height="30" fill="#dce5f0"/>
+<text x="658.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<rect x="679" y="91" width="40" height="30" fill="#dce5f0"/>
+<text x="699.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<rect x="720" y="91" width="40" height="30" fill="#d0dbea"/>
+<text x="740.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="761" y="91" width="40" height="30" fill="#f2f6fa"/>
+<text x="781.5" y="112.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="630.0" y="143.0" text-anchor="end" font-size="16" fill="#43586a">2</text>
+<rect x="638" y="122" width="40" height="30" fill="#dce5f0"/>
+<text x="658.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<rect x="679" y="122" width="40" height="30" fill="#c6d3e5"/>
+<text x="699.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">3</text>
+<rect x="720" y="122" width="40" height="30" fill="#c6d3e5"/>
+<text x="740.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">3</text>
+<rect x="761" y="122" width="40" height="30" fill="#f2f6fa"/>
+<text x="781.5" y="143.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="630.0" y="174.0" text-anchor="end" font-size="16" fill="#43586a">3</text>
+<rect x="638" y="153" width="40" height="30" fill="#d0dbea"/>
+<text x="658.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="679" y="153" width="40" height="30" fill="#c6d3e5"/>
+<text x="699.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">3</text>
+<rect x="720" y="153" width="40" height="30" fill="#b4c5dc"/>
+<text x="740.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">5</text>
+<rect x="761" y="153" width="40" height="30" fill="#dce5f0"/>
+<text x="781.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<text x="630.0" y="205.0" text-anchor="end" font-size="16" fill="#43586a">4</text>
+<rect x="638" y="184" width="40" height="30" fill="#9eb3d2"/>
+<text x="658.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">8</text>
+<rect x="679" y="184" width="40" height="30" fill="#c6d3e5"/>
+<text x="699.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">3</text>
+<rect x="720" y="184" width="40" height="30" fill="#10428d"/>
+<text x="740.5" y="205.0" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">37</text>
+<rect x="761" y="184" width="40" height="30" fill="#91a9cb"/>
+<text x="781.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">10</text>
+<text x="720.0" y="239.0" text-anchor="middle" font-size="16" fill="#334155">22/80 on candidate 1</text>
+<text x="922.0" y="58.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">Top-XOR ×2</text>
+<text x="860.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">A</text>
+<text x="901.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">B</text>
+<text x="942.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">C</text>
+<text x="983.5" y="83.0" text-anchor="middle" font-size="16" fill="#43586a">D</text>
+<text x="832.0" y="112.0" text-anchor="end" font-size="16" fill="#43586a">1</text>
+<rect x="840" y="91" width="40" height="30" fill="#d0dbea"/>
+<text x="860.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="881" y="91" width="40" height="30" fill="#dce5f0"/>
+<text x="901.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<rect x="922" y="91" width="40" height="30" fill="#d0dbea"/>
+<text x="942.5" y="112.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="963" y="91" width="40" height="30" fill="#f2f6fa"/>
+<text x="983.5" y="112.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="832.0" y="143.0" text-anchor="end" font-size="16" fill="#43586a">2</text>
+<rect x="840" y="122" width="40" height="30" fill="#dce5f0"/>
+<text x="860.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">1</text>
+<rect x="881" y="122" width="40" height="30" fill="#a5b9d5"/>
+<text x="901.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">7</text>
+<rect x="922" y="122" width="40" height="30" fill="#98aecf"/>
+<text x="942.5" y="143.0" text-anchor="middle" font-size="18" fill="#10283f">9</text>
+<rect x="963" y="122" width="40" height="30" fill="#f2f6fa"/>
+<text x="983.5" y="143.0" text-anchor="middle" font-size="18" fill="#8494a5">0</text>
+<text x="832.0" y="174.0" text-anchor="end" font-size="16" fill="#43586a">3</text>
+<rect x="840" y="153" width="40" height="30" fill="#d0dbea"/>
+<text x="860.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">2</text>
+<rect x="881" y="153" width="40" height="30" fill="#bdcce0"/>
+<text x="901.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">4</text>
+<rect x="922" y="153" width="40" height="30" fill="#c6d3e5"/>
+<text x="942.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">3</text>
+<rect x="963" y="153" width="40" height="30" fill="#c6d3e5"/>
+<text x="983.5" y="174.0" text-anchor="middle" font-size="18" fill="#10283f">3</text>
+<text x="832.0" y="205.0" text-anchor="end" font-size="16" fill="#43586a">4</text>
+<rect x="840" y="184" width="40" height="30" fill="#98aecf"/>
+<text x="860.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">9</text>
+<rect x="881" y="184" width="40" height="30" fill="#adbfd9"/>
+<text x="901.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">6</text>
+<rect x="922" y="184" width="40" height="30" fill="#4c72aa"/>
+<text x="942.5" y="205.0" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">23</text>
+<rect x="963" y="184" width="40" height="30" fill="#9eb3d2"/>
+<text x="983.5" y="205.0" text-anchor="middle" font-size="18" fill="#10283f">8</text>
+<text x="922.0" y="239.0" text-anchor="middle" font-size="16" fill="#334155">31/80 on candidate 1</text>
+<line x1="10.0" y1="258.0" x2="1010.0" y2="258.0" stroke="#b1c2d1" stroke-width="1.5"/>
+<text x="10.0" y="290.0" text-anchor="start" font-size="23" fill="#10283f" font-weight="700">B   Can four answers identify the edit?</text>
+<text x="1010.0" y="290.0" text-anchor="end" font-size="17" fill="#334155">Clean, XOR knockout or naming knockout</text>
+<text x="10.0" y="318.0" text-anchor="start" font-size="17" fill="#43586a">Held-out log loss in nats by topic. Lower is better.</text>
+<text x="1010.0" y="318.0" text-anchor="end" font-size="17" fill="#334155">Uniform prediction   1.099 nats  /  33.3% correct</text>
+<text x="10.0" y="353.0" text-anchor="start" font-size="17" fill="#10283f" font-weight="700">Decoder sees</text>
+<text x="263.0" y="353.0" text-anchor="middle" font-size="17" fill="#10283f" font-weight="700">Food</text>
+<text x="378.0" y="353.0" text-anchor="middle" font-size="17" fill="#10283f" font-weight="700">Movies</text>
+<text x="493.0" y="353.0" text-anchor="middle" font-size="17" fill="#10283f" font-weight="700">Fairy tales</text>
+<text x="608.0" y="353.0" text-anchor="middle" font-size="17" fill="#10283f" font-weight="700">Musicals</text>
+<text x="723.0" y="353.0" text-anchor="middle" font-size="17" fill="#10283f" font-weight="700">Countries</text>
+<text x="854.0" y="353.0" text-anchor="middle" font-size="17" fill="#10283f" font-weight="700">Mean loss</text>
+<text x="965.0" y="353.0" text-anchor="middle" font-size="17" fill="#10283f" font-weight="700">Correct</text>
+<line x1="10.0" y1="363.0" x2="1010.0" y2="363.0" stroke="#b1c2d1" stroke-width="1"/>
+<text x="10.0" y="391.0" text-anchor="start" font-size="18" fill="#10283f">Clue category</text>
+<rect x="207" y="367" width="112" height="36" fill="#dcf3ef"/>
+<text x="263.0" y="391.0" text-anchor="middle" font-size="18" fill="#075b52">1.086</text>
+<rect x="322" y="367" width="112" height="36" fill="#fff0db"/>
+<text x="378.0" y="391.0" text-anchor="middle" font-size="18" fill="#8a4206">1.143</text>
+<rect x="437" y="367" width="112" height="36" fill="#dcf3ef"/>
+<text x="493.0" y="391.0" text-anchor="middle" font-size="18" fill="#075b52">1.076</text>
+<rect x="552" y="367" width="112" height="36" fill="#dcf3ef"/>
+<text x="608.0" y="391.0" text-anchor="middle" font-size="18" fill="#075b52">1.071</text>
+<rect x="667" y="367" width="112" height="36" fill="#fff0db"/>
+<text x="723.0" y="391.0" text-anchor="middle" font-size="18" fill="#8a4206">1.128</text>
+<text x="854.0" y="391.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">1.101</text>
+<text x="965.0" y="391.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">37.9%</text>
+<text x="10.0" y="430.0" text-anchor="start" font-size="18" fill="#10283f">Candidate category</text>
+<rect x="207" y="406" width="112" height="36" fill="#fff0db"/>
+<text x="263.0" y="430.0" text-anchor="middle" font-size="18" fill="#8a4206">1.191</text>
+<rect x="322" y="406" width="112" height="36" fill="#dcf3ef"/>
+<text x="378.0" y="430.0" text-anchor="middle" font-size="18" fill="#075b52">0.937</text>
+<rect x="437" y="406" width="112" height="36" fill="#dcf3ef"/>
+<text x="493.0" y="430.0" text-anchor="middle" font-size="18" fill="#075b52">0.989</text>
+<rect x="552" y="406" width="112" height="36" fill="#fff0db"/>
+<text x="608.0" y="430.0" text-anchor="middle" font-size="18" fill="#8a4206">1.181</text>
+<rect x="667" y="406" width="112" height="36" fill="#dcf3ef"/>
+<text x="723.0" y="430.0" text-anchor="middle" font-size="18" fill="#075b52">0.926</text>
+<text x="854.0" y="430.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">1.045</text>
+<text x="965.0" y="430.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">46.5%</text>
+<text x="10.0" y="469.0" text-anchor="start" font-size="18" fill="#10283f" font-weight="700">Answer letter only</text>
+<rect x="207" y="445" width="112" height="36" fill="#fff0db"/>
+<text x="263.0" y="469.0" text-anchor="middle" font-size="18" fill="#8a4206">1.207</text>
+<rect x="322" y="445" width="112" height="36" fill="#dcf3ef"/>
+<text x="378.0" y="469.0" text-anchor="middle" font-size="18" fill="#075b52">0.810</text>
+<rect x="437" y="445" width="112" height="36" fill="#fff0db"/>
+<text x="493.0" y="469.0" text-anchor="middle" font-size="18" fill="#8a4206">1.522</text>
+<rect x="552" y="445" width="112" height="36" fill="#dcf3ef"/>
+<text x="608.0" y="469.0" text-anchor="middle" font-size="18" fill="#075b52">0.763</text>
+<rect x="667" y="445" width="112" height="36" fill="#dcf3ef"/>
+<text x="723.0" y="469.0" text-anchor="middle" font-size="18" fill="#075b52">0.872</text>
+<text x="854.0" y="469.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">1.035</text>
+<text x="965.0" y="469.0" text-anchor="middle" font-size="18" fill="#10283f" font-weight="700">57.3%</text>
+<text x="10.0" y="512.0" text-anchor="start" font-size="17" fill="#334155">One query per clue type. Each fold excludes the whole test topic. Green cells beat uniform prediction.</text>
+</svg>

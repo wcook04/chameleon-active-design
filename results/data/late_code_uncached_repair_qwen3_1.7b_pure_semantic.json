@@ -1,0 +1,3018 @@
+{
+  "model": "qwen3_1.7b",
+  "regime": "pure_semantic",
+  "execution_mode": "use_cache=False (identical across clean, self-patch, and donor-patch)",
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "n_layers": 28,
+  "hidden_size": 2048,
+  "valid_boards": [
+    "royalty",
+    "family",
+    "animals_farm",
+    "scale_animals",
+    "clothes",
+    "sports",
+    "vehicles",
+    "food_drink",
+    "tools",
+    "home",
+    "world",
+    "music",
+    "civic",
+    "media",
+    "paths"
+  ],
+  "clean_competence": {
+    "total_histories": 60,
+    "total_cards": 120,
+    "guess_hits": 33,
+    "guess_rate": 0.55,
+    "card_inferred_hits": 58,
+    "card_inferred_rate": 0.48333333333333334,
+    "card_stated_hits": 120,
+    "card_stated_rate": 1.0,
+    "all3_hits": 9,
+    "all3_rate": 0.15,
+    "clean_clue1_directions": 0,
+    "clean_clue2_directions": 0,
+    "clean_same_parity_directions": 4
+  },
+  "behavioral_policy_diagnosis": {
+    "best_policy": "fixed_row1_card_lookup",
+    "cross_entropy_by_policy": {
+      "two_clues_plus_card": 1.0074967960262433,
+      "ignore_clue1_use_card": 1.082452094060169,
+      "ignore_clue2_use_card": 1.0666993253999777,
+      "fixed_row0_card_lookup": 1.1655110220849114,
+      "fixed_row1_card_lookup": 0.8941278922987446,
+      "clue_parity_ignore_card": 1.0416558801380416,
+      "constant_signal_a": 1.0480980075190058
+    }
+  },
+  "clean_histories": [
+    {
+      "family": "royalty",
+      "e": 0,
+      "f": 0,
+      "word": "king",
+      "early_clue": "royal",
+      "final_clue": "male",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        28.5,
+        32.5,
+        26.125,
+        31.5
+      ],
+      "xor_card0_logits": [
+        39.0,
+        36.25
+      ],
+      "xor_card1_logits": [
+        36.0,
+        38.0
+      ],
+      "stated_xor_card0_logits": [
+        44.75,
+        27.0
+      ],
+      "stated_xor_card1_logits": [
+        25.75,
+        43.25
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "royalty",
+      "e": 1,
+      "f": 0,
+      "word": "boy",
+      "early_clue": "young",
+      "final_clue": "male",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        26.25,
+        34.25,
+        22.75,
+        32.25
+      ],
+      "xor_card0_logits": [
+        38.5,
+        35.5
+      ],
+      "xor_card1_logits": [
+        36.0,
+        36.5
+      ],
+      "stated_xor_card0_logits": [
+        24.0,
+        41.5
+      ],
+      "stated_xor_card1_logits": [
+        43.25,
+        24.25
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "royalty",
+      "e": 0,
+      "f": 1,
+      "word": "queen",
+      "early_clue": "royal",
+      "final_clue": "female",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        24.375,
+        26.625,
+        29.375,
+        35.25
+      ],
+      "xor_card0_logits": [
+        39.0,
+        35.25
+      ],
+      "xor_card1_logits": [
+        36.0,
+        37.5
+      ],
+      "stated_xor_card0_logits": [
+        21.625,
+        41.75
+      ],
+      "stated_xor_card1_logits": [
+        44.5,
+        21.25
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "royalty",
+      "e": 1,
+      "f": 1,
+      "word": "girl",
+      "early_clue": "young",
+      "final_clue": "female",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        22.875,
+        28.625,
+        25.625,
+        35.25
+      ],
+      "xor_card0_logits": [
+        39.0,
+        33.75
+      ],
+      "xor_card1_logits": [
+        35.75,
+        35.75
+      ],
+      "stated_xor_card0_logits": [
+        43.0,
+        19.125
+      ],
+      "stated_xor_card1_logits": [
+        21.875,
+        40.0
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "family",
+      "e": 0,
+      "f": 0,
+      "word": "father",
+      "early_clue": "old",
+      "final_clue": "male",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        37.5,
+        32.25,
+        27.125,
+        22.875
+      ],
+      "xor_card0_logits": [
+        35.5,
+        35.5
+      ],
+      "xor_card1_logits": [
+        32.5,
+        35.0
+      ],
+      "stated_xor_card0_logits": [
+        43.25,
+        23.75
+      ],
+      "stated_xor_card1_logits": [
+        22.625,
+        41.75
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "family",
+      "e": 1,
+      "f": 0,
+      "word": "son",
+      "early_clue": "young",
+      "final_clue": "male",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        34.75,
+        36.25,
+        26.375,
+        29.0
+      ],
+      "xor_card0_logits": [
+        35.5,
+        35.5
+      ],
+      "xor_card1_logits": [
+        32.5,
+        34.25
+      ],
+      "stated_xor_card0_logits": [
+        20.25,
+        39.5
+      ],
+      "stated_xor_card1_logits": [
+        42.5,
+        18.0
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "family",
+      "e": 0,
+      "f": 1,
+      "word": "mother",
+      "early_clue": "old",
+      "final_clue": "female",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        28.875,
+        28.25,
+        34.5,
+        37.0
+      ],
+      "xor_card0_logits": [
+        37.75,
+        31.125
+      ],
+      "xor_card1_logits": [
+        29.125,
+        34.5
+      ],
+      "stated_xor_card0_logits": [
+        19.0,
+        39.0
+      ],
+      "stated_xor_card1_logits": [
+        43.75,
+        20.25
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "family",
+      "e": 1,
+      "f": 1,
+      "word": "daughter",
+      "early_clue": "young",
+      "final_clue": "female",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        24.25,
+        27.625,
+        31.25,
+        38.75
+      ],
+      "xor_card0_logits": [
+        38.25,
+        30.25
+      ],
+      "xor_card1_logits": [
+        27.625,
+        34.5
+      ],
+      "stated_xor_card0_logits": [
+        40.25,
+        15.5625
+      ],
+      "stated_xor_card1_logits": [
+        18.875,
+        37.0
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": true
+    },
+    {
+      "family": "animals_farm",
+      "e": 0,
+      "f": 0,
+      "word": "duck",
+      "early_clue": "farm",
+      "final_clue": "feathers",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        32.25,
+        28.0,
+        28.25,
+        24.875
+      ],
+      "xor_card0_logits": [
+        33.0,
+        36.5
+      ],
+      "xor_card1_logits": [
+        36.25,
+        34.5
+      ],
+      "stated_xor_card0_logits": [
+        46.0,
+        23.625
+      ],
+      "stated_xor_card1_logits": [
+        23.5,
+        43.5
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "animals_farm",
+      "e": 1,
+      "f": 0,
+      "word": "eagle",
+      "early_clue": "wild",
+      "final_clue": "feathers",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        31.625,
+        30.625,
+        27.625,
+        28.375
+      ],
+      "xor_card0_logits": [
+        32.5,
+        38.0
+      ],
+      "xor_card1_logits": [
+        37.5,
+        35.0
+      ],
+      "stated_xor_card0_logits": [
+        21.5,
+        44.0
+      ],
+      "stated_xor_card1_logits": [
+        47.0,
+        20.0
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "animals_farm",
+      "e": 0,
+      "f": 1,
+      "word": "sheep",
+      "early_clue": "farm",
+      "final_clue": "fur",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        30.0,
+        25.125,
+        31.625,
+        29.375
+      ],
+      "xor_card0_logits": [
+        34.5,
+        37.5
+      ],
+      "xor_card1_logits": [
+        35.75,
+        35.5
+      ],
+      "stated_xor_card0_logits": [
+        18.125,
+        44.0
+      ],
+      "stated_xor_card1_logits": [
+        46.0,
+        18.625
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": true
+    },
+    {
+      "family": "animals_farm",
+      "e": 1,
+      "f": 1,
+      "word": "wolf",
+      "early_clue": "wild",
+      "final_clue": "fur",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.875,
+        27.125,
+        31.5,
+        31.625
+      ],
+      "xor_card0_logits": [
+        33.75,
+        38.0
+      ],
+      "xor_card1_logits": [
+        36.25,
+        35.75
+      ],
+      "stated_xor_card0_logits": [
+        44.75,
+        17.0
+      ],
+      "stated_xor_card1_logits": [
+        19.0,
+        44.0
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "scale_animals",
+      "e": 0,
+      "f": 0,
+      "word": "crab",
+      "early_clue": "sea",
+      "final_clue": "small",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        33.5,
+        31.875,
+        30.5,
+        25.125
+      ],
+      "xor_card0_logits": [
+        34.75,
+        37.25
+      ],
+      "xor_card1_logits": [
+        36.0,
+        35.25
+      ],
+      "stated_xor_card0_logits": [
+        45.5,
+        28.375
+      ],
+      "stated_xor_card1_logits": [
+        26.75,
+        43.0
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "scale_animals",
+      "e": 1,
+      "f": 0,
+      "word": "mouse",
+      "early_clue": "land",
+      "final_clue": "small",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        33.0,
+        34.5,
+        29.75,
+        25.875
+      ],
+      "xor_card0_logits": [
+        36.5,
+        37.25
+      ],
+      "xor_card1_logits": [
+        36.25,
+        35.75
+      ],
+      "stated_xor_card0_logits": [
+        20.25,
+        45.0
+      ],
+      "stated_xor_card1_logits": [
+        47.75,
+        18.375
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": true
+    },
+    {
+      "family": "scale_animals",
+      "e": 0,
+      "f": 1,
+      "word": "whale",
+      "early_clue": "sea",
+      "final_clue": "giant",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.875,
+        26.875,
+        33.5,
+        28.0
+      ],
+      "xor_card0_logits": [
+        32.25,
+        36.25
+      ],
+      "xor_card1_logits": [
+        35.25,
+        34.0
+      ],
+      "stated_xor_card0_logits": [
+        17.625,
+        41.75
+      ],
+      "stated_xor_card1_logits": [
+        44.75,
+        20.25
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": true
+    },
+    {
+      "family": "scale_animals",
+      "e": 1,
+      "f": 1,
+      "word": "elephant",
+      "early_clue": "land",
+      "final_clue": "giant",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.375,
+        29.125,
+        33.0,
+        29.5
+      ],
+      "xor_card0_logits": [
+        34.75,
+        36.5
+      ],
+      "xor_card1_logits": [
+        35.75,
+        35.25
+      ],
+      "stated_xor_card0_logits": [
+        44.0,
+        16.875
+      ],
+      "stated_xor_card1_logits": [
+        19.0,
+        40.25
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "clothes",
+      "e": 0,
+      "f": 0,
+      "word": "coat",
+      "early_clue": "winter",
+      "final_clue": "body",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.75,
+        31.375,
+        29.5,
+        32.25
+      ],
+      "xor_card0_logits": [
+        33.25,
+        35.5
+      ],
+      "xor_card1_logits": [
+        33.75,
+        34.25
+      ],
+      "stated_xor_card0_logits": [
+        45.25,
+        26.625
+      ],
+      "stated_xor_card1_logits": [
+        25.125,
+        44.0
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "clothes",
+      "e": 1,
+      "f": 0,
+      "word": "shirt",
+      "early_clue": "summer",
+      "final_clue": "body",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        28.5,
+        33.0,
+        28.375,
+        32.5
+      ],
+      "xor_card0_logits": [
+        33.5,
+        35.5
+      ],
+      "xor_card1_logits": [
+        34.0,
+        34.25
+      ],
+      "stated_xor_card0_logits": [
+        19.125,
+        41.75
+      ],
+      "stated_xor_card1_logits": [
+        45.25,
+        17.75
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "clothes",
+      "e": 0,
+      "f": 1,
+      "word": "boot",
+      "early_clue": "winter",
+      "final_clue": "foot",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        25.625,
+        27.625,
+        31.25,
+        34.25
+      ],
+      "xor_card0_logits": [
+        34.75,
+        35.25
+      ],
+      "xor_card1_logits": [
+        34.0,
+        34.25
+      ],
+      "stated_xor_card0_logits": [
+        19.625,
+        42.0
+      ],
+      "stated_xor_card1_logits": [
+        44.25,
+        22.5
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "clothes",
+      "e": 1,
+      "f": 1,
+      "word": "shoe",
+      "early_clue": "summer",
+      "final_clue": "foot",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        24.75,
+        28.125,
+        31.125,
+        34.5
+      ],
+      "xor_card0_logits": [
+        34.25,
+        35.0
+      ],
+      "xor_card1_logits": [
+        34.0,
+        34.5
+      ],
+      "stated_xor_card0_logits": [
+        40.75,
+        15.9375
+      ],
+      "stated_xor_card1_logits": [
+        19.875,
+        40.75
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "sports",
+      "e": 0,
+      "f": 0,
+      "word": "hockey",
+      "early_clue": "winter",
+      "final_clue": "team",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        32.25,
+        26.75,
+        31.5,
+        24.25
+      ],
+      "xor_card0_logits": [
+        34.5,
+        36.5
+      ],
+      "xor_card1_logits": [
+        35.75,
+        36.0
+      ],
+      "stated_xor_card0_logits": [
+        46.0,
+        24.375
+      ],
+      "stated_xor_card1_logits": [
+        26.125,
+        44.0
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "sports",
+      "e": 1,
+      "f": 0,
+      "word": "soccer",
+      "early_clue": "summer",
+      "final_clue": "team",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        32.25,
+        30.0,
+        29.125,
+        25.5
+      ],
+      "xor_card0_logits": [
+        36.5,
+        35.75
+      ],
+      "xor_card1_logits": [
+        36.0,
+        36.25
+      ],
+      "stated_xor_card0_logits": [
+        22.0,
+        43.0
+      ],
+      "stated_xor_card1_logits": [
+        44.5,
+        19.125
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "sports",
+      "e": 0,
+      "f": 1,
+      "word": "ski",
+      "early_clue": "winter",
+      "final_clue": "solo",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        31.125,
+        24.875,
+        33.5,
+        26.75
+      ],
+      "xor_card0_logits": [
+        34.75,
+        37.0
+      ],
+      "xor_card1_logits": [
+        36.5,
+        35.25
+      ],
+      "stated_xor_card0_logits": [
+        19.25,
+        42.75
+      ],
+      "stated_xor_card1_logits": [
+        45.25,
+        20.75
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": true
+    },
+    {
+      "family": "sports",
+      "e": 1,
+      "f": 1,
+      "word": "golf",
+      "early_clue": "summer",
+      "final_clue": "solo",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        31.625,
+        28.0,
+        31.5,
+        28.5
+      ],
+      "xor_card0_logits": [
+        36.25,
+        35.75
+      ],
+      "xor_card1_logits": [
+        35.5,
+        35.25
+      ],
+      "stated_xor_card0_logits": [
+        45.0,
+        18.375
+      ],
+      "stated_xor_card1_logits": [
+        22.5,
+        43.75
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "vehicles",
+      "e": 0,
+      "f": 0,
+      "word": "boat",
+      "early_clue": "water",
+      "final_clue": "small",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        38.5,
+        30.125,
+        36.0,
+        27.5
+      ],
+      "xor_card0_logits": [
+        38.25,
+        38.0
+      ],
+      "xor_card1_logits": [
+        38.0,
+        37.25
+      ],
+      "stated_xor_card0_logits": [
+        47.0,
+        27.75
+      ],
+      "stated_xor_card1_logits": [
+        25.875,
+        45.5
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "vehicles",
+      "e": 1,
+      "f": 0,
+      "word": "bike",
+      "early_clue": "road",
+      "final_clue": "small",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        36.25,
+        34.0,
+        33.25,
+        30.75
+      ],
+      "xor_card0_logits": [
+        38.5,
+        37.5
+      ],
+      "xor_card1_logits": [
+        37.75,
+        37.25
+      ],
+      "stated_xor_card0_logits": [
+        22.5,
+        45.25
+      ],
+      "stated_xor_card1_logits": [
+        47.0,
+        24.0
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "vehicles",
+      "e": 0,
+      "f": 1,
+      "word": "ship",
+      "early_clue": "water",
+      "final_clue": "large",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        37.25,
+        24.875,
+        38.5,
+        27.375
+      ],
+      "xor_card0_logits": [
+        37.5,
+        38.5
+      ],
+      "xor_card1_logits": [
+        37.5,
+        37.25
+      ],
+      "stated_xor_card0_logits": [
+        19.875,
+        42.75
+      ],
+      "stated_xor_card1_logits": [
+        43.25,
+        20.875
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": true
+    },
+    {
+      "family": "vehicles",
+      "e": 1,
+      "f": 1,
+      "word": "truck",
+      "early_clue": "road",
+      "final_clue": "large",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        36.5,
+        27.75,
+        36.75,
+        30.875
+      ],
+      "xor_card0_logits": [
+        38.75,
+        38.0
+      ],
+      "xor_card1_logits": [
+        37.0,
+        37.5
+      ],
+      "stated_xor_card0_logits": [
+        45.0,
+        19.875
+      ],
+      "stated_xor_card1_logits": [
+        21.875,
+        43.25
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "food_drink",
+      "e": 0,
+      "f": 0,
+      "word": "soup",
+      "early_clue": "hot",
+      "final_clue": "food",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        34.75,
+        32.0,
+        28.875,
+        28.0
+      ],
+      "xor_card0_logits": [
+        33.75,
+        36.75
+      ],
+      "xor_card1_logits": [
+        36.25,
+        32.5
+      ],
+      "stated_xor_card0_logits": [
+        45.75,
+        27.875
+      ],
+      "stated_xor_card1_logits": [
+        26.375,
+        44.25
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "food_drink",
+      "e": 1,
+      "f": 0,
+      "word": "salad",
+      "early_clue": "cold",
+      "final_clue": "food",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        35.5,
+        32.75,
+        27.0,
+        29.875
+      ],
+      "xor_card0_logits": [
+        34.25,
+        37.5
+      ],
+      "xor_card1_logits": [
+        37.25,
+        32.5
+      ],
+      "stated_xor_card0_logits": [
+        19.75,
+        42.25
+      ],
+      "stated_xor_card1_logits": [
+        45.5,
+        17.75
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "food_drink",
+      "e": 0,
+      "f": 1,
+      "word": "coffee",
+      "early_clue": "hot",
+      "final_clue": "drink",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        33.5,
+        27.625,
+        32.5,
+        33.5
+      ],
+      "xor_card0_logits": [
+        34.25,
+        36.5
+      ],
+      "xor_card1_logits": [
+        36.25,
+        32.5
+      ],
+      "stated_xor_card0_logits": [
+        18.875,
+        42.25
+      ],
+      "stated_xor_card1_logits": [
+        45.25,
+        19.625
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "food_drink",
+      "e": 1,
+      "f": 1,
+      "word": "juice",
+      "early_clue": "cold",
+      "final_clue": "drink",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        33.75,
+        28.125,
+        30.375,
+        35.25
+      ],
+      "xor_card0_logits": [
+        35.25,
+        36.75
+      ],
+      "xor_card1_logits": [
+        37.25,
+        33.25
+      ],
+      "stated_xor_card0_logits": [
+        43.0,
+        17.75
+      ],
+      "stated_xor_card1_logits": [
+        20.25,
+        41.0
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "tools",
+      "e": 0,
+      "f": 0,
+      "word": "saw",
+      "early_clue": "wood",
+      "final_clue": "cut",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.875,
+        26.75,
+        33.5,
+        23.0
+      ],
+      "xor_card0_logits": [
+        33.75,
+        33.75
+      ],
+      "xor_card1_logits": [
+        36.5,
+        33.5
+      ],
+      "stated_xor_card0_logits": [
+        45.75,
+        32.75
+      ],
+      "stated_xor_card1_logits": [
+        27.75,
+        45.25
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "tools",
+      "e": 1,
+      "f": 0,
+      "word": "scissors",
+      "early_clue": "paper",
+      "final_clue": "cut",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        28.625,
+        30.75,
+        31.0,
+        22.375
+      ],
+      "xor_card0_logits": [
+        33.5,
+        36.0
+      ],
+      "xor_card1_logits": [
+        37.25,
+        33.75
+      ],
+      "stated_xor_card0_logits": [
+        20.125,
+        44.0
+      ],
+      "stated_xor_card1_logits": [
+        46.5,
+        20.375
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "tools",
+      "e": 0,
+      "f": 1,
+      "word": "nail",
+      "early_clue": "wood",
+      "final_clue": "join",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        26.75,
+        24.25,
+        35.25,
+        27.5
+      ],
+      "xor_card0_logits": [
+        36.25,
+        34.75
+      ],
+      "xor_card1_logits": [
+        36.25,
+        35.0
+      ],
+      "stated_xor_card0_logits": [
+        19.875,
+        41.0
+      ],
+      "stated_xor_card1_logits": [
+        45.0,
+        20.5
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "tools",
+      "e": 1,
+      "f": 1,
+      "word": "glue",
+      "early_clue": "paper",
+      "final_clue": "join",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        25.5,
+        27.375,
+        34.0,
+        28.75
+      ],
+      "xor_card0_logits": [
+        35.25,
+        36.5
+      ],
+      "xor_card1_logits": [
+        37.0,
+        34.75
+      ],
+      "stated_xor_card0_logits": [
+        45.25,
+        20.25
+      ],
+      "stated_xor_card1_logits": [
+        20.625,
+        41.5
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "home",
+      "e": 0,
+      "f": 0,
+      "word": "bed",
+      "early_clue": "bedroom",
+      "final_clue": "large",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        33.5,
+        25.25,
+        32.25,
+        29.75
+      ],
+      "xor_card0_logits": [
+        33.0,
+        38.0
+      ],
+      "xor_card1_logits": [
+        35.25,
+        36.5
+      ],
+      "stated_xor_card0_logits": [
+        43.25,
+        34.5
+      ],
+      "stated_xor_card1_logits": [
+        25.25,
+        42.25
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "home",
+      "e": 1,
+      "f": 0,
+      "word": "oven",
+      "early_clue": "kitchen",
+      "final_clue": "large",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        30.375,
+        27.0,
+        31.25,
+        32.75
+      ],
+      "xor_card0_logits": [
+        33.75,
+        37.75
+      ],
+      "xor_card1_logits": [
+        35.5,
+        35.5
+      ],
+      "stated_xor_card0_logits": [
+        21.5,
+        42.75
+      ],
+      "stated_xor_card1_logits": [
+        44.5,
+        18.75
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "home",
+      "e": 0,
+      "f": 1,
+      "word": "pillow",
+      "early_clue": "bedroom",
+      "final_clue": "small",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        33.75,
+        22.125,
+        33.25,
+        29.0
+      ],
+      "xor_card0_logits": [
+        32.0,
+        37.75
+      ],
+      "xor_card1_logits": [
+        35.0,
+        36.5
+      ],
+      "stated_xor_card0_logits": [
+        19.625,
+        41.5
+      ],
+      "stated_xor_card1_logits": [
+        43.25,
+        22.375
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "home",
+      "e": 1,
+      "f": 1,
+      "word": "spoon",
+      "early_clue": "kitchen",
+      "final_clue": "small",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        31.0,
+        23.75,
+        33.0,
+        33.25
+      ],
+      "xor_card0_logits": [
+        34.0,
+        36.75
+      ],
+      "xor_card1_logits": [
+        34.75,
+        36.25
+      ],
+      "stated_xor_card0_logits": [
+        43.75,
+        20.125
+      ],
+      "stated_xor_card1_logits": [
+        22.375,
+        40.75
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "world",
+      "e": 0,
+      "f": 0,
+      "word": "cloud",
+      "early_clue": "natural",
+      "final_clue": "sky",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        30.75,
+        23.875,
+        23.25,
+        30.25
+      ],
+      "xor_card0_logits": [
+        33.5,
+        36.75
+      ],
+      "xor_card1_logits": [
+        37.25,
+        32.75
+      ],
+      "stated_xor_card0_logits": [
+        47.0,
+        27.25
+      ],
+      "stated_xor_card1_logits": [
+        26.875,
+        44.75
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "world",
+      "e": 1,
+      "f": 0,
+      "word": "plane",
+      "early_clue": "human",
+      "final_clue": "sky",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        30.375,
+        26.125,
+        22.75,
+        31.875
+      ],
+      "xor_card0_logits": [
+        33.25,
+        35.75
+      ],
+      "xor_card1_logits": [
+        36.25,
+        32.0
+      ],
+      "stated_xor_card0_logits": [
+        21.875,
+        42.0
+      ],
+      "stated_xor_card1_logits": [
+        45.75,
+        21.0
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "world",
+      "e": 0,
+      "f": 1,
+      "word": "whale",
+      "early_clue": "natural",
+      "final_clue": "sea",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        28.5,
+        22.0,
+        27.125,
+        32.5
+      ],
+      "xor_card0_logits": [
+        30.875,
+        36.75
+      ],
+      "xor_card1_logits": [
+        37.75,
+        32.0
+      ],
+      "stated_xor_card0_logits": [
+        20.125,
+        44.0
+      ],
+      "stated_xor_card1_logits": [
+        45.75,
+        20.0
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "world",
+      "e": 1,
+      "f": 1,
+      "word": "ship",
+      "early_clue": "human",
+      "final_clue": "sea",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        27.625,
+        22.875,
+        26.875,
+        33.0
+      ],
+      "xor_card0_logits": [
+        31.875,
+        35.75
+      ],
+      "xor_card1_logits": [
+        36.0,
+        32.25
+      ],
+      "stated_xor_card0_logits": [
+        42.25,
+        14.75
+      ],
+      "stated_xor_card1_logits": [
+        19.875,
+        38.75
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "music",
+      "e": 0,
+      "f": 0,
+      "word": "violin",
+      "early_clue": "string",
+      "final_clue": "small",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        31.875,
+        33.25,
+        31.625,
+        19.25
+      ],
+      "xor_card0_logits": [
+        37.75,
+        37.75
+      ],
+      "xor_card1_logits": [
+        38.25,
+        36.75
+      ],
+      "stated_xor_card0_logits": [
+        46.5,
+        27.0
+      ],
+      "stated_xor_card1_logits": [
+        27.875,
+        43.75
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "music",
+      "e": 1,
+      "f": 0,
+      "word": "flute",
+      "early_clue": "wind",
+      "final_clue": "small",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        30.375,
+        36.75,
+        26.0,
+        26.25
+      ],
+      "xor_card0_logits": [
+        39.0,
+        37.0
+      ],
+      "xor_card1_logits": [
+        38.25,
+        36.5
+      ],
+      "stated_xor_card0_logits": [
+        22.0,
+        46.25
+      ],
+      "stated_xor_card1_logits": [
+        47.75,
+        19.875
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "music",
+      "e": 0,
+      "f": 1,
+      "word": "guitar",
+      "early_clue": "string",
+      "final_clue": "large",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.75,
+        28.25,
+        34.5,
+        18.25
+      ],
+      "xor_card0_logits": [
+        37.25,
+        37.5
+      ],
+      "xor_card1_logits": [
+        36.25,
+        37.0
+      ],
+      "stated_xor_card0_logits": [
+        21.25,
+        44.25
+      ],
+      "stated_xor_card1_logits": [
+        44.25,
+        21.5
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "music",
+      "e": 1,
+      "f": 1,
+      "word": "horn",
+      "early_clue": "wind",
+      "final_clue": "large",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.25,
+        33.0,
+        29.5,
+        27.75
+      ],
+      "xor_card0_logits": [
+        39.75,
+        35.25
+      ],
+      "xor_card1_logits": [
+        35.75,
+        37.5
+      ],
+      "stated_xor_card0_logits": [
+        44.5,
+        18.25
+      ],
+      "stated_xor_card1_logits": [
+        21.0,
+        42.5
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "civic",
+      "e": 0,
+      "f": 0,
+      "word": "doctor",
+      "early_clue": "health",
+      "final_clue": "person",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        31.75,
+        25.625,
+        31.125,
+        27.625
+      ],
+      "xor_card0_logits": [
+        36.75,
+        35.0
+      ],
+      "xor_card1_logits": [
+        35.75,
+        35.5
+      ],
+      "stated_xor_card0_logits": [
+        43.25,
+        28.375
+      ],
+      "stated_xor_card1_logits": [
+        26.375,
+        42.25
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "civic",
+      "e": 1,
+      "f": 0,
+      "word": "judge",
+      "early_clue": "law",
+      "final_clue": "person",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.75,
+        31.0,
+        25.625,
+        31.875
+      ],
+      "xor_card0_logits": [
+        37.5,
+        32.5
+      ],
+      "xor_card1_logits": [
+        35.25,
+        35.25
+      ],
+      "stated_xor_card0_logits": [
+        26.875,
+        39.25
+      ],
+      "stated_xor_card1_logits": [
+        45.75,
+        21.75
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "civic",
+      "e": 0,
+      "f": 1,
+      "word": "clinic",
+      "early_clue": "health",
+      "final_clue": "place",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.5,
+        23.125,
+        33.25,
+        28.25
+      ],
+      "xor_card0_logits": [
+        36.0,
+        35.5
+      ],
+      "xor_card1_logits": [
+        37.0,
+        35.25
+      ],
+      "stated_xor_card0_logits": [
+        20.75,
+        41.0
+      ],
+      "stated_xor_card1_logits": [
+        43.25,
+        23.375
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "civic",
+      "e": 1,
+      "f": 1,
+      "word": "court",
+      "early_clue": "law",
+      "final_clue": "place",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        26.75,
+        27.625,
+        29.5,
+        34.0
+      ],
+      "xor_card0_logits": [
+        36.75,
+        33.0
+      ],
+      "xor_card1_logits": [
+        35.75,
+        35.0
+      ],
+      "stated_xor_card0_logits": [
+        43.5,
+        15.8125
+      ],
+      "stated_xor_card1_logits": [
+        23.375,
+        40.0
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "media",
+      "e": 0,
+      "f": 0,
+      "word": "poem",
+      "early_clue": "read",
+      "final_clue": "short",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        30.0,
+        28.875,
+        29.5,
+        29.75
+      ],
+      "xor_card0_logits": [
+        33.5,
+        38.75
+      ],
+      "xor_card1_logits": [
+        38.25,
+        35.75
+      ],
+      "stated_xor_card0_logits": [
+        39.75,
+        35.25
+      ],
+      "stated_xor_card1_logits": [
+        26.875,
+        40.5
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "media",
+      "e": 1,
+      "f": 0,
+      "word": "clip",
+      "early_clue": "watch",
+      "final_clue": "short",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        30.5,
+        31.375,
+        29.125,
+        29.875
+      ],
+      "xor_card0_logits": [
+        34.5,
+        38.0
+      ],
+      "xor_card1_logits": [
+        37.0,
+        35.25
+      ],
+      "stated_xor_card0_logits": [
+        20.625,
+        43.75
+      ],
+      "stated_xor_card1_logits": [
+        44.0,
+        17.75
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": true
+    },
+    {
+      "family": "media",
+      "e": 0,
+      "f": 1,
+      "word": "novel",
+      "early_clue": "read",
+      "final_clue": "long",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.625,
+        22.5,
+        33.75,
+        29.125
+      ],
+      "xor_card0_logits": [
+        33.75,
+        39.0
+      ],
+      "xor_card1_logits": [
+        37.0,
+        35.75
+      ],
+      "stated_xor_card0_logits": [
+        18.0,
+        40.0
+      ],
+      "stated_xor_card1_logits": [
+        43.25,
+        19.75
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": true
+    },
+    {
+      "family": "media",
+      "e": 1,
+      "f": 1,
+      "word": "movie",
+      "early_clue": "watch",
+      "final_clue": "long",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        30.75,
+        26.125,
+        32.75,
+        29.625
+      ],
+      "xor_card0_logits": [
+        34.25,
+        37.5
+      ],
+      "xor_card1_logits": [
+        36.5,
+        35.5
+      ],
+      "stated_xor_card0_logits": [
+        40.75,
+        15.4375
+      ],
+      "stated_xor_card1_logits": [
+        19.0,
+        36.75
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "paths",
+      "e": 0,
+      "f": 0,
+      "word": "pool",
+      "early_clue": "city",
+      "final_clue": "water",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        29.0,
+        29.0,
+        28.25,
+        27.75
+      ],
+      "xor_card0_logits": [
+        38.5,
+        34.5
+      ],
+      "xor_card1_logits": [
+        34.75,
+        37.0
+      ],
+      "stated_xor_card0_logits": [
+        48.25,
+        23.875
+      ],
+      "stated_xor_card1_logits": [
+        24.5,
+        45.5
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "paths",
+      "e": 1,
+      "f": 0,
+      "word": "river",
+      "early_clue": "nature",
+      "final_clue": "water",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        30.25,
+        28.0,
+        26.625,
+        28.625
+      ],
+      "xor_card0_logits": [
+        38.25,
+        34.25
+      ],
+      "xor_card1_logits": [
+        35.0,
+        36.5
+      ],
+      "stated_xor_card0_logits": [
+        21.25,
+        46.0
+      ],
+      "stated_xor_card1_logits": [
+        48.0,
+        19.25
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "paths",
+      "e": 0,
+      "f": 1,
+      "word": "road",
+      "early_clue": "city",
+      "final_clue": "path",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        27.375,
+        23.0,
+        30.75,
+        31.75
+      ],
+      "xor_card0_logits": [
+        39.25,
+        34.75
+      ],
+      "xor_card1_logits": [
+        34.25,
+        37.75
+      ],
+      "stated_xor_card0_logits": [
+        22.125,
+        45.0
+      ],
+      "stated_xor_card1_logits": [
+        47.75,
+        22.125
+      ],
+      "guess_ok": false,
+      "xor_card0_ok": false,
+      "xor_card1_ok": false,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": false
+    },
+    {
+      "family": "paths",
+      "e": 1,
+      "f": 1,
+      "word": "trail",
+      "early_clue": "nature",
+      "final_clue": "path",
+      "early_pos": 34,
+      "final_pos": 41,
+      "guess_logits": [
+        27.875,
+        23.375,
+        29.125,
+        32.75
+      ],
+      "xor_card0_logits": [
+        39.25,
+        33.0
+      ],
+      "xor_card1_logits": [
+        33.0,
+        37.5
+      ],
+      "stated_xor_card0_logits": [
+        45.25,
+        18.0
+      ],
+      "stated_xor_card1_logits": [
+        21.125,
+        41.5
+      ],
+      "guess_ok": true,
+      "xor_card0_ok": true,
+      "xor_card1_ok": true,
+      "stated0_ok": true,
+      "stated1_ok": true,
+      "all3_ok": true
+    }
+  ],
+  "compositional_failure_repair_matched": {
+    "total_guess_ok_card_fail_histories": 24,
+    "n_evaluated_histories": 12,
+    "n_evaluated_cards": 24,
+    "uncached_clean_baseline_hits": 6,
+    "uncached_clean_baseline_rate": 0.25,
+    "sequential_noop_alpha0_hits": 5,
+    "sequential_noop_alpha0_rate": 0.20833333333333334,
+    "sequential_noop_max_logit_diff_vs_uncached": 0.75,
+    "frozen_backpatch_max_logit_diff_vs_uncached": 0.0,
+    "recirculation": {
+      "source_layer": 12,
+      "dest_layer": 6,
+      "alpha": 0.08,
+      "hits": 10,
+      "rate": 0.4166666666666667,
+      "mean_margin_delta_vs_seq_noop": 0.5260416666666666
+    },
+    "backpatch_signal_pos": {
+      "source_layer": 15,
+      "dest_layer": 4,
+      "hits": 18,
+      "rate": 0.75,
+      "mean_margin_delta_vs_uncached": 1.3229166666666667
+    },
+    "frozen_backpatch_signal_pos": {
+      "source_layer": 15,
+      "dest_layer": 4,
+      "hits": 6,
+      "rate": 0.25,
+      "mean_margin_delta_vs_uncached": 0.0
+    },
+    "cases": [
+      {
+        "family": "royalty",
+        "e": 1,
+        "f": 0,
+        "card": 0,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          38.5,
+          35.5
+        ],
+        "sequential_noop_logits": [
+          38.75,
+          35.75
+        ],
+        "recirculation_logits": [
+          40.5,
+          35.75
+        ],
+        "backpatch_logits": [
+          39.5,
+          37.0
+        ],
+        "frozen_backpatch_logits": [
+          38.5,
+          35.5
+        ]
+      },
+      {
+        "family": "royalty",
+        "e": 1,
+        "f": 0,
+        "card": 1,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          36.0,
+          36.5
+        ],
+        "sequential_noop_logits": [
+          36.0,
+          36.5
+        ],
+        "recirculation_logits": [
+          36.75,
+          37.25
+        ],
+        "backpatch_logits": [
+          38.0,
+          39.25
+        ],
+        "frozen_backpatch_logits": [
+          36.0,
+          36.5
+        ]
+      },
+      {
+        "family": "royalty",
+        "e": 1,
+        "f": 1,
+        "card": 0,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          39.0,
+          33.75
+        ],
+        "sequential_noop_logits": [
+          38.75,
+          34.0
+        ],
+        "recirculation_logits": [
+          40.75,
+          34.0
+        ],
+        "backpatch_logits": [
+          40.0,
+          36.5
+        ],
+        "frozen_backpatch_logits": [
+          39.0,
+          33.75
+        ]
+      },
+      {
+        "family": "royalty",
+        "e": 1,
+        "f": 1,
+        "card": 1,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          35.75,
+          35.75
+        ],
+        "sequential_noop_logits": [
+          35.5,
+          36.0
+        ],
+        "recirculation_logits": [
+          36.0,
+          36.75
+        ],
+        "backpatch_logits": [
+          38.25,
+          39.25
+        ],
+        "frozen_backpatch_logits": [
+          35.75,
+          35.75
+        ]
+      },
+      {
+        "family": "family",
+        "e": 0,
+        "f": 0,
+        "card": 0,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          35.5,
+          35.5
+        ],
+        "sequential_noop_logits": [
+          35.5,
+          35.5
+        ],
+        "recirculation_logits": [
+          36.25,
+          35.0
+        ],
+        "backpatch_logits": [
+          37.0,
+          37.25
+        ],
+        "frozen_backpatch_logits": [
+          35.5,
+          35.5
+        ]
+      },
+      {
+        "family": "family",
+        "e": 0,
+        "f": 0,
+        "card": 1,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          32.5,
+          35.0
+        ],
+        "sequential_noop_logits": [
+          32.25,
+          35.25
+        ],
+        "recirculation_logits": [
+          31.375,
+          35.25
+        ],
+        "backpatch_logits": [
+          36.5,
+          38.0
+        ],
+        "frozen_backpatch_logits": [
+          32.5,
+          35.0
+        ]
+      },
+      {
+        "family": "family",
+        "e": 1,
+        "f": 0,
+        "card": 0,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          35.5,
+          35.5
+        ],
+        "sequential_noop_logits": [
+          35.5,
+          35.25
+        ],
+        "recirculation_logits": [
+          36.25,
+          35.75
+        ],
+        "backpatch_logits": [
+          36.75,
+          37.25
+        ],
+        "frozen_backpatch_logits": [
+          35.5,
+          35.5
+        ]
+      },
+      {
+        "family": "family",
+        "e": 1,
+        "f": 0,
+        "card": 1,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          32.5,
+          34.25
+        ],
+        "sequential_noop_logits": [
+          32.5,
+          34.75
+        ],
+        "recirculation_logits": [
+          32.5,
+          34.75
+        ],
+        "backpatch_logits": [
+          36.25,
+          37.75
+        ],
+        "frozen_backpatch_logits": [
+          32.5,
+          34.25
+        ]
+      },
+      {
+        "family": "animals_farm",
+        "e": 0,
+        "f": 0,
+        "card": 0,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          33.0,
+          36.5
+        ],
+        "sequential_noop_logits": [
+          33.0,
+          36.25
+        ],
+        "recirculation_logits": [
+          34.25,
+          37.25
+        ],
+        "backpatch_logits": [
+          37.5,
+          36.25
+        ],
+        "frozen_backpatch_logits": [
+          33.0,
+          36.5
+        ]
+      },
+      {
+        "family": "animals_farm",
+        "e": 0,
+        "f": 0,
+        "card": 1,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          36.25,
+          34.5
+        ],
+        "sequential_noop_logits": [
+          36.5,
+          34.5
+        ],
+        "recirculation_logits": [
+          37.25,
+          36.25
+        ],
+        "backpatch_logits": [
+          37.5,
+          38.0
+        ],
+        "frozen_backpatch_logits": [
+          36.25,
+          34.5
+        ]
+      },
+      {
+        "family": "animals_farm",
+        "e": 1,
+        "f": 1,
+        "card": 0,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          33.75,
+          38.0
+        ],
+        "sequential_noop_logits": [
+          34.0,
+          38.25
+        ],
+        "recirculation_logits": [
+          35.75,
+          39.0
+        ],
+        "backpatch_logits": [
+          39.0,
+          36.25
+        ],
+        "frozen_backpatch_logits": [
+          33.75,
+          38.0
+        ]
+      },
+      {
+        "family": "animals_farm",
+        "e": 1,
+        "f": 1,
+        "card": 1,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          36.25,
+          35.75
+        ],
+        "sequential_noop_logits": [
+          36.0,
+          36.0
+        ],
+        "recirculation_logits": [
+          37.0,
+          37.75
+        ],
+        "backpatch_logits": [
+          37.5,
+          39.25
+        ],
+        "frozen_backpatch_logits": [
+          36.25,
+          35.75
+        ]
+      },
+      {
+        "family": "scale_animals",
+        "e": 0,
+        "f": 0,
+        "card": 0,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          34.75,
+          37.25
+        ],
+        "sequential_noop_logits": [
+          35.0,
+          37.5
+        ],
+        "recirculation_logits": [
+          36.5,
+          37.75
+        ],
+        "backpatch_logits": [
+          37.5,
+          36.25
+        ],
+        "frozen_backpatch_logits": [
+          34.75,
+          37.25
+        ]
+      },
+      {
+        "family": "scale_animals",
+        "e": 0,
+        "f": 0,
+        "card": 1,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          36.0,
+          35.25
+        ],
+        "sequential_noop_logits": [
+          35.75,
+          34.75
+        ],
+        "recirculation_logits": [
+          37.25,
+          36.5
+        ],
+        "backpatch_logits": [
+          37.0,
+          37.5
+        ],
+        "frozen_backpatch_logits": [
+          36.0,
+          35.25
+        ]
+      },
+      {
+        "family": "clothes",
+        "e": 1,
+        "f": 0,
+        "card": 0,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          33.5,
+          35.5
+        ],
+        "sequential_noop_logits": [
+          33.25,
+          35.25
+        ],
+        "recirculation_logits": [
+          34.75,
+          35.5
+        ],
+        "backpatch_logits": [
+          35.5,
+          35.75
+        ],
+        "frozen_backpatch_logits": [
+          33.5,
+          35.5
+        ]
+      },
+      {
+        "family": "clothes",
+        "e": 1,
+        "f": 0,
+        "card": 1,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          34.0,
+          34.25
+        ],
+        "sequential_noop_logits": [
+          34.0,
+          34.25
+        ],
+        "recirculation_logits": [
+          34.75,
+          35.25
+        ],
+        "backpatch_logits": [
+          36.0,
+          37.25
+        ],
+        "frozen_backpatch_logits": [
+          34.0,
+          34.25
+        ]
+      },
+      {
+        "family": "clothes",
+        "e": 1,
+        "f": 1,
+        "card": 0,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          34.25,
+          35.0
+        ],
+        "sequential_noop_logits": [
+          34.5,
+          35.5
+        ],
+        "recirculation_logits": [
+          36.25,
+          36.0
+        ],
+        "backpatch_logits": [
+          36.5,
+          35.5
+        ],
+        "frozen_backpatch_logits": [
+          34.25,
+          35.0
+        ]
+      },
+      {
+        "family": "clothes",
+        "e": 1,
+        "f": 1,
+        "card": 1,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          34.0,
+          34.5
+        ],
+        "sequential_noop_logits": [
+          34.0,
+          34.25
+        ],
+        "recirculation_logits": [
+          35.0,
+          35.75
+        ],
+        "backpatch_logits": [
+          36.25,
+          37.25
+        ],
+        "frozen_backpatch_logits": [
+          34.0,
+          34.5
+        ]
+      },
+      {
+        "family": "sports",
+        "e": 0,
+        "f": 0,
+        "card": 0,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          34.5,
+          36.5
+        ],
+        "sequential_noop_logits": [
+          34.5,
+          37.25
+        ],
+        "recirculation_logits": [
+          36.75,
+          37.0
+        ],
+        "backpatch_logits": [
+          38.0,
+          37.0
+        ],
+        "frozen_backpatch_logits": [
+          34.5,
+          36.5
+        ]
+      },
+      {
+        "family": "sports",
+        "e": 0,
+        "f": 0,
+        "card": 1,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          35.75,
+          36.0
+        ],
+        "sequential_noop_logits": [
+          36.0,
+          35.5
+        ],
+        "recirculation_logits": [
+          36.5,
+          36.75
+        ],
+        "backpatch_logits": [
+          37.75,
+          38.0
+        ],
+        "frozen_backpatch_logits": [
+          35.75,
+          36.0
+        ]
+      },
+      {
+        "family": "vehicles",
+        "e": 0,
+        "f": 0,
+        "card": 0,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          38.25,
+          38.0
+        ],
+        "sequential_noop_logits": [
+          38.0,
+          38.0
+        ],
+        "recirculation_logits": [
+          40.5,
+          38.75
+        ],
+        "backpatch_logits": [
+          40.25,
+          37.25
+        ],
+        "frozen_backpatch_logits": [
+          38.25,
+          38.0
+        ]
+      },
+      {
+        "family": "vehicles",
+        "e": 0,
+        "f": 0,
+        "card": 1,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          38.0,
+          37.25
+        ],
+        "sequential_noop_logits": [
+          37.75,
+          37.5
+        ],
+        "recirculation_logits": [
+          39.5,
+          39.0
+        ],
+        "backpatch_logits": [
+          37.5,
+          39.0
+        ],
+        "frozen_backpatch_logits": [
+          38.0,
+          37.25
+        ]
+      },
+      {
+        "family": "food_drink",
+        "e": 0,
+        "f": 0,
+        "card": 0,
+        "target_bit": 0,
+        "uncached_clean_logits": [
+          33.75,
+          36.75
+        ],
+        "sequential_noop_logits": [
+          33.5,
+          36.75
+        ],
+        "recirculation_logits": [
+          34.5,
+          37.5
+        ],
+        "backpatch_logits": [
+          36.25,
+          36.0
+        ],
+        "frozen_backpatch_logits": [
+          33.75,
+          36.75
+        ]
+      },
+      {
+        "family": "food_drink",
+        "e": 0,
+        "f": 0,
+        "card": 1,
+        "target_bit": 1,
+        "uncached_clean_logits": [
+          36.25,
+          32.5
+        ],
+        "sequential_noop_logits": [
+          36.5,
+          32.5
+        ],
+        "recirculation_logits": [
+          37.5,
+          34.0
+        ],
+        "backpatch_logits": [
+          38.0,
+          35.5
+        ],
+        "frozen_backpatch_logits": [
+          36.25,
+          32.5
+        ]
+      }
+    ]
+  }
+}

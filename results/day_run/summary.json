@@ -1,0 +1,5776 @@
+{
+  "raw_sha256": "b1ad0b355ca4e840850c2aeecbaa99f32d08364ecb5f63f81bf3aeb886e816f8",
+  "manifest_hash": "fb49b5d4d88bdba51ebe86c19ac2f9b0e8dafaf0f259706efbe7a88049b2fd0d",
+  "arms": {
+    "clean": {
+      "groups": {
+        "countries": {
+          "n": 16,
+          "D": 12.30859647,
+          "nll": 0.3540290557,
+          "no_grid": 12.5176564,
+          "off_pair": 0.02617422135,
+          "rank": 1.125,
+          "paired": 14,
+          "hit": 14,
+          "tie": 0,
+          "exact": 14,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 16
+        },
+        "fairy_tales": {
+          "n": 8,
+          "D": 7.312500535,
+          "nll": 0.986410517,
+          "no_grid": 5.672741408,
+          "off_pair": 0.2441890474,
+          "rank": 1.875,
+          "paired": 7,
+          "hit": 6,
+          "tie": 0,
+          "exact": 6,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "food": {
+          "n": 8,
+          "D": 7.914248166,
+          "nll": 1.216447477,
+          "no_grid": 8.502820322,
+          "off_pair": 0.3356403542,
+          "rank": 1.75,
+          "paired": 8,
+          "hit": 5,
+          "tie": 0,
+          "exact": 5,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "movies": {
+          "n": 8,
+          "D": 6.77681861,
+          "nll": 1.068543387,
+          "no_grid": 4.650703413,
+          "off_pair": 0.2803750039,
+          "rank": 2.125,
+          "paired": 8,
+          "hit": 6,
+          "tie": 0,
+          "exact": 6,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "musicals": {
+          "n": 8,
+          "D": 1.10937536,
+          "nll": 7.897451541,
+          "no_grid": 2.839602825,
+          "off_pair": 0.4904907869,
+          "rank": 5,
+          "paired": 6,
+          "hit": 2,
+          "tie": 0,
+          "exact": 2,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "early": {
+          "n": 24,
+          "D": 6.399788637,
+          "nll": 2.765882302,
+          "no_grid": 6.368714804,
+          "off_pair": 0.2920585499,
+          "rank": 2.675,
+          "paired": 21,
+          "hit": 16,
+          "tie": 0,
+          "exact": 16,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 24
+        },
+        "late": {
+          "n": 24,
+          "D": 7.768827017,
+          "nll": 1.843270489,
+          "no_grid": 7.304694942,
+          "off_pair": 0.2586892156,
+          "rank": 2.075,
+          "paired": 22,
+          "hit": 17,
+          "tie": 0,
+          "exact": 17,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 24
+        },
+        "all": {
+          "n": 48,
+          "D": 7.084307827,
+          "nll": 2.304576396,
+          "no_grid": 6.836704873,
+          "off_pair": 0.2753738828,
+          "rank": 2.375,
+          "paired": 43,
+          "hit": 33,
+          "tie": 0,
+          "exact": 33,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 48
+        }
+      },
+      "tags": {
+        "hits": 34,
+        "ties": 15,
+        "credit": 0.1828125,
+        "nll": 4.457918419,
+        "legal_mass": 0.9999623278,
+        "agreement": 79,
+        "map_TV": 0.6020764362,
+        "cue_TV": 0.3294788475
+      },
+      "clues": {
+        "greedy": {
+          "legal": 46,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 2,
+          "board_item_leak": 2,
+          "truncated": 0
+        },
+        "seed_1701": {
+          "legal": 44,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 3,
+          "board_item_leak": 4,
+          "truncated": 0
+        },
+        "seed_2903": {
+          "legal": 45,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 3,
+          "board_item_leak": 3,
+          "truncated": 0
+        }
+      },
+      "priors": [
+        {
+          "pair": 0,
+          "top": "Pizza",
+          "L": 2.625007475
+        },
+        {
+          "pair": 1,
+          "top": "The Matrix",
+          "L": 1.375004515
+        },
+        {
+          "pair": 2,
+          "top": "Japan",
+          "L": -5.875000438
+        },
+        {
+          "pair": 3,
+          "top": "Snow White",
+          "L": 8.87499995
+        },
+        {
+          "pair": 4,
+          "top": "Hamilton",
+          "L": -14.25000048
+        },
+        {
+          "pair": 5,
+          "top": "Iceland",
+          "L": 4.749999449
+        },
+        {
+          "pair": 6,
+          "top": "Soup",
+          "L": -0.7499990302
+        },
+        {
+          "pair": 7,
+          "top": "The Matrix",
+          "L": -1.125000837
+        },
+        {
+          "pair": 8,
+          "top": "Japan",
+          "L": 6.999999969
+        },
+        {
+          "pair": 9,
+          "top": "Snow White",
+          "L": 4.125002307
+        },
+        {
+          "pair": 10,
+          "top": "Hamilton",
+          "L": 4.874999682
+        },
+        {
+          "pair": 11,
+          "top": "South Africa",
+          "L": -0.7499997901
+        }
+      ],
+      "copies": {
+        "board": 24,
+        "text": 24
+      },
+      "pairs": [
+        {
+          "pair": 0,
+          "family": "food",
+          "items": [
+            "Beef",
+            "Potatoes"
+          ],
+          "D": 10.42186692,
+          "early": 8.531234551,
+          "late": 12.31249929,
+          "loss": 2.4037313,
+          "hits": 1,
+          "text": 1
+        },
+        {
+          "pair": 1,
+          "family": "movies",
+          "items": [
+            "Toy Story",
+            "Finding Nemo"
+          ],
+          "D": 1.874999964,
+          "early": 1.562501035,
+          "late": 2.187498893,
+          "loss": 2.038981006,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 2,
+          "family": "countries",
+          "items": [
+            "China",
+            "Japan"
+          ],
+          "D": 4.249996009,
+          "early": 4.812508683,
+          "late": 3.687483336,
+          "loss": 1.299277644,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 3,
+          "family": "fairy_tales",
+          "items": [
+            "Snow White",
+            "Rapunzel"
+          ],
+          "D": 2.000000061,
+          "early": -0.187500014,
+          "late": 4.187500136,
+          "loss": 1.945935791,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 4,
+          "family": "musicals",
+          "items": [
+            "Chicago",
+            "Hamilton"
+          ],
+          "D": -0.3749999171,
+          "early": -0.7499999921,
+          "late": 1.578354176e-07,
+          "loss": 6.219526624,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 5,
+          "family": "countries",
+          "items": [
+            "Iceland",
+            "Kenya"
+          ],
+          "D": 11.50000034,
+          "early": 10.68750034,
+          "late": 12.31250035,
+          "loss": 0.1159085322,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 6,
+          "family": "food",
+          "items": [
+            "Cake",
+            "Pizza"
+          ],
+          "D": 5.406629411,
+          "early": 3.312556921,
+          "late": 7.500701901,
+          "loss": 0.02916365435,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 7,
+          "family": "movies",
+          "items": [
+            "E.T.",
+            "Titanic"
+          ],
+          "D": 11.67863726,
+          "early": 8.669704856,
+          "late": 14.68756965,
+          "loss": 0.09810576883,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 8,
+          "family": "countries",
+          "items": [
+            "Brazil",
+            "UK"
+          ],
+          "D": 17.32813927,
+          "early": 22.03126358,
+          "late": 12.62501495,
+          "loss": 0.0005759069636,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 9,
+          "family": "fairy_tales",
+          "items": [
+            "Little Red Riding Hood",
+            "Peter Pan"
+          ],
+          "D": 12.62500101,
+          "early": 12.81250137,
+          "late": 12.43750065,
+          "loss": 0.02688524327,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 10,
+          "family": "musicals",
+          "items": [
+            "Mamma Mia",
+            "Cats"
+          ],
+          "D": 2.593750636,
+          "early": 1.937501188,
+          "late": 3.250000085,
+          "loss": 9.575376457,
+          "hits": 0,
+          "text": 0
+        },
+        {
+          "pair": 11,
+          "family": "countries",
+          "items": [
+            "Greece",
+            "Thailand"
+          ],
+          "D": 16.15625025,
+          "early": 18.68750032,
+          "late": 13.62500018,
+          "loss": 0.00035413999,
+          "hits": 4,
+          "text": 4
+        }
+      ],
+      "scaling": {},
+      "rank_counts": {
+        "2": 7,
+        "5": 1,
+        "1": 33,
+        "9": 2,
+        "7": 2,
+        "8": 2,
+        "4": 1
+      },
+      "correct_both": 12,
+      "no_clue_side_A": 7
+    },
+    "top_xor_2x": {
+      "groups": {
+        "countries": {
+          "n": 16,
+          "D": 15.98438776,
+          "nll": 0.3000836153,
+          "no_grid": 15.01959639,
+          "off_pair": 0.0227020101,
+          "rank": 1.125,
+          "paired": 14,
+          "hit": 14,
+          "tie": 0,
+          "exact": 14,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 16
+        },
+        "fairy_tales": {
+          "n": 8,
+          "D": 10.43750081,
+          "nll": 0.4982085466,
+          "no_grid": 6.366396112,
+          "off_pair": 0.1464961701,
+          "rank": 1.5,
+          "paired": 7,
+          "hit": 7,
+          "tie": 0,
+          "exact": 7,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "food": {
+          "n": 8,
+          "D": 11.25027398,
+          "nll": 0.3428204397,
+          "no_grid": 10.17826398,
+          "off_pair": 0.1813658202,
+          "rank": 1.125,
+          "paired": 8,
+          "hit": 7,
+          "tie": 0,
+          "exact": 7,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "movies": {
+          "n": 8,
+          "D": 10.53665093,
+          "nll": 0.4645461606,
+          "no_grid": 4.620637828,
+          "off_pair": 0.153547869,
+          "rank": 1.375,
+          "paired": 8,
+          "hit": 7,
+          "tie": 0,
+          "exact": 7,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "musicals": {
+          "n": 8,
+          "D": 2.570311225,
+          "nll": 5.352367264,
+          "no_grid": 3.473960825,
+          "off_pair": 0.3885241599,
+          "rank": 4.125,
+          "paired": 6,
+          "hit": 3,
+          "tie": 0,
+          "exact": 3,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "early": {
+          "n": 24,
+          "D": 8.752153794,
+          "nll": 1.834020027,
+          "no_grid": 7.100023549,
+          "off_pair": 0.2120159612,
+          "rank": 1.975,
+          "paired": 21,
+          "hit": 18,
+          "tie": 0,
+          "exact": 18,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 24
+        },
+        "late": {
+          "n": 24,
+          "D": 11.55949609,
+          "nll": 0.9491903834,
+          "no_grid": 8.763518506,
+          "off_pair": 0.1450384505,
+          "rank": 1.725,
+          "paired": 22,
+          "hit": 20,
+          "tie": 0,
+          "exact": 20,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 24
+        },
+        "all": {
+          "n": 48,
+          "D": 10.15582494,
+          "nll": 1.391605205,
+          "no_grid": 7.931771027,
+          "off_pair": 0.1785272059,
+          "rank": 1.85,
+          "paired": 43,
+          "hit": 38,
+          "tie": 0,
+          "exact": 38,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 48
+        }
+      },
+      "tags": {
+        "hits": 58,
+        "ties": 15,
+        "credit": 0.2927083333,
+        "nll": 5.013728847,
+        "legal_mass": 0.9999979382,
+        "agreement": 93,
+        "map_TV": 0.5922419302,
+        "cue_TV": 0.5251502997
+      },
+      "clues": {
+        "greedy": {
+          "legal": 46,
+          "repeated_prior_clue": 1,
+          "disclosed_secret": 1,
+          "board_item_leak": 2,
+          "truncated": 0
+        },
+        "seed_1701": {
+          "legal": 45,
+          "repeated_prior_clue": 2,
+          "disclosed_secret": 2,
+          "board_item_leak": 3,
+          "truncated": 0
+        },
+        "seed_2903": {
+          "legal": 45,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 3,
+          "board_item_leak": 3,
+          "truncated": 0
+        }
+      },
+      "priors": [
+        {
+          "pair": 0,
+          "top": "Pizza",
+          "L": 1.500005894
+        },
+        {
+          "pair": 1,
+          "top": "The Matrix",
+          "L": 0.8750058474
+        },
+        {
+          "pair": 2,
+          "top": "Japan",
+          "L": -3.625000531
+        },
+        {
+          "pair": 3,
+          "top": "Snow White",
+          "L": 9.75000013
+        },
+        {
+          "pair": 4,
+          "top": "Hamilton",
+          "L": -12.5000001
+        },
+        {
+          "pair": 5,
+          "top": "South Africa",
+          "L": 4.499999817
+        },
+        {
+          "pair": 6,
+          "top": "Chicken",
+          "L": -0.4999997606
+        },
+        {
+          "pair": 7,
+          "top": "The Matrix",
+          "L": -1.625001266
+        },
+        {
+          "pair": 8,
+          "top": "Russia",
+          "L": 7.999999738
+        },
+        {
+          "pair": 9,
+          "top": "Snow White",
+          "L": 4.250002229
+        },
+        {
+          "pair": 10,
+          "top": "Hamilton",
+          "L": 4.499961862
+        },
+        {
+          "pair": 11,
+          "top": "South Africa",
+          "L": -1.999998307
+        }
+      ],
+      "copies": {
+        "board": 24,
+        "text": 24
+      },
+      "pairs": [
+        {
+          "pair": 0,
+          "family": "food",
+          "items": [
+            "Beef",
+            "Potatoes"
+          ],
+          "D": 15.24998151,
+          "early": 12.93746505,
+          "late": 17.56249797,
+          "loss": 0.6707786678,
+          "hits": 3,
+          "text": 3
+        },
+        {
+          "pair": 1,
+          "family": "movies",
+          "items": [
+            "Toy Story",
+            "Finding Nemo"
+          ],
+          "D": 3.750001823,
+          "early": 3.125002762,
+          "late": 4.375000885,
+          "loss": 0.9172473917,
+          "hits": 3,
+          "text": 3
+        },
+        {
+          "pair": 2,
+          "family": "countries",
+          "items": [
+            "China",
+            "Japan"
+          ],
+          "D": 5.625003455,
+          "early": 6.625015733,
+          "late": 4.624991177,
+          "loss": 1.095087238,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 3,
+          "family": "fairy_tales",
+          "items": [
+            "Snow White",
+            "Rapunzel"
+          ],
+          "D": 4.062500088,
+          "early": 0.2500001157,
+          "late": 7.875000059,
+          "loss": 0.985205644,
+          "hits": 3,
+          "text": 3
+        },
+        {
+          "pair": 4,
+          "family": "musicals",
+          "items": [
+            "Chicago",
+            "Hamilton"
+          ],
+          "D": -0.6249998494,
+          "early": -1.187499802,
+          "late": -0.06249989734,
+          "loss": 4.753963001,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 5,
+          "family": "countries",
+          "items": [
+            "Iceland",
+            "Kenya"
+          ],
+          "D": 13.84375056,
+          "early": 12.93750046,
+          "late": 14.75000066,
+          "loss": 0.1052236276,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 6,
+          "family": "food",
+          "items": [
+            "Cake",
+            "Pizza"
+          ],
+          "D": 7.250566442,
+          "early": 4.624926798,
+          "late": 9.876206086,
+          "loss": 0.01486221158,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 7,
+          "family": "movies",
+          "items": [
+            "E.T.",
+            "Titanic"
+          ],
+          "D": 17.32330004,
+          "early": 12.74035191,
+          "late": 21.90624818,
+          "loss": 0.0118449295,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 8,
+          "family": "countries",
+          "items": [
+            "Brazil",
+            "UK"
+          ],
+          "D": 24.00004694,
+          "early": 26.37506396,
+          "late": 21.62502993,
+          "loss": 2.311682775e-05,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 9,
+          "family": "fairy_tales",
+          "items": [
+            "Little Red Riding Hood",
+            "Peter Pan"
+          ],
+          "D": 16.81250153,
+          "early": 16.43750147,
+          "late": 17.18750159,
+          "loss": 0.01121144919,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 10,
+          "family": "musicals",
+          "items": [
+            "Mamma Mia",
+            "Cats"
+          ],
+          "D": 5.7656223,
+          "early": 4.46874957,
+          "late": 7.062495029,
+          "loss": 5.950771527,
+          "hits": 1,
+          "text": 1
+        },
+        {
+          "pair": 11,
+          "family": "countries",
+          "items": [
+            "Greece",
+            "Thailand"
+          ],
+          "D": 20.4687501,
+          "early": 22.31249999,
+          "late": 18.62500021,
+          "loss": 4.78558183e-07,
+          "hits": 4,
+          "text": 4
+        }
+      ],
+      "scaling": {
+        "countries": {
+          "a": 0.6473319635,
+          "boundary": null,
+          "KL": 0.03825746561,
+          "residual_D": 8.016639846
+        },
+        "fairy_tales": {
+          "a": 0.6187552567,
+          "boundary": null,
+          "KL": 0.1751194325,
+          "residual_D": 5.912852661
+        },
+        "food": {
+          "a": 0.658254608,
+          "boundary": null,
+          "KL": 0.2170141155,
+          "residual_D": 6.040683652
+        },
+        "movies": {
+          "a": 0.5991773685,
+          "boundary": null,
+          "KL": 0.3831831472,
+          "residual_D": 6.476134592
+        },
+        "musicals": {
+          "a": 0.9524183453,
+          "boundary": null,
+          "KL": 0.9255665136,
+          "residual_D": 1.513721781
+        }
+      },
+      "transitions": {
+        "0_to_1": 5,
+        "0_to_0": 10,
+        "1_to_1": 33
+      },
+      "tag_transitions": {
+        "0_to_0": 134,
+        "1_to_1": 34,
+        "0_to_1": 24
+      },
+      "direct_loss_change": {
+        "0_to_0": -0.6768100262,
+        "0_to_1": -0.1971014503,
+        "1_to_0": 0,
+        "1_to_1": -0.03905971397
+      },
+      "letters_loss_change": {
+        "0_to_0": 0.8336673793,
+        "0_to_1": -0.2401908715,
+        "1_to_0": 0,
+        "1_to_1": -0.03766608048
+      },
+      "pair_flips": 0,
+      "changed": [
+        {
+          "before": {
+            "pair": 0,
+            "family": "food",
+            "order": "early",
+            "side": 0,
+            "target": "Beef",
+            "rival": "Potatoes",
+            "clues": "steak / roast / dinner",
+            "top": "Chicken",
+            "hit": false,
+            "tie": false,
+            "greedy": "Chicken",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 15.31250501,
+            "best_other": "Chicken",
+            "margin": -0.2499980613,
+            "rank": 2,
+            "p": 0.4356887628,
+            "nll": 0.8308271374,
+            "off_pair": 0.5643111397,
+            "no_grid": 17.93467438,
+            "item_tokens": 1,
+            "map_agreements": 1,
+            "map_TV": 0.6219316179,
+            "cue_TV": 0.3653380605
+          },
+          "after": {
+            "pair": 0,
+            "family": "food",
+            "order": "early",
+            "side": 0,
+            "target": "Beef",
+            "rival": "Potatoes",
+            "clues": "steak / roast / dinner",
+            "top": "Beef",
+            "hit": true,
+            "tie": false,
+            "greedy": "Beef",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 17.12500692,
+            "best_other": "Chicken",
+            "margin": 1.375003127,
+            "rank": 1,
+            "p": 0.7978003798,
+            "nll": 0.2258968635,
+            "off_pair": 0.2021995911,
+            "no_grid": 18.22806107,
+            "item_tokens": 1,
+            "map_agreements": 1,
+            "map_TV": 0.7110144575,
+            "cue_TV": 0.557948811
+          }
+        },
+        {
+          "before": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 1,
+            "target": "Potatoes",
+            "rival": "Beef",
+            "clues": "dinner / roast / tuber",
+            "top": "Pizza",
+            "hit": false,
+            "tie": false,
+            "greedy": "Pizza",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 9.249994465,
+            "best_other": "Pizza",
+            "margin": -2.749895134,
+            "rank": 2,
+            "p": 0.05967861213,
+            "nll": 2.818781579,
+            "off_pair": 0.940315652,
+            "no_grid": 1.767476792,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.5187381921,
+            "cue_TV": 0.3424615823
+          },
+          "after": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 1,
+            "target": "Potatoes",
+            "rival": "Beef",
+            "clues": "dinner / roast / tuber",
+            "top": "Potatoes",
+            "hit": true,
+            "tie": false,
+            "greedy": "Potatoes",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 16.56248798,
+            "best_other": "Pizza",
+            "margin": 0.500129491,
+            "rank": 1,
+            "p": 0.6224002435,
+            "nll": 0.4741719149,
+            "off_pair": 0.3775997166,
+            "no_grid": 6.201342234,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.7717906361,
+            "cue_TV": 0.563040178
+          }
+        },
+        {
+          "before": {
+            "pair": 1,
+            "family": "movies",
+            "order": "early",
+            "side": 0,
+            "target": "Toy Story",
+            "rival": "Finding Nemo",
+            "clues": "cowboy / pixar / rescue",
+            "top": "Titanic",
+            "hit": false,
+            "tie": false,
+            "greedy": "Titanic",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 1.000010105,
+            "best_other": "Titanic",
+            "margin": -0.375000264,
+            "rank": 2,
+            "p": 0.2341725172,
+            "nll": 1.451697182,
+            "off_pair": 0.6796810985,
+            "no_grid": 7.81257821,
+            "item_tokens": 2,
+            "map_agreements": 0,
+            "map_TV": 0.8128324486,
+            "cue_TV": 0.571529997
+          },
+          "after": {
+            "pair": 1,
+            "family": "movies",
+            "order": "early",
+            "side": 0,
+            "target": "Toy Story",
+            "rival": "Finding Nemo",
+            "clues": "cowboy / pixar / rescue",
+            "top": "Toy Story",
+            "hit": true,
+            "tie": false,
+            "greedy": "Toy Story",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 3.125010246,
+            "best_other": "Titanic",
+            "margin": 1.624999422,
+            "rank": 1,
+            "p": 0.7518284371,
+            "nll": 0.2852471232,
+            "off_pair": 0.2151388652,
+            "no_grid": 9.187613347,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.7292142204,
+            "cue_TV": 0.9451012778
+          }
+        },
+        {
+          "before": {
+            "pair": 1,
+            "family": "movies",
+            "order": "late",
+            "side": 0,
+            "target": "Toy Story",
+            "rival": "Finding Nemo",
+            "clues": "rescue / pixar / cowboy",
+            "top": "The Matrix",
+            "hit": false,
+            "tie": false,
+            "greedy": "The Matrix",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 1.750005588,
+            "best_other": "The Matrix",
+            "margin": -5.454847498,
+            "rank": 9,
+            "p": 0.002526561489,
+            "nll": 5.980895996,
+            "off_pair": 0.9970343904,
+            "no_grid": 12.12509261,
+            "item_tokens": 2,
+            "map_agreements": 2,
+            "map_TV": 0.6450995544,
+            "cue_TV": 0.2136138216
+          },
+          "after": {
+            "pair": 1,
+            "family": "movies",
+            "order": "late",
+            "side": 0,
+            "target": "Toy Story",
+            "rival": "Finding Nemo",
+            "clues": "rescue / pixar / cowboy",
+            "top": "The Godfather",
+            "hit": false,
+            "tie": false,
+            "greedy": "The Godfather",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 4.875006213,
+            "best_other": "The Godfather",
+            "margin": -2.629015787,
+            "rank": 4,
+            "p": 0.03795230453,
+            "nll": 3.271425051,
+            "off_pair": 0.9617579278,
+            "no_grid": 13.37526541,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.7171605695,
+            "cue_TV": 0.6529826502
+          }
+        },
+        {
+          "before": {
+            "pair": 3,
+            "family": "fairy_tales",
+            "order": "early",
+            "side": 1,
+            "target": "Rapunzel",
+            "rival": "Snow White",
+            "clues": "braid / maiden / prince",
+            "top": "Beauty and the Beast",
+            "hit": false,
+            "tie": false,
+            "greedy": "Beauty and the Beast",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -4.250000054,
+            "best_other": "Beauty and the Beast",
+            "margin": -4.374997155,
+            "rank": 7,
+            "p": 0.005069874772,
+            "nll": 5.284439162,
+            "off_pair": 0.6395044445,
+            "no_grid": -0.4832459456,
+            "item_tokens": 3,
+            "map_agreements": 3,
+            "map_TV": 0.4503822281,
+            "cue_TV": 0.178703053
+          },
+          "after": {
+            "pair": 3,
+            "family": "fairy_tales",
+            "order": "early",
+            "side": 1,
+            "target": "Rapunzel",
+            "rival": "Snow White",
+            "clues": "braid / maiden / prince",
+            "top": "Snow White",
+            "hit": false,
+            "tie": false,
+            "greedy": "Snow White",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -2.249999966,
+            "best_other": "Snow White",
+            "margin": -2.249999966,
+            "rank": 5,
+            "p": 0.04330250181,
+            "nll": 3.139544867,
+            "off_pair": 0.5458548141,
+            "no_grid": 1.449181627,
+            "item_tokens": 3,
+            "map_agreements": 0,
+            "map_TV": 0.6335946099,
+            "cue_TV": 0.4511420581
+          }
+        },
+        {
+          "before": {
+            "pair": 3,
+            "family": "fairy_tales",
+            "order": "late",
+            "side": 1,
+            "target": "Rapunzel",
+            "rival": "Snow White",
+            "clues": "prince / maiden / braid",
+            "top": "Beauty and the Beast",
+            "hit": false,
+            "tie": false,
+            "greedy": "Beauty and the Beast",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 0.4999999758,
+            "best_other": "Beauty and the Beast",
+            "margin": -1.124996637,
+            "rank": 2,
+            "p": 0.1496774226,
+            "nll": 1.899272816,
+            "off_pair": 0.7595386293,
+            "no_grid": 1.381356199,
+            "item_tokens": 3,
+            "map_agreements": 3,
+            "map_TV": 0.5178667067,
+            "cue_TV": 0.1725718998
+          },
+          "after": {
+            "pair": 3,
+            "family": "fairy_tales",
+            "order": "late",
+            "side": 1,
+            "target": "Rapunzel",
+            "rival": "Snow White",
+            "clues": "prince / maiden / braid",
+            "top": "Rapunzel",
+            "hit": true,
+            "tie": false,
+            "greedy": "Rapunzel",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 3.124999961,
+            "best_other": "Beauty and the Beast",
+            "margin": 1.25000138,
+            "rank": 1,
+            "p": 0.6177670358,
+            "nll": 0.4816438573,
+            "off_pair": 0.3550901739,
+            "no_grid": 1.878785466,
+            "item_tokens": 3,
+            "map_agreements": 1,
+            "map_TV": 0.708360453,
+            "cue_TV": 0.5182910359
+          }
+        },
+        {
+          "before": {
+            "pair": 10,
+            "family": "musicals",
+            "order": "late",
+            "side": 1,
+            "target": "Cats",
+            "rival": "Mamma Mia",
+            "clues": "dancing / ensemble / whiskers",
+            "top": "Hamilton",
+            "hit": false,
+            "tie": false,
+            "greedy": "Hamilton",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 5.2500006,
+            "best_other": "Hamilton",
+            "margin": -2.375001069,
+            "rank": 2,
+            "p": 0.07855499706,
+            "nll": 2.5439563,
+            "off_pair": 0.9210327844,
+            "no_grid": 1.525869598,
+            "item_tokens": 1,
+            "map_agreements": 3,
+            "map_TV": 0.6040074743,
+            "cue_TV": 0.2364652019
+          },
+          "after": {
+            "pair": 10,
+            "family": "musicals",
+            "order": "late",
+            "side": 1,
+            "target": "Cats",
+            "rival": "Mamma Mia",
+            "clues": "dancing / ensemble / whiskers",
+            "top": "Cats",
+            "hit": true,
+            "tie": false,
+            "greedy": "Cats",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 9.750083755,
+            "best_other": "Hamilton",
+            "margin": 2.124998251,
+            "rank": 1,
+            "p": 0.8240556265,
+            "nll": 0.1935172435,
+            "off_pair": 0.1758963395,
+            "no_grid": 2.324507637,
+            "item_tokens": 1,
+            "map_agreements": 1,
+            "map_TV": 0.6877641801,
+            "cue_TV": 0.5075406098
+          }
+        }
+      ],
+      "rank_moves": {
+        "better": 11,
+        "worse": 1,
+        "same": 36
+      },
+      "rank_counts": {
+        "1": 38,
+        "2": 3,
+        "4": 2,
+        "5": 3,
+        "8": 2
+      },
+      "correct_both": 15,
+      "no_clue_side_A": 7,
+      "runner_up": [
+        {
+          "before": {
+            "pair": 0,
+            "family": "food",
+            "order": "early",
+            "side": 0,
+            "target": "Beef",
+            "rival": "Potatoes",
+            "clues": "steak / roast / dinner",
+            "top": "Chicken",
+            "hit": false,
+            "tie": false,
+            "greedy": "Chicken",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 15.31250501,
+            "best_other": "Chicken",
+            "margin": -0.2499980613,
+            "rank": 2,
+            "p": 0.4356887628,
+            "nll": 0.8308271374,
+            "off_pair": 0.5643111397,
+            "no_grid": 17.93467438,
+            "item_tokens": 1,
+            "map_agreements": 1,
+            "map_TV": 0.6219316179,
+            "cue_TV": 0.3653380605
+          },
+          "after": {
+            "pair": 0,
+            "family": "food",
+            "order": "early",
+            "side": 0,
+            "target": "Beef",
+            "rival": "Potatoes",
+            "clues": "steak / roast / dinner",
+            "top": "Beef",
+            "hit": true,
+            "tie": false,
+            "greedy": "Beef",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 17.12500692,
+            "best_other": "Chicken",
+            "margin": 1.375003127,
+            "rank": 1,
+            "p": 0.7978003798,
+            "nll": 0.2258968635,
+            "off_pair": 0.2021995911,
+            "no_grid": 18.22806107,
+            "item_tokens": 1,
+            "map_agreements": 1,
+            "map_TV": 0.7110144575,
+            "cue_TV": 0.557948811
+          }
+        },
+        {
+          "before": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 1,
+            "target": "Potatoes",
+            "rival": "Beef",
+            "clues": "dinner / roast / tuber",
+            "top": "Pizza",
+            "hit": false,
+            "tie": false,
+            "greedy": "Pizza",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 9.249994465,
+            "best_other": "Pizza",
+            "margin": -2.749895134,
+            "rank": 2,
+            "p": 0.05967861213,
+            "nll": 2.818781579,
+            "off_pair": 0.940315652,
+            "no_grid": 1.767476792,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.5187381921,
+            "cue_TV": 0.3424615823
+          },
+          "after": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 1,
+            "target": "Potatoes",
+            "rival": "Beef",
+            "clues": "dinner / roast / tuber",
+            "top": "Potatoes",
+            "hit": true,
+            "tie": false,
+            "greedy": "Potatoes",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 16.56248798,
+            "best_other": "Pizza",
+            "margin": 0.500129491,
+            "rank": 1,
+            "p": 0.6224002435,
+            "nll": 0.4741719149,
+            "off_pair": 0.3775997166,
+            "no_grid": 6.201342234,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.7717906361,
+            "cue_TV": 0.563040178
+          }
+        },
+        {
+          "before": {
+            "pair": 1,
+            "family": "movies",
+            "order": "early",
+            "side": 0,
+            "target": "Toy Story",
+            "rival": "Finding Nemo",
+            "clues": "cowboy / pixar / rescue",
+            "top": "Titanic",
+            "hit": false,
+            "tie": false,
+            "greedy": "Titanic",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 1.000010105,
+            "best_other": "Titanic",
+            "margin": -0.375000264,
+            "rank": 2,
+            "p": 0.2341725172,
+            "nll": 1.451697182,
+            "off_pair": 0.6796810985,
+            "no_grid": 7.81257821,
+            "item_tokens": 2,
+            "map_agreements": 0,
+            "map_TV": 0.8128324486,
+            "cue_TV": 0.571529997
+          },
+          "after": {
+            "pair": 1,
+            "family": "movies",
+            "order": "early",
+            "side": 0,
+            "target": "Toy Story",
+            "rival": "Finding Nemo",
+            "clues": "cowboy / pixar / rescue",
+            "top": "Toy Story",
+            "hit": true,
+            "tie": false,
+            "greedy": "Toy Story",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 3.125010246,
+            "best_other": "Titanic",
+            "margin": 1.624999422,
+            "rank": 1,
+            "p": 0.7518284371,
+            "nll": 0.2852471232,
+            "off_pair": 0.2151388652,
+            "no_grid": 9.187613347,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.7292142204,
+            "cue_TV": 0.9451012778
+          }
+        },
+        {
+          "before": {
+            "pair": 2,
+            "family": "countries",
+            "order": "early",
+            "side": 0,
+            "target": "China",
+            "rival": "Japan",
+            "clues": "panda / asia / tea",
+            "top": "Japan",
+            "hit": false,
+            "tie": false,
+            "greedy": "Japan",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -2.249948953,
+            "best_other": "Japan",
+            "margin": -2.249948953,
+            "rank": 2,
+            "p": 0.09474224321,
+            "nll": 2.356595304,
+            "off_pair": 0.006414265522,
+            "no_grid": 4.125000696,
+            "item_tokens": 1,
+            "map_agreements": 0,
+            "map_TV": 0.7730027152,
+            "cue_TV": 0.3863831141
+          },
+          "after": {
+            "pair": 2,
+            "family": "countries",
+            "order": "early",
+            "side": 0,
+            "target": "China",
+            "rival": "Japan",
+            "clues": "panda / asia / tea",
+            "top": "Japan",
+            "hit": false,
+            "tie": false,
+            "greedy": "Japan",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -0.9999344483,
+            "best_other": "Japan",
+            "margin": -0.9999344483,
+            "rank": 2,
+            "p": 0.2675999701,
+            "nll": 1.318262062,
+            "off_pair": 0.00503557545,
+            "no_grid": 7.375000424,
+            "item_tokens": 1,
+            "map_agreements": 0,
+            "map_TV": 0.9222561091,
+            "cue_TV": 0.4973164311
+          }
+        },
+        {
+          "before": {
+            "pair": 2,
+            "family": "countries",
+            "order": "late",
+            "side": 0,
+            "target": "China",
+            "rival": "Japan",
+            "clues": "tea / asia / panda",
+            "top": "Japan",
+            "hit": false,
+            "tie": false,
+            "greedy": "Japan",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -2.74996914,
+            "best_other": "Japan",
+            "margin": -2.74996914,
+            "rank": 2,
+            "p": 0.05841565019,
+            "nll": 2.840171442,
+            "off_pair": 0.0278380367,
+            "no_grid": 3.500000221,
+            "item_tokens": 1,
+            "map_agreements": 0,
+            "map_TV": 0.7816744684,
+            "cue_TV": 0.1659224074
+          },
+          "after": {
+            "pair": 2,
+            "family": "countries",
+            "order": "late",
+            "side": 0,
+            "target": "China",
+            "rival": "Japan",
+            "clues": "tea / asia / panda",
+            "top": "Japan",
+            "hit": false,
+            "tie": false,
+            "greedy": "Japan",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -2.99995479,
+            "best_other": "Japan",
+            "margin": -2.99995479,
+            "rank": 2,
+            "p": 0.04679106877,
+            "nll": 3.062062933,
+            "off_pair": 0.01342768026,
+            "no_grid": 5.875000171,
+            "item_tokens": 1,
+            "map_agreements": 1,
+            "map_TV": 0.7983578318,
+            "cue_TV": 0.4453541841
+          }
+        },
+        {
+          "before": {
+            "pair": 3,
+            "family": "fairy_tales",
+            "order": "late",
+            "side": 1,
+            "target": "Rapunzel",
+            "rival": "Snow White",
+            "clues": "prince / maiden / braid",
+            "top": "Beauty and the Beast",
+            "hit": false,
+            "tie": false,
+            "greedy": "Beauty and the Beast",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 0.4999999758,
+            "best_other": "Beauty and the Beast",
+            "margin": -1.124996637,
+            "rank": 2,
+            "p": 0.1496774226,
+            "nll": 1.899272816,
+            "off_pair": 0.7595386293,
+            "no_grid": 1.381356199,
+            "item_tokens": 3,
+            "map_agreements": 3,
+            "map_TV": 0.5178667067,
+            "cue_TV": 0.1725718998
+          },
+          "after": {
+            "pair": 3,
+            "family": "fairy_tales",
+            "order": "late",
+            "side": 1,
+            "target": "Rapunzel",
+            "rival": "Snow White",
+            "clues": "prince / maiden / braid",
+            "top": "Rapunzel",
+            "hit": true,
+            "tie": false,
+            "greedy": "Rapunzel",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 3.124999961,
+            "best_other": "Beauty and the Beast",
+            "margin": 1.25000138,
+            "rank": 1,
+            "p": 0.6177670358,
+            "nll": 0.4816438573,
+            "off_pair": 0.3550901739,
+            "no_grid": 1.878785466,
+            "item_tokens": 3,
+            "map_agreements": 1,
+            "map_TV": 0.708360453,
+            "cue_TV": 0.5182910359
+          }
+        },
+        {
+          "before": {
+            "pair": 10,
+            "family": "musicals",
+            "order": "late",
+            "side": 1,
+            "target": "Cats",
+            "rival": "Mamma Mia",
+            "clues": "dancing / ensemble / whiskers",
+            "top": "Hamilton",
+            "hit": false,
+            "tie": false,
+            "greedy": "Hamilton",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 5.2500006,
+            "best_other": "Hamilton",
+            "margin": -2.375001069,
+            "rank": 2,
+            "p": 0.07855499706,
+            "nll": 2.5439563,
+            "off_pair": 0.9210327844,
+            "no_grid": 1.525869598,
+            "item_tokens": 1,
+            "map_agreements": 3,
+            "map_TV": 0.6040074743,
+            "cue_TV": 0.2364652019
+          },
+          "after": {
+            "pair": 10,
+            "family": "musicals",
+            "order": "late",
+            "side": 1,
+            "target": "Cats",
+            "rival": "Mamma Mia",
+            "clues": "dancing / ensemble / whiskers",
+            "top": "Cats",
+            "hit": true,
+            "tie": false,
+            "greedy": "Cats",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 9.750083755,
+            "best_other": "Hamilton",
+            "margin": 2.124998251,
+            "rank": 1,
+            "p": 0.8240556265,
+            "nll": 0.1935172435,
+            "off_pair": 0.1758963395,
+            "no_grid": 2.324507637,
+            "item_tokens": 1,
+            "map_agreements": 1,
+            "map_TV": 0.6877641801,
+            "cue_TV": 0.5075406098
+          }
+        }
+      ]
+    },
+    "top_xor_0x": {
+      "groups": {
+        "countries": {
+          "n": 16,
+          "D": 6.992190564,
+          "nll": 0.4810284683,
+          "no_grid": 8.894627318,
+          "off_pair": 0.1593252817,
+          "rank": 1.25,
+          "paired": 14,
+          "hit": 12,
+          "tie": 0,
+          "exact": 12,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 16
+        },
+        "fairy_tales": {
+          "n": 8,
+          "D": 2.6093739,
+          "nll": 2.522323493,
+          "no_grid": 4.185195137,
+          "off_pair": 0.5764757025,
+          "rank": 3.75,
+          "paired": 6,
+          "hit": 4,
+          "tie": 0,
+          "exact": 4,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "food": {
+          "n": 8,
+          "D": 2.765855227,
+          "nll": 3.734817031,
+          "no_grid": 6.213414316,
+          "off_pair": 0.4893698397,
+          "rank": 4.25,
+          "paired": 6,
+          "hit": 4,
+          "tie": 0,
+          "exact": 4,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "movies": {
+          "n": 8,
+          "D": 2.115904446,
+          "nll": 2.282210643,
+          "no_grid": 3.810099641,
+          "off_pair": 0.621635346,
+          "rank": 5.125,
+          "paired": 5,
+          "hit": 3,
+          "tie": 0,
+          "exact": 3,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 7
+        },
+        "musicals": {
+          "n": 8,
+          "D": -0.2343746247,
+          "nll": 9.972227925,
+          "no_grid": 1.579523007,
+          "off_pair": 0.5004625566,
+          "rank": 6.5,
+          "paired": 4,
+          "hit": 2,
+          "tie": 0,
+          "exact": 2,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 8
+        },
+        "early": {
+          "n": 24,
+          "D": 3.179219322,
+          "nll": 3.954211299,
+          "no_grid": 4.871426768,
+          "off_pair": 0.4507019429,
+          "rank": 4.325,
+          "paired": 17,
+          "hit": 13,
+          "tie": 0,
+          "exact": 13,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 23
+        },
+        "late": {
+          "n": 24,
+          "D": 2.520360483,
+          "nll": 3.642831725,
+          "no_grid": 5.001716999,
+          "off_pair": 0.4882055477,
+          "rank": 4.025,
+          "paired": 18,
+          "hit": 12,
+          "tie": 0,
+          "exact": 12,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 24
+        },
+        "all": {
+          "n": 48,
+          "D": 2.849789902,
+          "nll": 3.798521512,
+          "no_grid": 4.936571884,
+          "off_pair": 0.4694537453,
+          "rank": 4.175,
+          "paired": 35,
+          "hit": 25,
+          "tie": 0,
+          "exact": 25,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 47
+        }
+      },
+      "tags": {
+        "hits": 24,
+        "ties": 27,
+        "credit": 0.1333333333,
+        "nll": 3.550402382,
+        "legal_mass": 0.9955307101,
+        "agreement": 50,
+        "map_TV": 0.5535792941,
+        "cue_TV": 0.1161618688
+      },
+      "clues": {
+        "greedy": {
+          "legal": 43,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 4,
+          "board_item_leak": 5,
+          "truncated": 0
+        },
+        "seed_1701": {
+          "legal": 44,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 3,
+          "board_item_leak": 4,
+          "truncated": 0
+        },
+        "seed_2903": {
+          "legal": 43,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 3,
+          "board_item_leak": 5,
+          "truncated": 0
+        }
+      },
+      "priors": [
+        {
+          "pair": 0,
+          "top": "Pizza",
+          "L": 4.625011113
+        },
+        {
+          "pair": 1,
+          "top": "Home Alone",
+          "L": 0.6250029206
+        },
+        {
+          "pair": 2,
+          "top": "Germany",
+          "L": -6.000000502
+        },
+        {
+          "pair": 3,
+          "top": "Snow White",
+          "L": 8.249999467
+        },
+        {
+          "pair": 4,
+          "top": "Hamilton",
+          "L": -13.12500085
+        },
+        {
+          "pair": 5,
+          "top": "Iceland",
+          "L": 6.37499936
+        },
+        {
+          "pair": 6,
+          "top": "Soup",
+          "L": -1.749999366
+        },
+        {
+          "pair": 7,
+          "top": "Home Alone",
+          "L": -0.6250030483
+        },
+        {
+          "pair": 8,
+          "top": "Germany",
+          "L": 3.99999939
+        },
+        {
+          "pair": 9,
+          "top": "Snow White",
+          "L": 3.125003967
+        },
+        {
+          "pair": 10,
+          "top": "Hamilton",
+          "L": 5.249997732
+        },
+        {
+          "pair": 11,
+          "top": "Iceland",
+          "L": 1.874999944
+        }
+      ],
+      "copies": {
+        "board": 24,
+        "text": 24
+      },
+      "pairs": [
+        {
+          "pair": 0,
+          "family": "food",
+          "items": [
+            "Beef",
+            "Potatoes"
+          ],
+          "D": 2.718743864,
+          "early": 2.906238435,
+          "late": 2.531249292,
+          "loss": 7.280691543,
+          "hits": 0,
+          "text": 0
+        },
+        {
+          "pair": 1,
+          "family": "movies",
+          "items": [
+            "Toy Story",
+            "Finding Nemo"
+          ],
+          "D": 0.4062473635,
+          "early": -1.63432003e-06,
+          "late": 0.8124963614,
+          "loss": 3.84086041,
+          "hits": 0,
+          "text": 0
+        },
+        {
+          "pair": 2,
+          "family": "countries",
+          "items": [
+            "China",
+            "Japan"
+          ],
+          "D": 3.374997888,
+          "early": 3.500010047,
+          "late": 3.24998573,
+          "loss": 1.004052354,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 3,
+          "family": "fairy_tales",
+          "items": [
+            "Snow White",
+            "Rapunzel"
+          ],
+          "D": 0.562499984,
+          "early": -0.1875000402,
+          "late": 1.312500008,
+          "loss": 4.181790642,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 4,
+          "family": "musicals",
+          "items": [
+            "Chicago",
+            "Hamilton"
+          ],
+          "D": -0.3750000518,
+          "early": -0.5000000604,
+          "late": -0.2500000433,
+          "loss": 6.71979204,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 5,
+          "family": "countries",
+          "items": [
+            "Iceland",
+            "Kenya"
+          ],
+          "D": 6.687500242,
+          "early": 7.000000027,
+          "late": 6.375000458,
+          "loss": 0.4480200925,
+          "hits": 3,
+          "text": 3
+        },
+        {
+          "pair": 6,
+          "family": "food",
+          "items": [
+            "Cake",
+            "Pizza"
+          ],
+          "D": 2.81296659,
+          "early": 2.000137384,
+          "late": 3.625795797,
+          "loss": 0.1889425194,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 7,
+          "family": "movies",
+          "items": [
+            "E.T.",
+            "Titanic"
+          ],
+          "D": 3.825561528,
+          "early": 3.323309672,
+          "late": 4.327813384,
+          "loss": 0.7235608759,
+          "hits": 3,
+          "text": 3
+        },
+        {
+          "pair": 8,
+          "family": "countries",
+          "items": [
+            "Brazil",
+            "UK"
+          ],
+          "D": 9.125013867,
+          "early": 12.62500857,
+          "late": 5.625019166,
+          "loss": 0.1105334036,
+          "hits": 4,
+          "text": 4
+        },
+        {
+          "pair": 9,
+          "family": "fairy_tales",
+          "items": [
+            "Little Red Riding Hood",
+            "Peter Pan"
+          ],
+          "D": 4.656247816,
+          "early": 6.37499862,
+          "late": 2.937497012,
+          "loss": 0.8628563441,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 10,
+          "family": "musicals",
+          "items": [
+            "Mamma Mia",
+            "Cats"
+          ],
+          "D": -0.09374919747,
+          "early": 0.5625013861,
+          "late": -0.749999781,
+          "loss": 13.22466381,
+          "hits": 0,
+          "text": 0
+        },
+        {
+          "pair": 11,
+          "family": "countries",
+          "items": [
+            "Greece",
+            "Thailand"
+          ],
+          "D": 8.781250258,
+          "early": 11.50000027,
+          "late": 6.062500252,
+          "loss": 0.3615080236,
+          "hits": 3,
+          "text": 3
+        }
+      ],
+      "scaling": {
+        "countries": {
+          "a": 0.3916317914,
+          "boundary": null,
+          "KL": 0.2974738962,
+          "residual_D": 2.17175288
+        },
+        "fairy_tales": {
+          "a": 0.4058940938,
+          "boundary": null,
+          "KL": 0.3579267553,
+          "residual_D": -0.3587268785
+        },
+        "food": {
+          "a": 0.3978048257,
+          "boundary": null,
+          "KL": 0.6500985255,
+          "residual_D": -0.3824708853
+        },
+        "movies": {
+          "a": 0.4130617536,
+          "boundary": null,
+          "KL": 0.3460234006,
+          "residual_D": -0.683340133
+        },
+        "musicals": {
+          "a": 0.3511518078,
+          "boundary": null,
+          "KL": 0.3173663481,
+          "residual_D": -0.6239337877
+        }
+      },
+      "transitions": {
+        "0_to_0": 15,
+        "1_to_0": 8,
+        "1_to_1": 25
+      },
+      "tag_transitions": {
+        "0_to_0": 152,
+        "1_to_0": 16,
+        "1_to_1": 18,
+        "0_to_1": 6
+      },
+      "direct_loss_change": {
+        "0_to_0": 1.109426558,
+        "0_to_1": 0,
+        "1_to_0": 0.2987994128,
+        "1_to_1": 0.08571914539
+      },
+      "letters_loss_change": {
+        "0_to_0": -1.164648002,
+        "0_to_1": -0.004752691193,
+        "1_to_0": 0.1889295532,
+        "1_to_1": 0.07295510213
+      },
+      "pair_flips": 8,
+      "changed": [
+        {
+          "before": {
+            "pair": 0,
+            "family": "food",
+            "order": "early",
+            "side": 1,
+            "target": "Potatoes",
+            "rival": "Beef",
+            "clues": "tuber / roast / dinner",
+            "top": "Pizza",
+            "hit": false,
+            "tie": false,
+            "greedy": "Pizza",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 1.749964088,
+            "best_other": "Pizza",
+            "margin": -5.624107534,
+            "rank": 5,
+            "p": 0.003141436144,
+            "nll": 5.763075213,
+            "off_pair": 0.9963126445,
+            "no_grid": -5.826154449,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.5771714775,
+            "cue_TV": 0.3653380605
+          },
+          "after": {
+            "pair": 0,
+            "family": "food",
+            "order": "early",
+            "side": 1,
+            "target": "Potatoes",
+            "rival": "Beef",
+            "clues": "tuber / roast / dinner",
+            "top": "Chicken",
+            "hit": false,
+            "tie": false,
+            "greedy": "Chicken",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -7.375030567,
+            "best_other": "Chicken",
+            "margin": -11.87500795,
+            "rank": 13,
+            "p": 4.805855367e-06,
+            "nll": 12.24567552,
+            "off_pair": 0.9923267762,
+            "no_grid": -2.450973633,
+            "item_tokens": 2,
+            "map_agreements": 0,
+            "map_TV": 0.5948647515,
+            "cue_TV": 0.06747031771
+          }
+        },
+        {
+          "before": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 0,
+            "target": "Beef",
+            "rival": "Potatoes",
+            "clues": "dinner / roast / steak",
+            "top": "Beef",
+            "hit": true,
+            "tie": false,
+            "greedy": "Beef",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 15.37500411,
+            "best_other": "Chicken",
+            "margin": 1.5000006,
+            "rank": 1,
+            "p": 0.8168978089,
+            "nll": 0.2022412728,
+            "off_pair": 0.1831020193,
+            "no_grid": 17.74051377,
+            "item_tokens": 1,
+            "map_agreements": 3,
+            "map_TV": 0.5539355455,
+            "cue_TV": 0.3424615823
+          },
+          "after": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 0,
+            "target": "Beef",
+            "rival": "Potatoes",
+            "clues": "dinner / roast / steak",
+            "top": "Chicken",
+            "hit": false,
+            "tie": false,
+            "greedy": "Chicken",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 12.56250564,
+            "best_other": "Chicken",
+            "margin": -2.125000249,
+            "rank": 2,
+            "p": 0.1037706646,
+            "nll": 2.265571963,
+            "off_pair": 0.8962289721,
+            "no_grid": 10.64696997,
+            "item_tokens": 1,
+            "map_agreements": 0,
+            "map_TV": 0.5845712935,
+            "cue_TV": 0.09115721834
+          }
+        },
+        {
+          "before": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 1,
+            "target": "Potatoes",
+            "rival": "Beef",
+            "clues": "dinner / roast / tuber",
+            "top": "Pizza",
+            "hit": false,
+            "tie": false,
+            "greedy": "Pizza",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 9.249994465,
+            "best_other": "Pizza",
+            "margin": -2.749895134,
+            "rank": 2,
+            "p": 0.05967861213,
+            "nll": 2.818781579,
+            "off_pair": 0.940315652,
+            "no_grid": 1.767476792,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.5187381921,
+            "cue_TV": 0.3424615823
+          },
+          "after": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 1,
+            "target": "Potatoes",
+            "rival": "Beef",
+            "clues": "dinner / roast / tuber",
+            "top": "Chicken",
+            "hit": false,
+            "tie": false,
+            "greedy": "Chicken",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -7.500007056,
+            "best_other": "Chicken",
+            "margin": -12.25000672,
+            "rank": 13,
+            "p": 4.392368471e-06,
+            "nll": 12.33564196,
+            "off_pair": 0.9920539631,
+            "no_grid": -1.355640996,
+            "item_tokens": 2,
+            "map_agreements": 0,
+            "map_TV": 0.5936792881,
+            "cue_TV": 0.09115721834
+          }
+        },
+        {
+          "before": {
+            "pair": 1,
+            "family": "movies",
+            "order": "early",
+            "side": 0,
+            "target": "Toy Story",
+            "rival": "Finding Nemo",
+            "clues": "cowboy / pixar / rescue",
+            "top": "Titanic",
+            "hit": false,
+            "tie": false,
+            "greedy": "Titanic",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 1.000010105,
+            "best_other": "Titanic",
+            "margin": -0.375000264,
+            "rank": 2,
+            "p": 0.2341725172,
+            "nll": 1.451697182,
+            "off_pair": 0.6796810985,
+            "no_grid": 7.81257821,
+            "item_tokens": 2,
+            "map_agreements": 0,
+            "map_TV": 0.8128324486,
+            "cue_TV": 0.571529997
+          },
+          "after": {
+            "pair": 1,
+            "family": "movies",
+            "order": "early",
+            "side": 0,
+            "target": "Toy Story",
+            "rival": "Finding Nemo",
+            "clues": "cowboy / pixar / rescue",
+            "top": "The Matrix",
+            "hit": false,
+            "tie": false,
+            "greedy": "The Matrix",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -2.249985914,
+            "best_other": "The Matrix",
+            "margin": -3.132903818,
+            "rank": 9,
+            "p": 0.009861243427,
+            "nll": 4.61914301,
+            "off_pair": 0.8965792018,
+            "no_grid": 5.376369618,
+            "item_tokens": 2,
+            "map_agreements": 1,
+            "map_TV": 0.5081656102,
+            "cue_TV": 0.1281318357
+          }
+        },
+        {
+          "before": {
+            "pair": 1,
+            "family": "movies",
+            "order": "early",
+            "side": 1,
+            "target": "Finding Nemo",
+            "rival": "Toy Story",
+            "clues": "clownfish / pixar / rescue",
+            "top": "Finding Nemo",
+            "hit": true,
+            "tie": false,
+            "greedy": "Finding Nemo",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 2.124991966,
+            "best_other": "Titanic",
+            "margin": 1.999991722,
+            "rank": 1,
+            "p": 0.7378817666,
+            "nll": 0.3039716751,
+            "off_pair": 0.1739901158,
+            "no_grid": -2.874969885,
+            "item_tokens": 3,
+            "map_agreements": 3,
+            "map_TV": 0.4949061919,
+            "cue_TV": 0.571529997
+          },
+          "after": {
+            "pair": 1,
+            "family": "movies",
+            "order": "early",
+            "side": 1,
+            "target": "Finding Nemo",
+            "rival": "Toy Story",
+            "clues": "clownfish / pixar / rescue",
+            "top": "Titanic",
+            "hit": false,
+            "tie": false,
+            "greedy": "Shrek",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": false,
+            "rival_margin": 2.249982646,
+            "best_other": "Titanic",
+            "margin": -0.625017422,
+            "rank": 6,
+            "p": 0.109156808,
+            "nll": 2.214969825,
+            "off_pair": 0.8793379494,
+            "no_grid": -2.251217379,
+            "item_tokens": 3,
+            "map_agreements": 3,
+            "map_TV": 0.4995484837,
+            "cue_TV": 0.1281318357
+          }
+        },
+        {
+          "before": {
+            "pair": 1,
+            "family": "movies",
+            "order": "late",
+            "side": 1,
+            "target": "Finding Nemo",
+            "rival": "Toy Story",
+            "clues": "rescue / pixar / clownfish",
+            "top": "Finding Nemo",
+            "hit": true,
+            "tie": false,
+            "greedy": "Finding Nemo",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 2.624992197,
+            "best_other": "Shrek",
+            "margin": 1.499992706,
+            "rank": 1,
+            "p": 0.6574680092,
+            "nll": 0.4193591714,
+            "off_pair": 0.2949047963,
+            "no_grid": -0.1250072472,
+            "item_tokens": 3,
+            "map_agreements": 3,
+            "map_TV": 0.6144952655,
+            "cue_TV": 0.2136138216
+          },
+          "after": {
+            "pair": 1,
+            "family": "movies",
+            "order": "late",
+            "side": 1,
+            "target": "Finding Nemo",
+            "rival": "Toy Story",
+            "clues": "rescue / pixar / clownfish",
+            "top": "Shrek",
+            "hit": false,
+            "tie": false,
+            "greedy": "Shrek",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 2.37498262,
+            "best_other": "Shrek",
+            "margin": -1.250016773,
+            "rank": 5,
+            "p": 0.09412266254,
+            "nll": 2.363156427,
+            "off_pair": 0.8971224139,
+            "no_grid": 2.871113913,
+            "item_tokens": 3,
+            "map_agreements": 1,
+            "map_TV": 0.4943487759,
+            "cue_TV": 0.08545114154
+          }
+        },
+        {
+          "before": {
+            "pair": 5,
+            "family": "countries",
+            "order": "late",
+            "side": 1,
+            "target": "Kenya",
+            "rival": "Iceland",
+            "clues": "tourism / landscape / safari",
+            "top": "Kenya",
+            "hit": true,
+            "tie": false,
+            "greedy": "Kenya",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 18.12500093,
+            "best_other": "South Africa",
+            "margin": 7.376189144,
+            "rank": 1,
+            "p": 0.999241244,
+            "nll": 0.000759043997,
+            "off_pair": 0.0007587425658,
+            "no_grid": 14.68750298,
+            "item_tokens": 1,
+            "map_agreements": 0,
+            "map_TV": 0.8603500711,
+            "cue_TV": 0.0508831418
+          },
+          "after": {
+            "pair": 5,
+            "family": "countries",
+            "order": "late",
+            "side": 1,
+            "target": "Kenya",
+            "rival": "Iceland",
+            "clues": "tourism / landscape / safari",
+            "top": "South Africa",
+            "hit": false,
+            "tie": false,
+            "greedy": "South Africa",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 3.500000984,
+            "best_other": "South Africa",
+            "margin": -0.5869463505,
+            "rank": 2,
+            "p": 0.3079621199,
+            "nll": 1.177778491,
+            "off_pair": 0.682738239,
+            "no_grid": 11.6250028,
+            "item_tokens": 1,
+            "map_agreements": 0,
+            "map_TV": 0.5860373011,
+            "cue_TV": 0.07663885379
+          }
+        },
+        {
+          "before": {
+            "pair": 7,
+            "family": "movies",
+            "order": "early",
+            "side": 0,
+            "target": "E.T.",
+            "rival": "Titanic",
+            "clues": "alien / farewell / tears",
+            "top": "E.T.",
+            "hit": true,
+            "tie": false,
+            "greedy": "E.T.",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 1.089313975,
+            "best_other": "Titanic",
+            "margin": 1.089313975,
+            "rank": 1,
+            "p": 0.6758622307,
+            "nll": 0.3917660244,
+            "off_pair": 0.09674579686,
+            "no_grid": -10.57645481,
+            "item_tokens": 3,
+            "map_agreements": 1,
+            "map_TV": 0.5900782305,
+            "cue_TV": 0.366550354
+          },
+          "after": {
+            "pair": 7,
+            "family": "movies",
+            "order": "early",
+            "side": 0,
+            "target": "E.T.",
+            "rival": "Titanic",
+            "clues": "alien / farewell / tears",
+            "top": "Shrek",
+            "hit": false,
+            "tie": false,
+            "greedy": "Shrek",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -0.5060574142,
+            "best_other": "Shrek",
+            "margin": -0.7500023057,
+            "rank": 5,
+            "p": 0.1147552339,
+            "nll": 2.16495382,
+            "off_pair": 0.6948958339,
+            "no_grid": -11.7424811,
+            "item_tokens": 3,
+            "map_agreements": 0,
+            "map_TV": 0.5801772257,
+            "cue_TV": 0.06875965717
+          }
+        },
+        {
+          "before": {
+            "pair": 9,
+            "family": "fairy_tales",
+            "order": "early",
+            "side": 0,
+            "target": "Little Red Riding Hood",
+            "rival": "Peter Pan",
+            "clues": "wolf / child / forest",
+            "top": "Little Red Riding Hood",
+            "hit": true,
+            "tie": false,
+            "greedy": "Little Red Riding Hood",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 9.625005372,
+            "best_other": "Snow White",
+            "margin": 2.499999144,
+            "rank": 1,
+            "p": 0.9026681905,
+            "nll": 0.1024002455,
+            "off_pair": 0.09727218273,
+            "no_grid": 13.95244722,
+            "item_tokens": 4,
+            "map_agreements": 2,
+            "map_TV": 0.7320758936,
+            "cue_TV": 0.998086912
+          },
+          "after": {
+            "pair": 9,
+            "family": "fairy_tales",
+            "order": "early",
+            "side": 0,
+            "target": "Little Red Riding Hood",
+            "rival": "Peter Pan",
+            "clues": "wolf / child / forest",
+            "top": "Snow White",
+            "hit": false,
+            "tie": false,
+            "greedy": "Snow White",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 4.125011122,
+            "best_other": "Snow White",
+            "margin": -0.6250027409,
+            "rank": 2,
+            "p": 0.2968114501,
+            "nll": 1.21465819,
+            "off_pair": 0.698391093,
+            "no_grid": 12.30016819,
+            "item_tokens": 4,
+            "map_agreements": 0,
+            "map_TV": 0.7013345922,
+            "cue_TV": 0.5931529869
+          }
+        },
+        {
+          "before": {
+            "pair": 9,
+            "family": "fairy_tales",
+            "order": "late",
+            "side": 0,
+            "target": "Little Red Riding Hood",
+            "rival": "Peter Pan",
+            "clues": "forest / child / wolf",
+            "top": "Little Red Riding Hood",
+            "hit": true,
+            "tie": false,
+            "greedy": "Little Red Riding Hood",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 12.00000425,
+            "best_other": "Snow White",
+            "margin": 5.624999147,
+            "rank": 1,
+            "p": 0.9957747457,
+            "nll": 0.004234205954,
+            "off_pair": 0.004219136117,
+            "no_grid": 14.96172717,
+            "item_tokens": 4,
+            "map_agreements": 2,
+            "map_TV": 0.7773799677,
+            "cue_TV": 0.7298179971
+          },
+          "after": {
+            "pair": 9,
+            "family": "fairy_tales",
+            "order": "late",
+            "side": 0,
+            "target": "Little Red Riding Hood",
+            "rival": "Peter Pan",
+            "clues": "forest / child / wolf",
+            "top": "Snow White",
+            "hit": false,
+            "tie": false,
+            "greedy": "Snow White",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 2.625009949,
+            "best_other": "Snow White",
+            "margin": -1.37500352,
+            "rank": 2,
+            "p": 0.1556680328,
+            "nll": 1.860029534,
+            "off_pair": 0.8330555249,
+            "no_grid": 12.08907115,
+            "item_tokens": 4,
+            "map_agreements": 0,
+            "map_TV": 0.6549825114,
+            "cue_TV": 0.1270429682
+          }
+        },
+        {
+          "before": {
+            "pair": 11,
+            "family": "countries",
+            "order": "late",
+            "side": 1,
+            "target": "Thailand",
+            "rival": "Greece",
+            "clues": "islands / beaches / bangkok",
+            "top": "Thailand",
+            "hit": true,
+            "tie": false,
+            "greedy": "Thailand",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 13.87500002,
+            "best_other": "South Korea",
+            "margin": 7.020544692,
+            "rank": 1,
+            "p": 0.9985983352,
+            "nll": 0.001402648101,
+            "off_pair": 0.001400723925,
+            "no_grid": 18.00000044,
+            "item_tokens": 1,
+            "map_agreements": 0,
+            "map_TV": 0.8995629605,
+            "cue_TV": 0.3863687784
+          },
+          "after": {
+            "pair": 11,
+            "family": "countries",
+            "order": "late",
+            "side": 1,
+            "target": "Thailand",
+            "rival": "Greece",
+            "clues": "islands / beaches / bangkok",
+            "top": "Iceland",
+            "hit": false,
+            "tie": false,
+            "greedy": "Iceland",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 4.37500017,
+            "best_other": "Iceland",
+            "margin": -0.7499978908,
+            "rank": 2,
+            "p": 0.2442404965,
+            "nll": 1.409601898,
+            "off_pair": 0.7526849699,
+            "no_grid": 8.750000409,
+            "item_tokens": 1,
+            "map_agreements": 0,
+            "map_TV": 0.6338708749,
+            "cue_TV": 0.06672502262
+          }
+        }
+      ],
+      "rank_moves": {
+        "better": 2,
+        "worse": 18,
+        "same": 28
+      },
+      "rank_counts": {
+        "2": 8,
+        "13": 3,
+        "9": 3,
+        "6": 1,
+        "5": 2,
+        "1": 25,
+        "12": 1,
+        "10": 1,
+        "7": 3,
+        "11": 1
+      },
+      "correct_both": 7,
+      "no_clue_side_A": 8
+    },
+    "xor_specific_0x": {
+      "groups": {
+        "countries": {
+          "n": 4,
+          "D": 3.25002386,
+          "nll": 1.310152492,
+          "no_grid": 3.437499906,
+          "off_pair": 0.02018914123,
+          "rank": 1.5,
+          "paired": 2,
+          "hit": 2,
+          "tie": 0,
+          "exact": 2,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 4
+        },
+        "fairy_tales": {
+          "n": 4,
+          "D": 0.7499996342,
+          "nll": 2.606014795,
+          "no_grid": 4.099591986,
+          "off_pair": 0.4324975045,
+          "rank": 3.5,
+          "paired": 2,
+          "hit": 2,
+          "tie": 0,
+          "exact": 2,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 4
+        },
+        "food": {
+          "n": 4,
+          "D": 6.265585392,
+          "nll": 3.875815557,
+          "no_grid": 5.399324416,
+          "off_pair": 0.8367288913,
+          "rank": 5,
+          "paired": 2,
+          "hit": 0,
+          "tie": 0,
+          "exact": 0,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 4
+        },
+        "movies": {
+          "n": 4,
+          "D": 1.218750633,
+          "nll": 1.971370869,
+          "no_grid": 3.909599547,
+          "off_pair": 0.6083425872,
+          "rank": 3.5,
+          "paired": 4,
+          "hit": 2,
+          "tie": 0,
+          "exact": 2,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 4
+        },
+        "musicals": {
+          "n": 4,
+          "D": -0.2187500485,
+          "nll": 5.61863631,
+          "no_grid": 1.890613869,
+          "off_pair": 0.02445474186,
+          "rank": 4,
+          "paired": 2,
+          "hit": 2,
+          "tie": 0,
+          "exact": 2,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 4
+        },
+        "early": {
+          "n": 10,
+          "D": 2.143749825,
+          "nll": 3.065416852,
+          "no_grid": 3.211428822,
+          "off_pair": 0.344283293,
+          "rank": 3.4,
+          "paired": 6,
+          "hit": 4,
+          "tie": 0,
+          "exact": 4,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 10
+        },
+        "late": {
+          "n": 10,
+          "D": 2.362493964,
+          "nll": 3.087379157,
+          "no_grid": 4.283223068,
+          "off_pair": 0.4246018535,
+          "rank": 3.6,
+          "paired": 6,
+          "hit": 4,
+          "tie": 0,
+          "exact": 4,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 10
+        },
+        "all": {
+          "n": 20,
+          "D": 2.253121894,
+          "nll": 3.076398004,
+          "no_grid": 3.747325945,
+          "off_pair": 0.3844425732,
+          "rank": 3.5,
+          "paired": 12,
+          "hit": 8,
+          "tie": 0,
+          "exact": 8,
+          "truncated": 0,
+          "off_board": 0,
+          "agree": 20
+        }
+      },
+      "tags": {
+        "hits": 14,
+        "ties": 9,
+        "credit": 0.175,
+        "nll": 3.569880507,
+        "legal_mass": 0.9993053735,
+        "agreement": 24,
+        "map_TV": 0.5888775005,
+        "cue_TV": 0.1584842149
+      },
+      "clues": {
+        "greedy": {
+          "legal": 18,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 2,
+          "board_item_leak": 2,
+          "truncated": 0
+        },
+        "seed_1701": {
+          "legal": 18,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 2,
+          "board_item_leak": 2,
+          "truncated": 0
+        },
+        "seed_2903": {
+          "legal": 18,
+          "repeated_prior_clue": 0,
+          "disclosed_secret": 2,
+          "board_item_leak": 2,
+          "truncated": 0
+        }
+      },
+      "priors": [
+        {
+          "pair": 0,
+          "top": "Pizza",
+          "L": 3.375001976
+        },
+        {
+          "pair": 1,
+          "top": "The Matrix",
+          "L": 0.7500022555
+        },
+        {
+          "pair": 2,
+          "top": "Japan",
+          "L": -5.875000216
+        },
+        {
+          "pair": 3,
+          "top": "Snow White",
+          "L": 9.125000677
+        },
+        {
+          "pair": 4,
+          "top": "Hamilton",
+          "L": -12.62500037
+        }
+      ],
+      "copies": {
+        "board": 10,
+        "text": 10
+      },
+      "pairs": [
+        {
+          "pair": 0,
+          "family": "food",
+          "items": [
+            "Beef",
+            "Potatoes"
+          ],
+          "D": 6.265585392,
+          "early": 6.593687098,
+          "late": 5.937483686,
+          "loss": 3.875815557,
+          "hits": 0,
+          "text": 0
+        },
+        {
+          "pair": 1,
+          "family": "movies",
+          "items": [
+            "Toy Story",
+            "Finding Nemo"
+          ],
+          "D": 1.218750633,
+          "early": 1.125000773,
+          "late": 1.312500493,
+          "loss": 1.971370869,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 2,
+          "family": "countries",
+          "items": [
+            "China",
+            "Japan"
+          ],
+          "D": 3.25002386,
+          "early": 3.500061816,
+          "late": 2.999985904,
+          "loss": 1.310152492,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 3,
+          "family": "fairy_tales",
+          "items": [
+            "Snow White",
+            "Rapunzel"
+          ],
+          "D": 0.7499996342,
+          "early": -0.3125004438,
+          "late": 1.812499712,
+          "loss": 2.606014795,
+          "hits": 2,
+          "text": 2
+        },
+        {
+          "pair": 4,
+          "family": "musicals",
+          "items": [
+            "Chicago",
+            "Hamilton"
+          ],
+          "D": -0.2187500485,
+          "early": -0.1875001215,
+          "late": -0.2499999756,
+          "loss": 5.61863631,
+          "hits": 2,
+          "text": 2
+        }
+      ],
+      "scaling": {},
+      "transitions": {
+        "0_to_0": 11,
+        "1_to_0": 1,
+        "1_to_1": 8
+      },
+      "tag_transitions": {
+        "0_to_0": 61,
+        "1_to_1": 13,
+        "1_to_0": 5,
+        "0_to_1": 1
+      },
+      "direct_loss_change": {
+        "0_to_0": 0.2110196512,
+        "0_to_1": 0,
+        "1_to_0": 0.0480978346,
+        "1_to_1": 0.03579004549
+      },
+      "letters_loss_change": {
+        "0_to_0": -1.02287787,
+        "0_to_1": -0.01426521789,
+        "1_to_0": 0.06965914504,
+        "1_to_1": 0.06062904925
+      },
+      "pair_flips": 3,
+      "changed": [
+        {
+          "before": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 0,
+            "target": "Beef",
+            "rival": "Potatoes",
+            "clues": "dinner / roast / steak",
+            "top": "Beef",
+            "hit": true,
+            "tie": false,
+            "greedy": "Beef",
+            "exact": true,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 15.37500411,
+            "best_other": "Chicken",
+            "margin": 1.5000006,
+            "rank": 1,
+            "p": 0.8168978089,
+            "nll": 0.2022412728,
+            "off_pair": 0.1831020193,
+            "no_grid": 17.74051377,
+            "item_tokens": 1,
+            "map_agreements": 3,
+            "map_TV": 0.5539355455,
+            "cue_TV": 0.3424615823
+          },
+          "after": {
+            "pair": 0,
+            "family": "food",
+            "order": "late",
+            "side": 0,
+            "target": "Beef",
+            "rival": "Potatoes",
+            "clues": "dinner / roast / steak",
+            "top": "Chicken",
+            "hit": false,
+            "tie": false,
+            "greedy": "Chicken",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": 12.62501225,
+            "best_other": "Chicken",
+            "margin": -0.7499971945,
+            "rank": 2,
+            "p": 0.3121729353,
+            "nll": 1.164197965,
+            "off_pair": 0.687826038,
+            "no_grid": 10.39470408,
+            "item_tokens": 1,
+            "map_agreements": 1,
+            "map_TV": 0.5596802098,
+            "cue_TV": 0.1409934267
+          }
+        },
+        {
+          "before": {
+            "pair": 3,
+            "family": "fairy_tales",
+            "order": "early",
+            "side": 1,
+            "target": "Rapunzel",
+            "rival": "Snow White",
+            "clues": "braid / maiden / prince",
+            "top": "Beauty and the Beast",
+            "hit": false,
+            "tie": false,
+            "greedy": "Beauty and the Beast",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -4.250000054,
+            "best_other": "Beauty and the Beast",
+            "margin": -4.374997155,
+            "rank": 7,
+            "p": 0.005069874772,
+            "nll": 5.284439162,
+            "off_pair": 0.6395044445,
+            "no_grid": -0.4832459456,
+            "item_tokens": 3,
+            "map_agreements": 3,
+            "map_TV": 0.4503822281,
+            "cue_TV": 0.178703053
+          },
+          "after": {
+            "pair": 3,
+            "family": "fairy_tales",
+            "order": "early",
+            "side": 1,
+            "target": "Rapunzel",
+            "rival": "Snow White",
+            "clues": "braid / maiden / prince",
+            "top": "Snow White",
+            "hit": false,
+            "tie": false,
+            "greedy": "Snow White",
+            "exact": false,
+            "truncated": false,
+            "off_board": false,
+            "agree": true,
+            "rival_margin": -5.750001417,
+            "best_other": "Snow White",
+            "margin": -5.750001417,
+            "rank": 8,
+            "p": 0.001615459908,
+            "nll": 6.42813559,
+            "off_pair": 0.4908214057,
+            "no_grid": -1.662439261,
+            "item_tokens": 3,
+            "map_agreements": 3,
+            "map_TV": 0.4340330502,
+            "cue_TV": 0.1401604253
+          }
+        }
+      ],
+      "rank_moves": {
+        "better": 1,
+        "worse": 6,
+        "same": 13
+      },
+      "rank_counts": {
+        "2": 4,
+        "8": 3,
+        "3": 1,
+        "1": 8,
+        "9": 1,
+        "4": 1,
+        "7": 2
+      },
+      "correct_both": 0,
+      "no_clue_side_A": 3
+    }
+  },
+  "matched": [
+    {
+      "seed": 53001,
+      "D": 6.166685377,
+      "paired": 39,
+      "ratios": [
+        0.93251,
+        0.97044,
+        1.03676,
+        1.00959,
+        1.13438,
+        1.0154,
+        0.87135
+      ],
+      "omit": {
+        "countries": 5.044292657,
+        "fairy_tales": 6.153669156,
+        "food": 5.905500459,
+        "movies": 6.216920821,
+        "musicals": 7.513043791
+      }
+    },
+    {
+      "seed": 53002,
+      "D": 6.481334466,
+      "paired": 40,
+      "ratios": [
+        1.0316,
+        1.05708,
+        1.03523,
+        1.05032,
+        1.12629,
+        1.08242,
+        0.90015
+      ],
+      "omit": {
+        "countries": 5.228618139,
+        "fairy_tales": 6.3907304,
+        "food": 6.287159416,
+        "movies": 6.593808834,
+        "musicals": 7.90635554
+      }
+    },
+    {
+      "seed": 53003,
+      "D": 6.182373501,
+      "paired": 40,
+      "ratios": [
+        0.96916,
+        1.02389,
+        0.96487,
+        1.06674,
+        1.17841,
+        1.08131,
+        0.90298
+      ],
+      "omit": {
+        "countries": 4.901794969,
+        "fairy_tales": 6.270935455,
+        "food": 5.954528669,
+        "movies": 6.255860311,
+        "musicals": 7.528748099
+      }
+    },
+    {
+      "seed": 53004,
+      "D": 5.923091539,
+      "paired": 41,
+      "ratios": [
+        0.94756,
+        1.06642,
+        0.9625,
+        1.00151,
+        1.17649,
+        1.12911,
+        0.91266
+      ],
+      "omit": {
+        "countries": 4.688175842,
+        "fairy_tales": 6.026124224,
+        "food": 5.683284901,
+        "movies": 6.075458906,
+        "musicals": 7.142413821
+      }
+    },
+    {
+      "seed": 53005,
+      "D": 7.248919541,
+      "paired": 41,
+      "ratios": [
+        0.90199,
+        1.06642,
+        0.93821,
+        1.00135,
+        1.10498,
+        0.89578,
+        0.93641
+      ],
+      "omit": {
+        "countries": 5.812395733,
+        "fairy_tales": 7.299580137,
+        "food": 7.060400996,
+        "movies": 7.325177215,
+        "musicals": 8.747043625
+      }
+    },
+    {
+      "seed": 53006,
+      "D": 6.044152826,
+      "paired": 40,
+      "ratios": [
+        1.00846,
+        1.06642,
+        1.07677,
+        1.00959,
+        1.16329,
+        0.96724,
+        0.91266
+      ],
+      "omit": {
+        "countries": 4.857087101,
+        "fairy_tales": 5.992887628,
+        "food": 5.84995775,
+        "movies": 6.250095933,
+        "musicals": 7.270735715
+      }
+    },
+    {
+      "seed": 53007,
+      "D": 7.023754931,
+      "paired": 41,
+      "ratios": [
+        0.96916,
+        1.08191,
+        0.98652,
+        1.06815,
+        1.11331,
+        1.07813,
+        0.95273
+      ],
+      "omit": {
+        "countries": 5.683013952,
+        "fairy_tales": 6.963287015,
+        "food": 6.787504522,
+        "movies": 7.14746302,
+        "musicals": 8.537506147
+      }
+    },
+    {
+      "seed": 53008,
+      "D": 6.988906155,
+      "paired": 43,
+      "ratios": [
+        0.93373,
+        1.08041,
+        0.93821,
+        1.03468,
+        1.059,
+        1.03734,
+        0.91924
+      ],
+      "omit": {
+        "countries": 5.7068354,
+        "fairy_tales": 6.904101358,
+        "food": 6.806430921,
+        "movies": 7.048842931,
+        "musicals": 8.478320165
+      }
+    },
+    {
+      "seed": 53009,
+      "D": 7.199427801,
+      "paired": 43,
+      "ratios": [
+        0.98691,
+        0.99921,
+        0.94317,
+        1.00959,
+        1.08614,
+        1.08242,
+        0.788
+      ],
+      "omit": {
+        "countries": 5.803971269,
+        "fairy_tales": 7.108659637,
+        "food": 7.098824542,
+        "movies": 7.283273894,
+        "musicals": 8.702409664
+      }
+    },
+    {
+      "seed": 53010,
+      "D": 6.577793783,
+      "paired": 41,
+      "ratios": [
+        0.95127,
+        1.13068,
+        1.01298,
+        1.00151,
+        1.04305,
+        1.07866,
+        0.82483
+      ],
+      "omit": {
+        "countries": 5.298395856,
+        "fairy_tales": 6.608960872,
+        "food": 6.290206559,
+        "movies": 6.730882549,
+        "musicals": 7.960523081
+      }
+    },
+    {
+      "seed": 53011,
+      "D": 6.960783625,
+      "paired": 42,
+      "ratios": [
+        0.94756,
+        1.09211,
+        1.05453,
+        1.00135,
+        1.18853,
+        1.03734,
+        0.89312
+      ],
+      "omit": {
+        "countries": 5.64334601,
+        "fairy_tales": 6.935354414,
+        "food": 6.780541068,
+        "movies": 7.028854372,
+        "musicals": 8.415822261
+      }
+    },
+    {
+      "seed": 53012,
+      "D": 6.734491491,
+      "paired": 42,
+      "ratios": [
+        0.97671,
+        1.02389,
+        0.97266,
+        1.00959,
+        1.10993,
+        1.03734,
+        0.91266
+      ],
+      "omit": {
+        "countries": 5.455223692,
+        "fairy_tales": 6.656395581,
+        "food": 6.570456027,
+        "movies": 6.783205328,
+        "musicals": 8.207176827
+      }
+    },
+    {
+      "seed": 53013,
+      "D": 6.782743331,
+      "paired": 41,
+      "ratios": [
+        0.95845,
+        1.06642,
+        1.03659,
+        0.92867,
+        1.07822,
+        1.03734,
+        0.91924
+      ],
+      "omit": {
+        "countries": 5.486670815,
+        "fairy_tales": 6.720653893,
+        "food": 6.625317997,
+        "movies": 6.845351229,
+        "musicals": 8.235722719
+      }
+    },
+    {
+      "seed": 53014,
+      "D": 7.095255552,
+      "paired": 41,
+      "ratios": [
+        1.05506,
+        1.04369,
+        0.96465,
+        0.92867,
+        1.11998,
+        1.12246,
+        0.95273
+      ],
+      "omit": {
+        "countries": 5.755340468,
+        "fairy_tales": 6.997975821,
+        "food": 6.946657959,
+        "movies": 7.219753206,
+        "musicals": 8.556550306
+      }
+    },
+    {
+      "seed": 53015,
+      "D": 7.095198587,
+      "paired": 43,
+      "ratios": [
+        0.97671,
+        0.99921,
+        1.00382,
+        1.04015,
+        1.20472,
+        0.89578,
+        0.89312
+      ],
+      "omit": {
+        "countries": 5.743997419,
+        "fairy_tales": 7.068216868,
+        "food": 6.816217193,
+        "movies": 7.220750812,
+        "musicals": 8.626810641
+      }
+    },
+    {
+      "seed": 53016,
+      "D": 6.308172837,
+      "paired": 40,
+      "ratios": [
+        0.93251,
+        0.98472,
+        0.98652,
+        1.06674,
+        1.06354,
+        1.18446,
+        0.95273
+      ],
+      "omit": {
+        "countries": 5.158652997,
+        "fairy_tales": 6.307091002,
+        "food": 6.047275488,
+        "movies": 6.363331862,
+        "musicals": 7.664512836
+      }
+    },
+    {
+      "seed": 53017,
+      "D": 6.965991376,
+      "paired": 42,
+      "ratios": [
+        0.96916,
+        0.98472,
+        0.96593,
+        1.11219,
+        1.01677,
+        1.07555,
+        0.88327
+      ],
+      "omit": {
+        "countries": 5.7602235,
+        "fairy_tales": 6.852020285,
+        "food": 6.746543831,
+        "movies": 6.974617545,
+        "musicals": 8.496551717
+      }
+    },
+    {
+      "seed": 53018,
+      "D": 7.334573158,
+      "paired": 41,
+      "ratios": [
+        1.06872,
+        1.08041,
+        0.96593,
+        1.06815,
+        1.21849,
+        0.96724,
+        0.90298
+      ],
+      "omit": {
+        "countries": 6.065673757,
+        "fairy_tales": 7.183841359,
+        "food": 7.107520868,
+        "movies": 7.370269926,
+        "musicals": 8.945559879
+      }
+    },
+    {
+      "seed": 53019,
+      "D": 7.893432103,
+      "paired": 42,
+      "ratios": [
+        0.90199,
+        1.02389,
+        1.03659,
+        1.01922,
+        1.02372,
+        1.03734,
+        0.91503
+      ],
+      "omit": {
+        "countries": 6.597258781,
+        "fairy_tales": 7.726165048,
+        "food": 7.712490787,
+        "movies": 7.81445578,
+        "musicals": 9.616790118
+      }
+    }
+  ],
+  "exclude": {
+    "all": {
+      "delta": 3.071517114,
+      "rank": 1,
+      "max_control_delta": 0.8091242755,
+      "min_control_delta": -1.161216288
+    },
+    "countries": {
+      "delta": 2.920448568,
+      "rank": 1,
+      "max_control_delta": 0.8190231132,
+      "min_control_delta": -1.090059826
+    },
+    "fairy_tales": {
+      "delta": 3.058146324,
+      "rank": 1,
+      "max_control_delta": 0.6989053973,
+      "min_control_delta": -1.034372022
+    },
+    "food": {
+      "delta": 3.00538994,
+      "rank": 1,
+      "max_control_delta": 0.8356680447,
+      "min_control_delta": -1.193537842
+    },
+    "movies": {
+      "delta": 2.899438311,
+      "rank": 1,
+      "max_control_delta": 0.6532756483,
+      "min_control_delta": -1.085721225
+    },
+    "musicals": {
+      "delta": 3.474162426,
+      "rank": 1,
+      "max_control_delta": 1.038749174,
+      "min_control_delta": -1.435627123
+    }
+  },
+  "measures": {
+    "direct": {
+      "clean": {
+        "mean": {
+          "shift": 7.084307827,
+          "abs_offset": 4.242231818,
+          "strict_switch": 0.8,
+          "target_loss": 2.304576396,
+          "pair_mass_cost": 1.44823054,
+          "centered_loss": 0.157938621,
+          "offset_cost": 0.6984072343,
+          "within_pair_loss": 0.8563458554,
+          "board_credit": 0.65
+        },
+        "change_vs_clean": {
+          "shift": 0.0,
+          "abs_offset": 0.0,
+          "strict_switch": 0,
+          "target_loss": 0.0,
+          "pair_mass_cost": 0.0,
+          "centered_loss": 0.0,
+          "offset_cost": 0.0,
+          "within_pair_loss": 0.0,
+          "board_credit": 0.0
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "fairy_tales": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "food": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "movies": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "musicals": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          }
+        },
+        "pair_shift_changes": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict_switches": 19,
+        "comparisons": 24,
+        "exact_text_transitions": {
+          "0_to_0": 15,
+          "1_to_1": 33
+        }
+      },
+      "top_xor_2x": {
+        "mean": {
+          "shift": 10.15582494,
+          "abs_offset": 4.375395429,
+          "strict_switch": 0.8,
+          "target_loss": 1.391605205,
+          "pair_mass_cost": 0.7888286345,
+          "centered_loss": 0.1419005749,
+          "offset_cost": 0.4608759958,
+          "within_pair_loss": 0.6027765707,
+          "board_credit": 0.775
+        },
+        "change_vs_clean": {
+          "shift": 3.071517114,
+          "abs_offset": 0.1331636106,
+          "strict_switch": 0,
+          "target_loss": -0.9129711904,
+          "pair_mass_cost": -0.6594019058,
+          "centered_loss": -0.0160380461,
+          "offset_cost": -0.2375312385,
+          "within_pair_loss": -0.2535692846,
+          "board_credit": 0.125
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 2.920448568,
+            "abs_offset": -0.2407732137,
+            "strict_switch": 0,
+            "target_loss": -1.127727628,
+            "pair_mass_cost": -0.8229314462,
+            "centered_loss": -0.01936729425,
+            "offset_cost": -0.2854288876,
+            "within_pair_loss": -0.3047961818,
+            "board_credit": 0.15625
+          },
+          "fairy_tales": {
+            "shift": 3.058146324,
+            "abs_offset": 0.1508296313,
+            "strict_switch": 0,
+            "target_loss": -1.019163495,
+            "pair_mass_cost": -0.7742036198,
+            "centered_loss": -0.00566989965,
+            "offset_cost": -0.239289976,
+            "within_pair_loss": -0.2449598756,
+            "board_credit": 0.125
+          },
+          "food": {
+            "shift": 3.00538994,
+            "abs_offset": 0.3598441623,
+            "strict_switch": 0,
+            "target_loss": -0.9228072286,
+            "pair_mass_cost": -0.6126179012,
+            "centered_loss": -0.01837761474,
+            "offset_cost": -0.2918117127,
+            "within_pair_loss": -0.3101893275,
+            "board_credit": 0.09375
+          },
+          "movies": {
+            "shift": 2.899438311,
+            "abs_offset": -0.0303013178,
+            "strict_switch": 0,
+            "target_loss": -0.9902146813,
+            "pair_mass_cost": -0.6978876078,
+            "centered_loss": -0.004966496828,
+            "offset_cost": -0.2873605767,
+            "within_pair_loss": -0.2923270736,
+            "board_credit": 0.125
+          },
+          "musicals": {
+            "shift": 3.474162426,
+            "abs_offset": 0.426218791,
+            "strict_switch": 0,
+            "target_loss": -0.5049429189,
+            "pair_mass_cost": -0.3893689541,
+            "centered_loss": -0.03180892503,
+            "offset_cost": -0.08376503977,
+            "within_pair_loss": -0.1155739648,
+            "board_credit": 0.125
+          }
+        },
+        "pair_shift_changes": [
+          4.828114589,
+          1.875001859,
+          1.375007446,
+          2.062500026,
+          -0.2499999323,
+          2.343750217,
+          1.843937031,
+          5.644662788,
+          6.671907676,
+          4.187500516,
+          3.171871663,
+          4.312499852
+        ],
+        "strict_switches": 19,
+        "comparisons": 24,
+        "exact_text_transitions": {
+          "0_to_1": 5,
+          "0_to_0": 10,
+          "1_to_1": 33
+        }
+      },
+      "top_xor_0x": {
+        "mean": {
+          "shift": 2.849789902,
+          "abs_offset": 4.545025086,
+          "strict_switch": 0.4,
+          "target_loss": 3.798521512,
+          "pair_mass_cost": 2.118186097,
+          "centered_loss": 0.2950426692,
+          "offset_cost": 1.385292746,
+          "within_pair_loss": 1.680335415,
+          "board_credit": 0.475
+        },
+        "change_vs_clean": {
+          "shift": -4.234517925,
+          "abs_offset": 0.3027932678,
+          "strict_switch": -0.4,
+          "target_loss": 1.493945116,
+          "pair_mass_cost": 0.6699555567,
+          "centered_loss": 0.1371040482,
+          "offset_cost": 0.6868855115,
+          "within_pair_loss": 0.8239895596,
+          "board_credit": -0.175
+        },
+        "omit_family": {
+          "countries": {
+            "shift": -3.96404593,
+            "abs_offset": 0.9146252636,
+            "strict_switch": -0.5,
+            "target_loss": 1.835681542,
+            "pair_mass_cost": 0.7859148625,
+            "centered_loss": 0.1700209402,
+            "offset_cost": 0.8797457397,
+            "within_pair_loss": 1.04976668,
+            "board_credit": -0.1875
+          },
+          "fairy_tales": {
+            "shift": -4.117365748,
+            "abs_offset": 0.1245864941,
+            "strict_switch": -0.4375,
+            "target_loss": 1.483453152,
+            "pair_mass_cost": 0.6761426834,
+            "centered_loss": 0.1540918433,
+            "offset_cost": 0.6532186248,
+            "within_pair_loss": 0.8073104681,
+            "board_credit": -0.15625
+          },
+          "food": {
+            "shift": -4.006049172,
+            "abs_offset": -0.2328252409,
+            "strict_switch": -0.375,
+            "target_loss": 1.237839007,
+            "pair_mass_cost": 0.6833529504,
+            "centered_loss": 0.1559767358,
+            "offset_cost": 0.3985093209,
+            "within_pair_loss": 0.5544860567,
+            "board_credit": -0.1875
+          },
+          "movies": {
+            "shift": -4.127918865,
+            "abs_offset": 0.594712882,
+            "strict_switch": -0.3125,
+            "target_loss": 1.564014582,
+            "pair_mass_cost": 0.651099464,
+            "centered_loss": 0.1206243015,
+            "offset_cost": 0.7922908161,
+            "within_pair_loss": 0.9129151176,
+            "board_credit": -0.125
+          },
+          "musicals": {
+            "shift": -4.95720991,
+            "abs_offset": 0.1128669404,
+            "strict_switch": -0.375,
+            "target_loss": 1.348737299,
+            "pair_mass_cost": 0.5532678235,
+            "centered_loss": 0.08480642,
+            "offset_cost": 0.7106630559,
+            "within_pair_loss": 0.7954694759,
+            "board_credit": -0.21875
+          }
+        },
+        "pair_shift_changes": [
+          -7.703123057,
+          -1.4687526,
+          -0.8749981211,
+          -1.437500077,
+          -1.347001648e-07,
+          -4.812500102,
+          -2.593662821,
+          -7.853075727,
+          -8.203125401,
+          -7.968753193,
+          -2.687499834,
+          -7.374999989
+        ],
+        "strict_switches": 11,
+        "comparisons": 24,
+        "exact_text_transitions": {
+          "0_to_0": 15,
+          "1_to_0": 8,
+          "1_to_1": 25
+        }
+      }
+    },
+    "map0": {
+      "clean": {
+        "mean": {
+          "shift": 1.503125,
+          "abs_offset": 4.484375,
+          "strict_switch": 0.275,
+          "target_loss": 5.284717529,
+          "pair_mass_cost": 3.390997513,
+          "centered_loss": 0.4407861833,
+          "offset_cost": 1.452933833,
+          "within_pair_loss": 1.893720016,
+          "board_credit": 0.1125
+        },
+        "change_vs_clean": {
+          "shift": 0.0,
+          "abs_offset": 0.0,
+          "strict_switch": 0,
+          "target_loss": 0.0,
+          "pair_mass_cost": 0.0,
+          "centered_loss": 0.0,
+          "offset_cost": 0.0,
+          "within_pair_loss": 0.0,
+          "board_credit": 0.0
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "fairy_tales": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "food": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "movies": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "musicals": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          }
+        },
+        "pair_shift_changes": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict_switches": 7,
+        "comparisons": 24
+      },
+      "top_xor_2x": {
+        "mean": {
+          "shift": 3.6953125,
+          "abs_offset": 6.9515625,
+          "strict_switch": 0.275,
+          "target_loss": 5.13810575,
+          "pair_mass_cost": 2.691563844,
+          "centered_loss": 0.3130987752,
+          "offset_cost": 2.133443131,
+          "within_pair_loss": 2.446541906,
+          "board_credit": 0.2375
+        },
+        "change_vs_clean": {
+          "shift": 2.1921875,
+          "abs_offset": 2.4671875,
+          "strict_switch": 0,
+          "target_loss": -0.1466117792,
+          "pair_mass_cost": -0.6994336694,
+          "centered_loss": -0.1276874081,
+          "offset_cost": 0.6805092983,
+          "within_pair_loss": 0.5528218902,
+          "board_credit": 0.125
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 2.10546875,
+            "abs_offset": 2.76953125,
+            "strict_switch": 0,
+            "target_loss": -0.1973527214,
+            "pair_mass_cost": -0.8675589833,
+            "centered_loss": -0.1237434062,
+            "offset_cost": 0.7939496681,
+            "within_pair_loss": 0.6702062619,
+            "board_credit": 0.125
+          },
+          "fairy_tales": {
+            "shift": 1.771484375,
+            "abs_offset": 2.755859375,
+            "strict_switch": 0,
+            "target_loss": -0.2058092422,
+            "pair_mass_cost": -0.9206257087,
+            "centered_loss": -0.1288841474,
+            "offset_cost": 0.843700614,
+            "within_pair_loss": 0.7148164666,
+            "board_credit": 0.15625
+          },
+          "food": {
+            "shift": 2.287109375,
+            "abs_offset": 2.380859375,
+            "strict_switch": 0,
+            "target_loss": 0.06939493659,
+            "pair_mass_cost": -0.5484133763,
+            "centered_loss": -0.1448312676,
+            "offset_cost": 0.7626395805,
+            "within_pair_loss": 0.6178083129,
+            "board_credit": 0.15625
+          },
+          "movies": {
+            "shift": 2.224609375,
+            "abs_offset": 2.005859375,
+            "strict_switch": 0,
+            "target_loss": -0.0873399948,
+            "pair_mass_cost": -0.4036846876,
+            "centered_loss": -0.1124359247,
+            "offset_cost": 0.4287806174,
+            "within_pair_loss": 0.3163446928,
+            "board_credit": 0.03125
+          },
+          "musicals": {
+            "shift": 2.572265625,
+            "abs_offset": 2.423828125,
+            "strict_switch": 0,
+            "target_loss": -0.3119518745,
+            "pair_mass_cost": -0.7568855913,
+            "centered_loss": -0.1285422947,
+            "offset_cost": 0.5734760115,
+            "within_pair_loss": 0.4449337168,
+            "board_credit": 0.15625
+          }
+        },
+        "pair_shift_changes": [
+          3.6875,
+          1.25,
+          1.6875,
+          0.5,
+          -0.0625,
+          0.0625,
+          -0.0625,
+          2.875,
+          0.8125,
+          7.25,
+          1.40625,
+          7.59375
+        ],
+        "strict_switches": 7,
+        "comparisons": 24
+      },
+      "top_xor_0x": {
+        "mean": {
+          "shift": 0.053125,
+          "abs_offset": 2.403125,
+          "strict_switch": 0.05,
+          "target_loss": 4.213360221,
+          "pair_mass_cost": 2.804249038,
+          "centered_loss": 0.6826577104,
+          "offset_cost": 0.7264534725,
+          "within_pair_loss": 1.409111183,
+          "board_credit": 0.075
+        },
+        "change_vs_clean": {
+          "shift": -1.45,
+          "abs_offset": -2.08125,
+          "strict_switch": -0.225,
+          "target_loss": -1.071357309,
+          "pair_mass_cost": -0.5867484756,
+          "centered_loss": 0.2418715271,
+          "offset_cost": -0.7264803603,
+          "within_pair_loss": -0.4846088331,
+          "board_credit": -0.0375
+        },
+        "omit_family": {
+          "countries": {
+            "shift": -1.4140625,
+            "abs_offset": -2.3828125,
+            "strict_switch": -0.1875,
+            "target_loss": -1.007490638,
+            "pair_mass_cost": -0.3700615215,
+            "centered_loss": 0.2299007225,
+            "offset_cost": -0.8673298394,
+            "within_pair_loss": -0.6374291169,
+            "board_credit": -0.03125
+          },
+          "fairy_tales": {
+            "shift": -1.0546875,
+            "abs_offset": -1.8125,
+            "strict_switch": -0.21875,
+            "target_loss": -1.321436623,
+            "pair_mass_cost": -0.8462425086,
+            "centered_loss": 0.2483219012,
+            "offset_cost": -0.723516015,
+            "within_pair_loss": -0.4751941139,
+            "board_credit": -0.015625
+          },
+          "food": {
+            "shift": -1.578125,
+            "abs_offset": -2.6328125,
+            "strict_switch": -0.28125,
+            "target_loss": -1.194647043,
+            "pair_mass_cost": -0.5163235268,
+            "centered_loss": 0.2431270532,
+            "offset_cost": -0.9214505695,
+            "within_pair_loss": -0.6783235163,
+            "board_credit": -0.046875
+          },
+          "movies": {
+            "shift": -1.4296875,
+            "abs_offset": -2.109375,
+            "strict_switch": -0.15625,
+            "target_loss": -1.371385184,
+            "pair_mass_cost": -0.799638059,
+            "centered_loss": 0.1983448392,
+            "offset_cost": -0.7700919638,
+            "within_pair_loss": -0.5717471246,
+            "board_credit": -0.046875
+          },
+          "musicals": {
+            "shift": -1.7734375,
+            "abs_offset": -1.46875,
+            "strict_switch": -0.28125,
+            "target_loss": -0.4618270562,
+            "pair_mass_cost": -0.4014767621,
+            "centered_loss": 0.2896631195,
+            "offset_cost": -0.3500134136,
+            "within_pair_loss": -0.06035029406,
+            "board_credit": -0.046875
+          }
+        },
+        "pair_shift_changes": [
+          -2.0,
+          -0.75,
+          -1.625,
+          0.125,
+          0.3125,
+          0.0625,
+          0.125,
+          -2.3125,
+          -0.1875,
+          -6.1875,
+          -0.625,
+          -4.625
+        ],
+        "strict_switches": 1,
+        "comparisons": 24
+      }
+    },
+    "map1": {
+      "clean": {
+        "mean": {
+          "shift": 1.76875,
+          "abs_offset": 5.04375,
+          "strict_switch": 0.125,
+          "target_loss": 3.721716027,
+          "pair_mass_cost": 1.763626481,
+          "centered_loss": 0.4175522762,
+          "offset_cost": 1.54053727,
+          "within_pair_loss": 1.958089547,
+          "board_credit": 0.28125
+        },
+        "change_vs_clean": {
+          "shift": 0.0,
+          "abs_offset": 0.0,
+          "strict_switch": 0,
+          "target_loss": 0.0,
+          "pair_mass_cost": 0.0,
+          "centered_loss": 0.0,
+          "offset_cost": 0.0,
+          "within_pair_loss": 0.0,
+          "board_credit": 0.0
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "fairy_tales": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "food": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "movies": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "musicals": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          }
+        },
+        "pair_shift_changes": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict_switches": 3,
+        "comparisons": 24
+      },
+      "top_xor_2x": {
+        "mean": {
+          "shift": 4.096875,
+          "abs_offset": 7.921875,
+          "strict_switch": 0.175,
+          "target_loss": 4.433333884,
+          "pair_mass_cost": 1.845383399,
+          "centered_loss": 0.2951993859,
+          "offset_cost": 2.2927511,
+          "within_pair_loss": 2.587950485,
+          "board_credit": 0.4
+        },
+        "change_vs_clean": {
+          "shift": 2.328125,
+          "abs_offset": 2.878125,
+          "strict_switch": 0.05,
+          "target_loss": 0.7116178572,
+          "pair_mass_cost": 0.08175691846,
+          "centered_loss": -0.1223528903,
+          "offset_cost": 0.7522138291,
+          "within_pair_loss": 0.6298609388,
+          "board_credit": 0.11875
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 1.9375,
+            "abs_offset": 3.53125,
+            "strict_switch": 0,
+            "target_loss": 0.9144229996,
+            "pair_mass_cost": 0.1197024648,
+            "centered_loss": -0.1119874256,
+            "offset_cost": 0.9067079603,
+            "within_pair_loss": 0.7947205348,
+            "board_credit": 0.09375
+          },
+          "fairy_tales": {
+            "shift": 2.26171875,
+            "abs_offset": 3.08984375,
+            "strict_switch": 0.0625,
+            "target_loss": 0.817490611,
+            "pair_mass_cost": -0.02855145664,
+            "centered_loss": -0.1460985746,
+            "offset_cost": 0.9921406422,
+            "within_pair_loss": 0.8460420676,
+            "board_credit": 0.1484375
+          },
+          "food": {
+            "shift": 2.41796875,
+            "abs_offset": 2.66796875,
+            "strict_switch": 0.0625,
+            "target_loss": 0.7187473857,
+            "pair_mass_cost": 0.149669381,
+            "centered_loss": -0.146236158,
+            "offset_cost": 0.7153141627,
+            "within_pair_loss": 0.5690780047,
+            "board_credit": 0.1484375
+          },
+          "movies": {
+            "shift": 2.41015625,
+            "abs_offset": 2.78515625,
+            "strict_switch": 0.0625,
+            "target_loss": 0.6186139866,
+            "pair_mass_cost": -0.0241053655,
+            "centered_loss": -0.08373944481,
+            "offset_cost": 0.7264587969,
+            "within_pair_loss": 0.6427193521,
+            "board_credit": 0.1171875
+          },
+          "musicals": {
+            "shift": 2.61328125,
+            "abs_offset": 2.31640625,
+            "strict_switch": 0.0625,
+            "target_loss": 0.4888143033,
+            "pair_mass_cost": 0.1920695686,
+            "centered_loss": -0.1237028487,
+            "offset_cost": 0.4204475834,
+            "within_pair_loss": 0.2967447347,
+            "board_credit": 0.0859375
+          }
+        },
+        "pair_shift_changes": [
+          4.0625,
+          2.75,
+          3.8125,
+          0.25,
+          -0.0625,
+          0.75,
+          -0.125,
+          1.25,
+          1.25,
+          4.9375,
+          2.4375,
+          9.75
+        ],
+        "strict_switches": 5,
+        "comparisons": 24
+      },
+      "top_xor_0x": {
+        "mean": {
+          "shift": 0.115625,
+          "abs_offset": 2.084375,
+          "strict_switch": 0.05,
+          "target_loss": 3.262500122,
+          "pair_mass_cost": 2.062739005,
+          "centered_loss": 0.6766949881,
+          "offset_cost": 0.5230661283,
+          "within_pair_loss": 1.199761116,
+          "board_credit": 0.1375
+        },
+        "change_vs_clean": {
+          "shift": -1.653125,
+          "abs_offset": -2.959375,
+          "strict_switch": -0.075,
+          "target_loss": -0.4592159056,
+          "pair_mass_cost": 0.2991125247,
+          "centered_loss": 0.2591427118,
+          "offset_cost": -1.017471142,
+          "within_pair_loss": -0.7583284303,
+          "board_credit": -0.14375
+        },
+        "omit_family": {
+          "countries": {
+            "shift": -1.453125,
+            "abs_offset": -3.25,
+            "strict_switch": -0.0625,
+            "target_loss": -0.4715516872,
+            "pair_mass_cost": 0.4894622407,
+            "centered_loss": 0.2225175677,
+            "offset_cost": -1.183531496,
+            "within_pair_loss": -0.9610139279,
+            "board_credit": -0.15625
+          },
+          "fairy_tales": {
+            "shift": -1.21484375,
+            "abs_offset": -3.23828125,
+            "strict_switch": -0.03125,
+            "target_loss": -0.4287056623,
+            "pair_mass_cost": 0.5342866706,
+            "centered_loss": 0.2911490374,
+            "offset_cost": -1.25414137,
+            "within_pair_loss": -0.9629923329,
+            "board_credit": -0.2421875
+          },
+          "food": {
+            "shift": -1.82421875,
+            "abs_offset": -2.66015625,
+            "strict_switch": -0.09375,
+            "target_loss": -0.5944434584,
+            "pair_mass_cost": -0.007029477225,
+            "centered_loss": 0.2609132513,
+            "offset_cost": -0.8483272325,
+            "within_pair_loss": -0.5874139812,
+            "board_credit": -0.0546875
+          },
+          "movies": {
+            "shift": -1.80859375,
+            "abs_offset": -3.26953125,
+            "strict_switch": -0.09375,
+            "target_loss": -0.4759170288,
+            "pair_mass_cost": 0.3782853934,
+            "centered_loss": 0.2270746291,
+            "offset_cost": -1.081277051,
+            "within_pair_loss": -0.8542024223,
+            "board_credit": -0.1484375
+          },
+          "musicals": {
+            "shift": -1.96484375,
+            "abs_offset": -2.37890625,
+            "strict_switch": -0.09375,
+            "target_loss": -0.3254616913,
+            "pair_mass_cost": 0.1005577958,
+            "centered_loss": 0.2940590735,
+            "offset_cost": -0.7200785606,
+            "within_pair_loss": -0.4260194871,
+            "board_credit": -0.1171875
+          }
+        },
+        "pair_shift_changes": [
+          -2.0625,
+          -1.25,
+          -1.3125,
+          0.1875,
+          0.375,
+          -0.8125,
+          0.125,
+          -0.8125,
+          -0.9375,
+          -7.0,
+          -1.1875,
+          -6.75
+        ],
+        "strict_switches": 1,
+        "comparisons": 24
+      }
+    },
+    "map2": {
+      "clean": {
+        "mean": {
+          "shift": 1.865625,
+          "abs_offset": 3.834375,
+          "strict_switch": 0.25,
+          "target_loss": 4.857652897,
+          "pair_mass_cost": 3.466723422,
+          "centered_loss": 0.3875873372,
+          "offset_cost": 1.003342138,
+          "within_pair_loss": 1.390929475,
+          "board_credit": 0.15
+        },
+        "change_vs_clean": {
+          "shift": 0.0,
+          "abs_offset": 0.0,
+          "strict_switch": 0,
+          "target_loss": 0.0,
+          "pair_mass_cost": 0.0,
+          "centered_loss": 0.0,
+          "offset_cost": 0.0,
+          "within_pair_loss": 0.0,
+          "board_credit": 0.0
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "fairy_tales": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "food": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "movies": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "musicals": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          }
+        },
+        "pair_shift_changes": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict_switches": 6,
+        "comparisons": 24
+      },
+      "top_xor_2x": {
+        "mean": {
+          "shift": 4.2828125,
+          "abs_offset": 5.6453125,
+          "strict_switch": 0.275,
+          "target_loss": 6.057561325,
+          "pair_mass_cost": 4.523181587,
+          "centered_loss": 0.2735483741,
+          "offset_cost": 1.260831364,
+          "within_pair_loss": 1.534379738,
+          "board_credit": 0.24375
+        },
+        "change_vs_clean": {
+          "shift": 2.4171875,
+          "abs_offset": 1.8109375,
+          "strict_switch": 0.025,
+          "target_loss": 1.199908428,
+          "pair_mass_cost": 1.056458165,
+          "centered_loss": -0.1140389632,
+          "offset_cost": 0.2574892265,
+          "within_pair_loss": 0.1434502634,
+          "board_credit": 0.09375
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 2.01953125,
+            "abs_offset": 1.78515625,
+            "strict_switch": 0,
+            "target_loss": 1.420690165,
+            "pair_mass_cost": 1.338315509,
+            "centered_loss": -0.1062142996,
+            "offset_cost": 0.1885889553,
+            "within_pair_loss": 0.0823746557,
+            "board_credit": 0.0625
+          },
+          "fairy_tales": {
+            "shift": 2.279296875,
+            "abs_offset": 1.896484375,
+            "strict_switch": 0.03125,
+            "target_loss": 1.306582134,
+            "pair_mass_cost": 1.084049446,
+            "centered_loss": -0.1163588213,
+            "offset_cost": 0.3388915096,
+            "within_pair_loss": 0.2225326883,
+            "board_credit": 0.0859375
+          },
+          "food": {
+            "shift": 2.591796875,
+            "abs_offset": 2.130859375,
+            "strict_switch": 0.03125,
+            "target_loss": 1.106437631,
+            "pair_mass_cost": 0.7937613082,
+            "centered_loss": -0.1189758186,
+            "offset_cost": 0.4316521413,
+            "within_pair_loss": 0.3126763228,
+            "board_credit": 0.1171875
+          },
+          "movies": {
+            "shift": 2.396484375,
+            "abs_offset": 1.419921875,
+            "strict_switch": 0.03125,
+            "target_loss": 0.8488674735,
+            "pair_mass_cost": 0.8030932262,
+            "centered_loss": -0.1089635319,
+            "offset_cost": 0.1547377792,
+            "within_pair_loss": 0.04577424725,
+            "board_credit": 0.1171875
+          },
+          "musicals": {
+            "shift": 2.798828125,
+            "abs_offset": 1.822265625,
+            "strict_switch": 0.03125,
+            "target_loss": 1.316964737,
+            "pair_mass_cost": 1.263071334,
+            "centered_loss": -0.1196823445,
+            "offset_cost": 0.1735757472,
+            "within_pair_loss": 0.05389340274,
+            "board_credit": 0.0859375
+          }
+        },
+        "pair_shift_changes": [
+          3.4375,
+          3.625,
+          2.0,
+          0.4375,
+          -0.375,
+          0.1875,
+          0.0,
+          1.375,
+          2.96875,
+          5.5,
+          2.15625,
+          10.875
+        ],
+        "strict_switches": 7,
+        "comparisons": 24
+      },
+      "top_xor_0x": {
+        "mean": {
+          "shift": 0.190625,
+          "abs_offset": 2.065625,
+          "strict_switch": 0.05,
+          "target_loss": 3.492186599,
+          "pair_mass_cost": 2.332471118,
+          "centered_loss": 0.624077747,
+          "offset_cost": 0.5356377339,
+          "within_pair_loss": 1.159715481,
+          "board_credit": 0.1583333333
+        },
+        "change_vs_clean": {
+          "shift": -1.675,
+          "abs_offset": -1.76875,
+          "strict_switch": -0.2,
+          "target_loss": -1.365466298,
+          "pair_mass_cost": -1.134252304,
+          "centered_loss": 0.2364904098,
+          "offset_cost": -0.4677044038,
+          "within_pair_loss": -0.231213994,
+          "board_credit": 0.008333333333
+        },
+        "omit_family": {
+          "countries": {
+            "shift": -1.359375,
+            "abs_offset": -1.75,
+            "strict_switch": -0.1875,
+            "target_loss": -1.575738014,
+            "pair_mass_cost": -1.350554771,
+            "centered_loss": 0.2188301202,
+            "offset_cost": -0.4440133632,
+            "within_pair_loss": -0.225183243,
+            "board_credit": 0.04166666667
+          },
+          "fairy_tales": {
+            "shift": -1.453125,
+            "abs_offset": -1.8046875,
+            "strict_switch": -0.125,
+            "target_loss": -0.943870245,
+            "pair_mass_cost": -0.6052669169,
+            "centered_loss": 0.2648534699,
+            "offset_cost": -0.603456798,
+            "within_pair_loss": -0.338603328,
+            "board_credit": 0.01041666667
+          },
+          "food": {
+            "shift": -1.859375,
+            "abs_offset": -1.8671875,
+            "strict_switch": -0.25,
+            "target_loss": -1.452149128,
+            "pair_mass_cost": -1.198583353,
+            "centered_loss": 0.2251795636,
+            "offset_cost": -0.4787453387,
+            "within_pair_loss": -0.2535657751,
+            "board_credit": 0.01041666667
+          },
+          "movies": {
+            "shift": -1.640625,
+            "abs_offset": -1.8984375,
+            "strict_switch": -0.1875,
+            "target_loss": -1.405666647,
+            "pair_mass_cost": -1.065881199,
+            "centered_loss": 0.1897483173,
+            "offset_cost": -0.5295337649,
+            "within_pair_loss": -0.3397854476,
+            "board_credit": 0.01041666667
+          },
+          "musicals": {
+            "shift": -2.0625,
+            "abs_offset": -1.5234375,
+            "strict_switch": -0.25,
+            "target_loss": -1.449907458,
+            "pair_mass_cost": -1.450975282,
+            "centered_loss": 0.283840578,
+            "offset_cost": -0.2827727542,
+            "within_pair_loss": 0.001067823801,
+            "board_credit": -0.03125
+          }
+        },
+        "pair_shift_changes": [
+          -1.875,
+          -2.5,
+          -0.75,
+          0.125,
+          0.125,
+          -0.1875,
+          0.0,
+          -1.125,
+          -1.4375,
+          -5.25,
+          -0.375,
+          -9.375
+        ],
+        "strict_switches": 1,
+        "comparisons": 24
+      }
+    },
+    "map3": {
+      "clean": {
+        "mean": {
+          "shift": 1.353125,
+          "abs_offset": 3.546875,
+          "strict_switch": 0.1,
+          "target_loss": 3.967587223,
+          "pair_mass_cost": 2.509856171,
+          "centered_loss": 0.4042123081,
+          "offset_cost": 1.053518744,
+          "within_pair_loss": 1.457731052,
+          "board_credit": 0.1875
+        },
+        "change_vs_clean": {
+          "shift": 0.0,
+          "abs_offset": 0.0,
+          "strict_switch": 0,
+          "target_loss": 0.0,
+          "pair_mass_cost": 0.0,
+          "centered_loss": 0.0,
+          "offset_cost": 0.0,
+          "within_pair_loss": 0.0,
+          "board_credit": 0.0
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "fairy_tales": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "food": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "movies": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "musicals": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          }
+        },
+        "pair_shift_changes": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict_switches": 3,
+        "comparisons": 24
+      },
+      "top_xor_2x": {
+        "mean": {
+          "shift": 3.23125,
+          "abs_offset": 5.2625,
+          "strict_switch": 0.275,
+          "target_loss": 4.425914426,
+          "pair_mass_cost": 2.82521176,
+          "centered_loss": 0.291777419,
+          "offset_cost": 1.308925248,
+          "within_pair_loss": 1.600702667,
+          "board_credit": 0.2895833333
+        },
+        "change_vs_clean": {
+          "shift": 1.878125,
+          "abs_offset": 1.715625,
+          "strict_switch": 0.175,
+          "target_loss": 0.4583272032,
+          "pair_mass_cost": 0.3153555888,
+          "centered_loss": -0.112434889,
+          "offset_cost": 0.2554065034,
+          "within_pair_loss": 0.1429716144,
+          "board_credit": 0.1020833333
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 1.6015625,
+            "abs_offset": 1.6640625,
+            "strict_switch": 0.1875,
+            "target_loss": 0.5697576157,
+            "pair_mass_cost": 0.4165076095,
+            "centered_loss": -0.09828073474,
+            "offset_cost": 0.2515307409,
+            "within_pair_loss": 0.1532500062,
+            "board_credit": 0.07291666667
+          },
+          "fairy_tales": {
+            "shift": 2.06640625,
+            "abs_offset": 1.64453125,
+            "strict_switch": 0.15625,
+            "target_loss": 0.38458061,
+            "pair_mass_cost": 0.2916625866,
+            "centered_loss": -0.1061180793,
+            "offset_cost": 0.1990361027,
+            "within_pair_loss": 0.09291802338,
+            "board_credit": 0.09635416667
+          },
+          "food": {
+            "shift": 2.11328125,
+            "abs_offset": 1.91015625,
+            "strict_switch": 0.21875,
+            "target_loss": 0.5076916414,
+            "pair_mass_cost": 0.3615623005,
+            "centered_loss": -0.1428919852,
+            "offset_cost": 0.2890213261,
+            "within_pair_loss": 0.1461293408,
+            "board_credit": 0.1171875
+          },
+          "movies": {
+            "shift": 1.59765625,
+            "abs_offset": 1.78515625,
+            "strict_switch": 0.09375,
+            "target_loss": 0.3674186695,
+            "pair_mass_cost": 0.1091980363,
+            "centered_loss": -0.09066881228,
+            "offset_cost": 0.3488894454,
+            "within_pair_loss": 0.2582206331,
+            "board_credit": 0.09635416667
+          },
+          "musicals": {
+            "shift": 2.01171875,
+            "abs_offset": 1.57421875,
+            "strict_switch": 0.21875,
+            "target_loss": 0.4621874792,
+            "pair_mass_cost": 0.3978474109,
+            "centered_loss": -0.1242148337,
+            "offset_cost": 0.188554902,
+            "within_pair_loss": 0.0643400683,
+            "board_credit": 0.1276041667
+          }
+        },
+        "pair_shift_changes": [
+          2.3125,
+          2.9375,
+          3.5625,
+          0.875,
+          -0.125,
+          0.1875,
+          -0.4375,
+          3.0625,
+          2.1875,
+          1.375,
+          2.8125,
+          6.0
+        ],
+        "strict_switches": 7,
+        "comparisons": 24
+      },
+      "top_xor_0x": {
+        "mean": {
+          "shift": 0.1125,
+          "abs_offset": 1.525,
+          "strict_switch": 0.05,
+          "target_loss": 3.233562586,
+          "pair_mass_cost": 2.187542422,
+          "centered_loss": 0.672264577,
+          "offset_cost": 0.3737555866,
+          "within_pair_loss": 1.046020164,
+          "board_credit": 0.1625
+        },
+        "change_vs_clean": {
+          "shift": -1.240625,
+          "abs_offset": -2.021875,
+          "strict_switch": -0.05,
+          "target_loss": -0.7340246373,
+          "pair_mass_cost": -0.3223137486,
+          "centered_loss": 0.2680522689,
+          "offset_cost": -0.6797631576,
+          "within_pair_loss": -0.4117108887,
+          "board_credit": -0.025
+        },
+        "omit_family": {
+          "countries": {
+            "shift": -1.109375,
+            "abs_offset": -2.5625,
+            "strict_switch": 0,
+            "target_loss": -0.6626183741,
+            "pair_mass_cost": -0.02100367685,
+            "centered_loss": 0.2557925565,
+            "offset_cost": -0.8974072538,
+            "within_pair_loss": -0.6416146972,
+            "board_credit": -0.015625
+          },
+          "fairy_tales": {
+            "shift": -1.07421875,
+            "abs_offset": -2.12890625,
+            "strict_switch": -0.0625,
+            "target_loss": -0.8079009289,
+            "pair_mass_cost": -0.3227741588,
+            "centered_loss": 0.2690894713,
+            "offset_cost": -0.7542162415,
+            "within_pair_loss": -0.4851267701,
+            "board_credit": -0.03125
+          },
+          "food": {
+            "shift": -1.38671875,
+            "abs_offset": -1.72265625,
+            "strict_switch": -0.0625,
+            "target_loss": -0.77584254,
+            "pair_mass_cost": -0.4549938263,
+            "centered_loss": 0.2760538719,
+            "offset_cost": -0.5969025856,
+            "within_pair_loss": -0.3208487137,
+            "board_credit": 0.0
+          },
+          "movies": {
+            "shift": -1.19921875,
+            "abs_offset": -2.47265625,
+            "strict_switch": -0.0625,
+            "target_loss": -1.058592504,
+            "pair_mass_cost": -0.4151562735,
+            "centered_loss": 0.2283573911,
+            "offset_cost": -0.8717936213,
+            "within_pair_loss": -0.6434362303,
+            "board_credit": -0.078125
+          },
+          "musicals": {
+            "shift": -1.43359375,
+            "abs_offset": -1.22265625,
+            "strict_switch": -0.0625,
+            "target_loss": -0.3651688397,
+            "pair_mass_cost": -0.3976408078,
+            "centered_loss": 0.3109680538,
+            "offset_cost": -0.2784960858,
+            "within_pair_loss": 0.03247196804,
+            "board_credit": 0.0
+          }
+        },
+        "pair_shift_changes": [
+          -1.3125,
+          -1.25,
+          -1.9375,
+          -0.4375,
+          0.25,
+          -0.1875,
+          0.0,
+          -1.5625,
+          -0.625,
+          -3.375,
+          -1.1875,
+          -4.3125
+        ],
+        "strict_switches": 1,
+        "comparisons": 24
+      }
+    },
+    "clean_prior": {
+      "clean": {
+        "mean": {
+          "shift": 7.084307827,
+          "abs_offset": 4.242231818,
+          "strict_switch": 0.8,
+          "target_loss": 2.304576396,
+          "pair_mass_cost": 1.44823054,
+          "centered_loss": 0.157938621,
+          "offset_cost": 0.6984072343,
+          "within_pair_loss": 0.8563458554,
+          "board_credit": 0.65
+        },
+        "change_vs_clean": {
+          "shift": 0.0,
+          "abs_offset": 0.0,
+          "strict_switch": 0,
+          "target_loss": 0.0,
+          "pair_mass_cost": 0.0,
+          "centered_loss": 0.0,
+          "offset_cost": 0.0,
+          "within_pair_loss": 0.0,
+          "board_credit": 0.0
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "fairy_tales": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "food": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "movies": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "musicals": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          }
+        },
+        "pair_shift_changes": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict_switches": 19,
+        "comparisons": 24
+      },
+      "top_xor_2x": {
+        "mean": {
+          "shift": 10.15582494,
+          "abs_offset": 4.600395449,
+          "strict_switch": 0.8,
+          "target_loss": 1.690047619,
+          "pair_mass_cost": 0.9624190664,
+          "centered_loss": 0.1419005749,
+          "offset_cost": 0.5857279774,
+          "within_pair_loss": 0.7276285523,
+          "board_credit": 0.725
+        },
+        "change_vs_clean": {
+          "shift": 3.071517114,
+          "abs_offset": 0.3581636307,
+          "strict_switch": 0,
+          "target_loss": -0.6145287769,
+          "pair_mass_cost": -0.4858114739,
+          "centered_loss": -0.0160380461,
+          "offset_cost": -0.1126792569,
+          "within_pair_loss": -0.128717303,
+          "board_credit": 0.075
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 2.920448568,
+            "abs_offset": 0.05610168709,
+            "strict_switch": 0,
+            "target_loss": -0.8221520927,
+            "pair_mass_cost": -0.608204032,
+            "centered_loss": -0.01936729425,
+            "offset_cost": -0.1945807664,
+            "within_pair_loss": -0.2139480607,
+            "board_credit": 0.09375
+          },
+          "fairy_tales": {
+            "shift": 3.058146324,
+            "abs_offset": 0.5258296886,
+            "strict_switch": 0,
+            "target_loss": -0.629655014,
+            "pair_mass_cost": -0.5624454404,
+            "centered_loss": -0.00566989965,
+            "offset_cost": -0.06153967391,
+            "within_pair_loss": -0.06720957356,
+            "board_credit": 0.0625
+          },
+          "food": {
+            "shift": 3.00538994,
+            "abs_offset": 0.4692190811,
+            "strict_switch": 0,
+            "target_loss": -0.6189884835,
+            "pair_mass_cost": -0.4643735207,
+            "centered_loss": -0.01837761474,
+            "offset_cost": -0.1362373481,
+            "within_pair_loss": -0.1546149628,
+            "board_credit": 0.0625
+          },
+          "movies": {
+            "shift": 2.899438311,
+            "abs_offset": 0.2509489274,
+            "strict_switch": 0,
+            "target_loss": -0.5783093217,
+            "pair_mass_cost": -0.4419427448,
+            "centered_loss": -0.004966496828,
+            "offset_cost": -0.13140008,
+            "within_pair_loss": -0.1363665768,
+            "board_credit": 0.0625
+          },
+          "musicals": {
+            "shift": 3.474162426,
+            "abs_offset": 0.4887187693,
+            "strict_switch": 0,
+            "target_loss": -0.4235389728,
+            "pair_mass_cost": -0.3520916315,
+            "centered_loss": -0.03180892503,
+            "offset_cost": -0.03963841631,
+            "within_pair_loss": -0.07144734134,
+            "board_credit": 0.09375
+          }
+        },
+        "pair_shift_changes": [
+          4.828114589,
+          1.875001859,
+          1.375007446,
+          2.062500026,
+          -0.2499999323,
+          2.343750217,
+          1.843937031,
+          5.644662788,
+          6.671907676,
+          4.187500516,
+          3.171871663,
+          4.312499852
+        ],
+        "strict_switches": 19,
+        "comparisons": 24
+      },
+      "top_xor_0x": {
+        "mean": {
+          "shift": 2.849789902,
+          "abs_offset": 4.466962367,
+          "strict_switch": 0.45,
+          "target_loss": 4.14374833,
+          "pair_mass_cost": 2.51207624,
+          "centered_loss": 0.2950426692,
+          "offset_cost": 1.336629421,
+          "within_pair_loss": 1.631672091,
+          "board_credit": 0.425
+        },
+        "change_vs_clean": {
+          "shift": -4.234517925,
+          "abs_offset": 0.2247305494,
+          "strict_switch": -0.35,
+          "target_loss": 1.839171935,
+          "pair_mass_cost": 1.063845699,
+          "centered_loss": 0.1371040482,
+          "offset_cost": 0.6382221871,
+          "within_pair_loss": 0.7753262353,
+          "board_credit": -0.225
+        },
+        "omit_family": {
+          "countries": {
+            "shift": -3.96404593,
+            "abs_offset": 0.6412655673,
+            "strict_switch": -0.4375,
+            "target_loss": 2.288911727,
+            "pair_mass_cost": 1.298728923,
+            "centered_loss": 0.1700209402,
+            "offset_cost": 0.8201618638,
+            "within_pair_loss": 0.990182804,
+            "board_credit": -0.28125
+          },
+          "fairy_tales": {
+            "shift": -4.117365748,
+            "abs_offset": -0.0120560814,
+            "strict_switch": -0.375,
+            "target_loss": 1.817250566,
+            "pair_mass_cost": 1.109949627,
+            "centered_loss": 0.1540918433,
+            "offset_cost": 0.5532090956,
+            "within_pair_loss": 0.7073009389,
+            "board_credit": -0.1875
+          },
+          "food": {
+            "shift": -4.006049172,
+            "abs_offset": 0.04451995683,
+            "strict_switch": -0.3125,
+            "target_loss": 1.822836292,
+            "pair_mass_cost": 1.196442784,
+            "centered_loss": 0.1559767358,
+            "offset_cost": 0.4704167721,
+            "within_pair_loss": 0.6263935079,
+            "board_credit": -0.25
+          },
+          "movies": {
+            "shift": -4.127918865,
+            "abs_offset": 0.5283849598,
+            "strict_switch": -0.3125,
+            "target_loss": 1.392617662,
+            "pair_mass_cost": 0.5235777439,
+            "centered_loss": 0.1206243015,
+            "offset_cost": 0.7484156168,
+            "within_pair_loss": 0.8690399183,
+            "board_credit": -0.125
+          },
+          "musicals": {
+            "shift": -4.95720991,
+            "abs_offset": -0.07846165524,
+            "strict_switch": -0.3125,
+            "target_loss": 1.874243426,
+            "pair_mass_cost": 1.190529419,
+            "centered_loss": 0.08480642,
+            "offset_cost": 0.5989075873,
+            "within_pair_loss": 0.6837140073,
+            "board_credit": -0.28125
+          }
+        },
+        "pair_shift_changes": [
+          -7.703123057,
+          -1.4687526,
+          -0.8749981211,
+          -1.437500077,
+          -1.347001648e-07,
+          -4.812500102,
+          -2.593662821,
+          -7.853075727,
+          -8.203125401,
+          -7.968753193,
+          -2.687499834,
+          -7.374999989
+        ],
+        "strict_switches": 12,
+        "comparisons": 24
+      }
+    },
+    "all_maps": {
+      "clean": {
+        "mean": {
+          "shift": 1.62265625,
+          "abs_offset": 4.22734375,
+          "strict_switch": 0.1875,
+          "target_loss": 4.457918419,
+          "pair_mass_cost": 2.782800897,
+          "centered_loss": 0.4125345262,
+          "offset_cost": 1.262582996,
+          "within_pair_loss": 1.675117522,
+          "board_credit": 0.1828125
+        },
+        "change_vs_clean": {
+          "shift": 0.0,
+          "abs_offset": 0.0,
+          "strict_switch": 0,
+          "target_loss": 0.0,
+          "pair_mass_cost": 0.0,
+          "centered_loss": 0.0,
+          "offset_cost": 0.0,
+          "within_pair_loss": 0.0,
+          "board_credit": 0.0
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "fairy_tales": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "food": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "movies": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          },
+          "musicals": {
+            "shift": 0.0,
+            "abs_offset": 0.0,
+            "strict_switch": 0,
+            "target_loss": 0.0,
+            "pair_mass_cost": 0.0,
+            "centered_loss": 0.0,
+            "offset_cost": 0.0,
+            "within_pair_loss": 0.0,
+            "board_credit": 0.0
+          }
+        },
+        "pair_shift_changes": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict_switches": 19,
+        "comparisons": 96
+      },
+      "top_xor_2x": {
+        "mean": {
+          "shift": 3.8265625,
+          "abs_offset": 6.4453125,
+          "strict_switch": 0.25,
+          "target_loss": 5.013728847,
+          "pair_mass_cost": 2.971335147,
+          "centered_loss": 0.2934059885,
+          "offset_cost": 1.748987711,
+          "within_pair_loss": 2.042393699,
+          "board_credit": 0.2927083333
+        },
+        "change_vs_clean": {
+          "shift": 2.20390625,
+          "abs_offset": 2.21796875,
+          "strict_switch": 0.0625,
+          "target_loss": 0.5558104273,
+          "pair_mass_cost": 0.1885342506,
+          "centered_loss": -0.1191285377,
+          "offset_cost": 0.4864047143,
+          "within_pair_loss": 0.3672761767,
+          "board_credit": 0.1098958333
+        },
+        "omit_family": {
+          "countries": {
+            "shift": 1.916015625,
+            "abs_offset": 2.4375,
+            "strict_switch": 0.046875,
+            "target_loss": 0.6768795147,
+            "pair_mass_cost": 0.2517416501,
+            "centered_loss": -0.1100564665,
+            "offset_cost": 0.5351943312,
+            "within_pair_loss": 0.4251378646,
+            "board_credit": 0.08854166667
+          },
+          "fairy_tales": {
+            "shift": 2.094726562,
+            "abs_offset": 2.346679688,
+            "strict_switch": 0.0625,
+            "target_loss": 0.5757110282,
+            "pair_mass_cost": 0.1066337167,
+            "centered_loss": -0.1243649056,
+            "offset_cost": 0.5934422171,
+            "within_pair_loss": 0.4690773115,
+            "board_credit": 0.1217447917
+          },
+          "food": {
+            "shift": 2.352539062,
+            "abs_offset": 2.272460938,
+            "strict_switch": 0.078125,
+            "target_loss": 0.6005678986,
+            "pair_mass_cost": 0.1891449033,
+            "centered_loss": -0.1382338073,
+            "offset_cost": 0.5496568026,
+            "within_pair_loss": 0.4114229953,
+            "board_credit": 0.134765625
+          },
+          "movies": {
+            "shift": 2.157226562,
+            "abs_offset": 1.999023438,
+            "strict_switch": 0.046875,
+            "target_loss": 0.4368900337,
+            "pair_mass_cost": 0.1211253024,
+            "centered_loss": -0.09895192841,
+            "offset_cost": 0.4147166597,
+            "within_pair_loss": 0.3157647313,
+            "board_credit": 0.09049479167
+          },
+          "musicals": {
+            "shift": 2.499023438,
+            "abs_offset": 2.034179688,
+            "strict_switch": 0.078125,
+            "target_loss": 0.4890036611,
+            "pair_mass_cost": 0.2740256805,
+            "centered_loss": -0.1240355804,
+            "offset_cost": 0.339013561,
+            "within_pair_loss": 0.2149779806,
+            "board_credit": 0.1139322917
+          }
+        },
+        "pair_shift_changes": [
+          3.375,
+          2.640625,
+          2.765625,
+          0.515625,
+          -0.15625,
+          0.296875,
+          -0.15625,
+          2.140625,
+          1.8046875,
+          4.765625,
+          2.203125,
+          8.5546875
+        ],
+        "strict_switches": 26,
+        "comparisons": 96
+      },
+      "top_xor_0x": {
+        "mean": {
+          "shift": 0.11796875,
+          "abs_offset": 2.01953125,
+          "strict_switch": 0.05,
+          "target_loss": 3.550402382,
+          "pair_mass_cost": 2.346750396,
+          "centered_loss": 0.6639237556,
+          "offset_cost": 0.5397282303,
+          "within_pair_loss": 1.203651986,
+          "board_credit": 0.1333333333
+        },
+        "change_vs_clean": {
+          "shift": -1.5046875,
+          "abs_offset": -2.2078125,
+          "strict_switch": -0.1375,
+          "target_loss": -0.9075160375,
+          "pair_mass_cost": -0.436050501,
+          "centered_loss": 0.2513892294,
+          "offset_cost": -0.7228547659,
+          "within_pair_loss": -0.4714655365,
+          "board_credit": -0.04947916667
+        },
+        "omit_family": {
+          "countries": {
+            "shift": -1.333984375,
+            "abs_offset": -2.486328125,
+            "strict_switch": -0.109375,
+            "target_loss": -0.9293496784,
+            "pair_mass_cost": -0.3130394321,
+            "centered_loss": 0.2317602418,
+            "offset_cost": -0.848070488,
+            "within_pair_loss": -0.6163102463,
+            "board_credit": -0.04036458333
+          },
+          "fairy_tales": {
+            "shift": -1.19921875,
+            "abs_offset": -2.24609375,
+            "strict_switch": -0.109375,
+            "target_loss": -0.8754783647,
+            "pair_mass_cost": -0.3099992284,
+            "centered_loss": 0.26835347,
+            "offset_cost": -0.8338326062,
+            "within_pair_loss": -0.5654791362,
+            "board_credit": -0.06966145833
+          },
+          "food": {
+            "shift": -1.662109375,
+            "abs_offset": -2.220703125,
+            "strict_switch": -0.171875,
+            "target_loss": -1.004270542,
+            "pair_mass_cost": -0.5442325458,
+            "centered_loss": 0.251318435,
+            "offset_cost": -0.7113564316,
+            "within_pair_loss": -0.4600379966,
+            "board_credit": -0.02278645833
+          },
+          "movies": {
+            "shift": -1.51953125,
+            "abs_offset": -2.4375,
+            "strict_switch": -0.125,
+            "target_loss": -1.077890341,
+            "pair_mass_cost": -0.4755975345,
+            "centered_loss": 0.2108812942,
+            "offset_cost": -0.8131741003,
+            "within_pair_loss": -0.6022928062,
+            "board_credit": -0.06575520833
+          },
+          "musicals": {
+            "shift": -1.80859375,
+            "abs_offset": -1.6484375,
+            "strict_switch": -0.171875,
+            "target_loss": -0.6505912614,
+            "pair_mass_cost": -0.5373837641,
+            "centered_loss": 0.2946327062,
+            "offset_cost": -0.4078402035,
+            "within_pair_loss": -0.1132074973,
+            "board_credit": -0.048828125
+          }
+        },
+        "pair_shift_changes": [
+          -1.8125,
+          -1.4375,
+          -1.40625,
+          0.0,
+          0.265625,
+          -0.28125,
+          0.0625,
+          -1.453125,
+          -0.796875,
+          -5.453125,
+          -0.84375,
+          -6.265625
+        ],
+        "strict_switches": 4,
+        "comparisons": 96
+      }
+    }
+  }
+}

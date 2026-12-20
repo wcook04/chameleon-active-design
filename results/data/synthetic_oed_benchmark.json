@@ -1,0 +1,1085 @@
+{
+  "meta": {
+    "n_seeds": 30,
+    "budget": 25,
+    "pool_size": 128,
+    "heldout_size": 64,
+    "heldout_families": [
+      "clothing",
+      "sports"
+    ],
+    "core_policies": [
+      "combine_all_clues",
+      "last_clue_only",
+      "first_clue_only",
+      "recency_weighted",
+      "speaker_reliability_combiner",
+      "board_position_bias"
+    ],
+    "out_of_set_policies": [
+      "hard_veto_fallback",
+      "skeptical_last_reliable"
+    ]
+  },
+  "identifiability_ladder": {
+    "static_only": {
+      "policy_names": [
+        "combine_all_clues",
+        "last_clue_only",
+        "first_clue_only",
+        "recency_weighted",
+        "speaker_reliability_combiner",
+        "board_position_bias"
+      ],
+      "n_games": 16,
+      "threshold_nats": 0.02,
+      "max_js_matrix": [
+        [
+          0.0,
+          0.017575755082633114,
+          0.017575755082633114,
+          0.0020584350809470025,
+          0.0,
+          0.6022857439371695
+        ],
+        [
+          0.017575755082633114,
+          0.0,
+          0.0,
+          0.00917410257497089,
+          0.017575755082633114,
+          0.5050802860450712
+        ],
+        [
+          0.017575755082633114,
+          0.0,
+          0.0,
+          0.00917410257497089,
+          0.017575755082633114,
+          0.5050802860450712
+        ],
+        [
+          0.0020584350809470025,
+          0.00917410257497089,
+          0.00917410257497089,
+          0.0,
+          0.0020584350809470025,
+          0.5797698390223642
+        ],
+        [
+          0.0,
+          0.017575755082633114,
+          0.017575755082633114,
+          0.0020584350809470025,
+          0.0,
+          0.6022857439371695
+        ],
+        [
+          0.6022857439371695,
+          0.5050802860450712,
+          0.5050802860450712,
+          0.5797698390223642,
+          0.6022857439371695,
+          0.0
+        ]
+      ],
+      "witness_games": {
+        "combine_all_clues__vs__last_clue_only": "animals__static_unique_0",
+        "combine_all_clues__vs__first_clue_only": "animals__static_unique_0",
+        "combine_all_clues__vs__recency_weighted": "animals__static_unique_0",
+        "combine_all_clues__vs__speaker_reliability_combiner": "animals__static_unique_0",
+        "combine_all_clues__vs__board_position_bias": "animals__static_unique_3",
+        "last_clue_only__vs__first_clue_only": "animals__static_unique_0",
+        "last_clue_only__vs__recency_weighted": "animals__static_unique_2",
+        "last_clue_only__vs__speaker_reliability_combiner": "animals__static_unique_0",
+        "last_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "first_clue_only__vs__recency_weighted": "animals__static_unique_2",
+        "first_clue_only__vs__speaker_reliability_combiner": "animals__static_unique_0",
+        "first_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "recency_weighted__vs__speaker_reliability_combiner": "animals__static_unique_0",
+        "recency_weighted__vs__board_position_bias": "animals__static_unique_3",
+        "speaker_reliability_combiner__vs__board_position_bias": "animals__static_unique_3"
+      },
+      "indistinguishable_pairs": [
+        [
+          "combine_all_clues",
+          "last_clue_only",
+          0.017575755082633114
+        ],
+        [
+          "combine_all_clues",
+          "first_clue_only",
+          0.017575755082633114
+        ],
+        [
+          "combine_all_clues",
+          "recency_weighted",
+          0.0020584350809470025
+        ],
+        [
+          "combine_all_clues",
+          "speaker_reliability_combiner",
+          0.0
+        ],
+        [
+          "last_clue_only",
+          "first_clue_only",
+          0.0
+        ],
+        [
+          "last_clue_only",
+          "recency_weighted",
+          0.00917410257497089
+        ],
+        [
+          "last_clue_only",
+          "speaker_reliability_combiner",
+          0.017575755082633114
+        ],
+        [
+          "first_clue_only",
+          "recency_weighted",
+          0.00917410257497089
+        ],
+        [
+          "first_clue_only",
+          "speaker_reliability_combiner",
+          0.017575755082633114
+        ],
+        [
+          "recency_weighted",
+          "speaker_reliability_combiner",
+          0.0020584350809470025
+        ]
+      ],
+      "fully_identifiable": false
+    },
+    "plus_clue_forks": {
+      "policy_names": [
+        "combine_all_clues",
+        "last_clue_only",
+        "first_clue_only",
+        "recency_weighted",
+        "speaker_reliability_combiner",
+        "board_position_bias"
+      ],
+      "n_games": 48,
+      "threshold_nats": 0.02,
+      "max_js_matrix": [
+        [
+          0.0,
+          0.31973391548754126,
+          0.18042879413080584,
+          0.1190773913250972,
+          0.0,
+          0.6022857439371695
+        ],
+        [
+          0.31973391548754126,
+          0.0,
+          0.2981583960154109,
+          0.09258262007474963,
+          0.31973391548754126,
+          0.5050802860450712
+        ],
+        [
+          0.18042879413080584,
+          0.2981583960154109,
+          0.0,
+          0.1977150058883227,
+          0.18042879413080584,
+          0.5050802860450712
+        ],
+        [
+          0.1190773913250972,
+          0.09258262007474963,
+          0.1977150058883227,
+          0.0,
+          0.1190773913250972,
+          0.5797698390223642
+        ],
+        [
+          0.0,
+          0.31973391548754126,
+          0.18042879413080584,
+          0.1190773913250972,
+          0.0,
+          0.6022857439371695
+        ],
+        [
+          0.6022857439371695,
+          0.5050802860450712,
+          0.5050802860450712,
+          0.5797698390223642,
+          0.6022857439371695,
+          0.0
+        ]
+      ],
+      "witness_games": {
+        "combine_all_clues__vs__last_clue_only": "animals__generic_last_a1_b1",
+        "combine_all_clues__vs__first_clue_only": "animals__generic_last_a0_b0",
+        "combine_all_clues__vs__recency_weighted": "animals__generic_last_a1_b0",
+        "combine_all_clues__vs__speaker_reliability_combiner": "animals__static_unique_0",
+        "combine_all_clues__vs__board_position_bias": "animals__static_unique_3",
+        "last_clue_only__vs__first_clue_only": "animals__fork_a0_b0",
+        "last_clue_only__vs__recency_weighted": "animals__generic_last_a1_b1",
+        "last_clue_only__vs__speaker_reliability_combiner": "animals__generic_last_a1_b1",
+        "last_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "first_clue_only__vs__recency_weighted": "animals__fork_a1_b0",
+        "first_clue_only__vs__speaker_reliability_combiner": "animals__generic_last_a0_b0",
+        "first_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "recency_weighted__vs__speaker_reliability_combiner": "animals__generic_last_a1_b0",
+        "recency_weighted__vs__board_position_bias": "animals__static_unique_3",
+        "speaker_reliability_combiner__vs__board_position_bias": "animals__static_unique_3"
+      },
+      "indistinguishable_pairs": [
+        [
+          "combine_all_clues",
+          "speaker_reliability_combiner",
+          0.0
+        ]
+      ],
+      "fully_identifiable": false
+    },
+    "plus_order_swaps": {
+      "policy_names": [
+        "combine_all_clues",
+        "last_clue_only",
+        "first_clue_only",
+        "recency_weighted",
+        "speaker_reliability_combiner",
+        "board_position_bias"
+      ],
+      "n_games": 64,
+      "threshold_nats": 0.02,
+      "max_js_matrix": [
+        [
+          0.0,
+          0.31973391548754126,
+          0.18042879413080584,
+          0.1190773913250972,
+          0.0,
+          0.6022857439371695
+        ],
+        [
+          0.31973391548754126,
+          0.0,
+          0.2981583960154109,
+          0.09258262007474963,
+          0.31973391548754126,
+          0.5050802860450712
+        ],
+        [
+          0.18042879413080584,
+          0.2981583960154109,
+          0.0,
+          0.1977150058883227,
+          0.18042879413080584,
+          0.5050802860450712
+        ],
+        [
+          0.1190773913250972,
+          0.09258262007474963,
+          0.1977150058883227,
+          0.0,
+          0.1190773913250972,
+          0.5797698390223642
+        ],
+        [
+          0.0,
+          0.31973391548754126,
+          0.18042879413080584,
+          0.1190773913250972,
+          0.0,
+          0.6022857439371695
+        ],
+        [
+          0.6022857439371695,
+          0.5050802860450712,
+          0.5050802860450712,
+          0.5797698390223642,
+          0.6022857439371695,
+          0.0
+        ]
+      ],
+      "witness_games": {
+        "combine_all_clues__vs__last_clue_only": "animals__generic_last_a1_b1",
+        "combine_all_clues__vs__first_clue_only": "animals__generic_last_a0_b0",
+        "combine_all_clues__vs__recency_weighted": "animals__generic_last_a1_b0",
+        "combine_all_clues__vs__speaker_reliability_combiner": "animals__static_unique_0",
+        "combine_all_clues__vs__board_position_bias": "animals__static_unique_3",
+        "last_clue_only__vs__first_clue_only": "animals__fork_a0_b0",
+        "last_clue_only__vs__recency_weighted": "animals__generic_last_a1_b1",
+        "last_clue_only__vs__speaker_reliability_combiner": "animals__generic_last_a1_b1",
+        "last_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "first_clue_only__vs__recency_weighted": "animals__fork_a1_b0",
+        "first_clue_only__vs__speaker_reliability_combiner": "animals__generic_last_a0_b0",
+        "first_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "recency_weighted__vs__speaker_reliability_combiner": "animals__generic_last_a1_b0",
+        "recency_weighted__vs__board_position_bias": "animals__static_unique_3",
+        "speaker_reliability_combiner__vs__board_position_bias": "animals__static_unique_3"
+      },
+      "indistinguishable_pairs": [
+        [
+          "combine_all_clues",
+          "speaker_reliability_combiner",
+          0.0
+        ]
+      ],
+      "fully_identifiable": false
+    },
+    "plus_reliability_forks": {
+      "policy_names": [
+        "combine_all_clues",
+        "last_clue_only",
+        "first_clue_only",
+        "recency_weighted",
+        "speaker_reliability_combiner",
+        "board_position_bias"
+      ],
+      "n_games": 96,
+      "threshold_nats": 0.02,
+      "max_js_matrix": [
+        [
+          0.0,
+          0.31973391548754126,
+          0.29815839601541094,
+          0.17134756767214732,
+          0.1721707722615909,
+          0.6022857439371695
+        ],
+        [
+          0.31973391548754126,
+          0.0,
+          0.5963167920308217,
+          0.09258262007474963,
+          0.6069834466783882,
+          0.5050802860450712
+        ],
+        [
+          0.29815839601541094,
+          0.5963167920308217,
+          0.0,
+          0.5656010964038564,
+          0.6069834466783882,
+          0.5050802860450712
+        ],
+        [
+          0.17134756767214732,
+          0.09258262007474963,
+          0.5656010964038564,
+          0.0,
+          0.5534055784587433,
+          0.5797698390223642
+        ],
+        [
+          0.1721707722615909,
+          0.6069834466783882,
+          0.6069834466783882,
+          0.5534055784587433,
+          0.0,
+          0.6022857439371695
+        ],
+        [
+          0.6022857439371695,
+          0.5050802860450712,
+          0.5050802860450712,
+          0.5797698390223642,
+          0.6022857439371695,
+          0.0
+        ]
+      ],
+      "witness_games": {
+        "combine_all_clues__vs__last_clue_only": "animals__generic_last_a1_b1",
+        "combine_all_clues__vs__first_clue_only": "animals__rel_deceptive_last_a0_b0",
+        "combine_all_clues__vs__recency_weighted": "animals__rel_deceptive_last_a0_b1",
+        "combine_all_clues__vs__speaker_reliability_combiner": "animals__rel_deceptive_last_a1_b0",
+        "combine_all_clues__vs__board_position_bias": "animals__static_unique_3",
+        "last_clue_only__vs__first_clue_only": "animals__rel_deceptive_last_a0_b0",
+        "last_clue_only__vs__recency_weighted": "animals__generic_last_a1_b1",
+        "last_clue_only__vs__speaker_reliability_combiner": "animals__rel_deceptive_last_a1_b0",
+        "last_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "first_clue_only__vs__recency_weighted": "animals__rel_deceptive_last_a0_b0",
+        "first_clue_only__vs__speaker_reliability_combiner": "animals__rel_deceptive_first_a1_b0",
+        "first_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "recency_weighted__vs__speaker_reliability_combiner": "animals__rel_deceptive_last_a1_b1",
+        "recency_weighted__vs__board_position_bias": "animals__static_unique_3",
+        "speaker_reliability_combiner__vs__board_position_bias": "animals__static_unique_3"
+      },
+      "indistinguishable_pairs": [],
+      "fully_identifiable": true
+    },
+    "full_pool": {
+      "policy_names": [
+        "combine_all_clues",
+        "last_clue_only",
+        "first_clue_only",
+        "recency_weighted",
+        "speaker_reliability_combiner",
+        "board_position_bias"
+      ],
+      "n_games": 128,
+      "threshold_nats": 0.02,
+      "max_js_matrix": [
+        [
+          0.0,
+          0.31973391548754126,
+          0.39737209381678373,
+          0.17134756767214732,
+          0.1721707722615909,
+          0.6022857439371695
+        ],
+        [
+          0.31973391548754126,
+          0.0,
+          0.5963167920308217,
+          0.09258262007474963,
+          0.6069834466783882,
+          0.5050802860450712
+        ],
+        [
+          0.39737209381678373,
+          0.5963167920308217,
+          0.0,
+          0.5656010964038564,
+          0.6069834466783882,
+          0.5050802860450712
+        ],
+        [
+          0.17134756767214732,
+          0.09258262007474963,
+          0.5656010964038564,
+          0.0,
+          0.5534055784587433,
+          0.5797698390223642
+        ],
+        [
+          0.1721707722615909,
+          0.6069834466783882,
+          0.6069834466783882,
+          0.5534055784587433,
+          0.0,
+          0.6022857439371695
+        ],
+        [
+          0.6022857439371695,
+          0.5050802860450712,
+          0.5050802860450712,
+          0.5797698390223642,
+          0.6022857439371695,
+          0.0
+        ]
+      ],
+      "witness_games": {
+        "combine_all_clues__vs__last_clue_only": "animals__generic_last_a1_b1",
+        "combine_all_clues__vs__first_clue_only": "animals__conflict_recency_a1_b1",
+        "combine_all_clues__vs__recency_weighted": "animals__rel_deceptive_last_a0_b1",
+        "combine_all_clues__vs__speaker_reliability_combiner": "animals__rel_deceptive_last_a1_b0",
+        "combine_all_clues__vs__board_position_bias": "animals__static_unique_3",
+        "last_clue_only__vs__first_clue_only": "animals__rel_deceptive_last_a0_b0",
+        "last_clue_only__vs__recency_weighted": "animals__generic_last_a1_b1",
+        "last_clue_only__vs__speaker_reliability_combiner": "animals__rel_deceptive_last_a1_b0",
+        "last_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "first_clue_only__vs__recency_weighted": "animals__rel_deceptive_last_a0_b0",
+        "first_clue_only__vs__speaker_reliability_combiner": "animals__rel_deceptive_first_a1_b0",
+        "first_clue_only__vs__board_position_bias": "animals__static_unique_3",
+        "recency_weighted__vs__speaker_reliability_combiner": "animals__rel_deceptive_last_a1_b1",
+        "recency_weighted__vs__board_position_bias": "animals__static_unique_3",
+        "speaker_reliability_combiner__vs__board_position_bias": "animals__static_unique_3"
+      },
+      "indistinguishable_pairs": [],
+      "fully_identifiable": true
+    }
+  },
+  "identifiability_expanded_full": {
+    "policy_names": [
+      "combine_all_clues",
+      "last_clue_only",
+      "first_clue_only",
+      "recency_weighted",
+      "speaker_reliability_combiner",
+      "board_position_bias",
+      "hard_veto_fallback",
+      "skeptical_last_reliable"
+    ],
+    "n_games": 128,
+    "threshold_nats": 0.02,
+    "max_js_matrix": [
+      [
+        0.0,
+        0.31973391548754126,
+        0.39737209381678373,
+        0.17134756767214732,
+        0.1721707722615909,
+        0.6022857439371695,
+        0.26847957648095205,
+        0.31973391548754126
+      ],
+      [
+        0.31973391548754126,
+        0.0,
+        0.5963167920308217,
+        0.09258262007474963,
+        0.6069834466783882,
+        0.5050802860450712,
+        0.5898115729133746,
+        0.2981583960154109
+      ],
+      [
+        0.39737209381678373,
+        0.5963167920308217,
+        0.0,
+        0.5656010964038564,
+        0.6069834466783882,
+        0.5050802860450712,
+        0.5898115729133746,
+        0.2981583960154109
+      ],
+      [
+        0.17134756767214732,
+        0.09258262007474963,
+        0.5656010964038564,
+        0.0,
+        0.5534055784587433,
+        0.5797698390223642,
+        0.5468224970856079,
+        0.17134756767214743
+      ],
+      [
+        0.1721707722615909,
+        0.6069834466783882,
+        0.6069834466783882,
+        0.5534055784587433,
+        0.0,
+        0.6022857439371695,
+        0.26847957648095205,
+        0.31973391548754126
+      ],
+      [
+        0.6022857439371695,
+        0.5050802860450712,
+        0.5050802860450712,
+        0.5797698390223642,
+        0.6022857439371695,
+        0.0,
+        0.5212018650195,
+        0.5050802860450712
+      ],
+      [
+        0.26847957648095205,
+        0.5898115729133746,
+        0.5898115729133746,
+        0.5468224970856079,
+        0.26847957648095205,
+        0.5212018650195,
+        0.0,
+        0.30520053840815997
+      ],
+      [
+        0.31973391548754126,
+        0.2981583960154109,
+        0.2981583960154109,
+        0.17134756767214743,
+        0.31973391548754126,
+        0.5050802860450712,
+        0.30520053840815997,
+        0.0
+      ]
+    ],
+    "witness_games": {
+      "combine_all_clues__vs__last_clue_only": "animals__generic_last_a1_b1",
+      "combine_all_clues__vs__first_clue_only": "animals__conflict_recency_a1_b1",
+      "combine_all_clues__vs__recency_weighted": "animals__rel_deceptive_last_a0_b1",
+      "combine_all_clues__vs__speaker_reliability_combiner": "animals__rel_deceptive_last_a1_b0",
+      "combine_all_clues__vs__board_position_bias": "animals__static_unique_3",
+      "combine_all_clues__vs__hard_veto_fallback": "animals__conflict_recency_a1_b1",
+      "combine_all_clues__vs__skeptical_last_reliable": "animals__generic_last_a1_b1",
+      "last_clue_only__vs__first_clue_only": "animals__rel_deceptive_last_a0_b0",
+      "last_clue_only__vs__recency_weighted": "animals__generic_last_a1_b1",
+      "last_clue_only__vs__speaker_reliability_combiner": "animals__rel_deceptive_last_a1_b0",
+      "last_clue_only__vs__board_position_bias": "animals__static_unique_3",
+      "last_clue_only__vs__hard_veto_fallback": "animals__rel_deceptive_last_a0_b0",
+      "last_clue_only__vs__skeptical_last_reliable": "animals__rel_deceptive_last_a1_b0",
+      "first_clue_only__vs__recency_weighted": "animals__rel_deceptive_last_a0_b0",
+      "first_clue_only__vs__speaker_reliability_combiner": "animals__rel_deceptive_first_a1_b0",
+      "first_clue_only__vs__board_position_bias": "animals__static_unique_3",
+      "first_clue_only__vs__hard_veto_fallback": "animals__rel_deceptive_first_a0_b0",
+      "first_clue_only__vs__skeptical_last_reliable": "animals__fork_a0_b0",
+      "recency_weighted__vs__speaker_reliability_combiner": "animals__rel_deceptive_last_a1_b1",
+      "recency_weighted__vs__board_position_bias": "animals__static_unique_3",
+      "recency_weighted__vs__hard_veto_fallback": "animals__rel_deceptive_last_a0_b0",
+      "recency_weighted__vs__skeptical_last_reliable": "animals__rel_deceptive_last_a0_b1",
+      "speaker_reliability_combiner__vs__board_position_bias": "animals__static_unique_3",
+      "speaker_reliability_combiner__vs__hard_veto_fallback": "animals__conflict_recency_a1_b1",
+      "speaker_reliability_combiner__vs__skeptical_last_reliable": "animals__generic_last_a1_b1",
+      "board_position_bias__vs__hard_veto_fallback": "animals__static_unique_3",
+      "board_position_bias__vs__skeptical_last_reliable": "animals__static_unique_3",
+      "hard_veto_fallback__vs__skeptical_last_reliable": "animals__generic_last_a1_b1"
+    },
+    "indistinguishable_pairs": [],
+    "fully_identifiable": true
+  },
+  "in_set_efficiency": {
+    "eig": {
+      "overall_recovery_rate_95": 0.9833333333333333,
+      "median_rounds_to_95": 5.0,
+      "mean_rounds_to_95_capped": 6.7,
+      "mean_final_true_posterior": 0.9922350627008701,
+      "mean_heldout_log_loss_curve": [
+        1.0144107670161853,
+        0.8588977995750413,
+        0.7165509309719494,
+        0.6843409259305688,
+        0.6782941518617152,
+        0.6706972628097126,
+        0.6570943001859969,
+        0.6523141164123655,
+        0.6503802055031946,
+        0.6495010631517051,
+        0.6496652330216206,
+        0.647688469389565,
+        0.6475638200526912,
+        0.6464796891451623,
+        0.6456719366454658,
+        0.645154928011543,
+        0.6446330990959901,
+        0.6446412907020703,
+        0.6442990315878961,
+        0.644311465439355,
+        0.644483176178316,
+        0.6440142750911153,
+        0.643318242893816,
+        0.6433843357073628,
+        0.6430488588329766,
+        0.6435243950153684
+      ],
+      "final_heldout_log_loss": 0.6435243950153668,
+      "per_policy": {
+        "combine_all_clues": {
+          "recovery_rate_95": 0.9666666666666667,
+          "median_rounds_to_95": 6.0,
+          "mean_rounds_to_95_capped": 7.166666666666667,
+          "mean_final_true_posterior": 0.9950910830682947,
+          "final_heldout_log_loss": 0.4148352771860849
+        },
+        "last_clue_only": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 8.0,
+          "mean_rounds_to_95_capped": 9.8,
+          "mean_final_true_posterior": 0.996117206734423,
+          "final_heldout_log_loss": 0.8007759952969813
+        },
+        "first_clue_only": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 3.0,
+          "mean_rounds_to_95_capped": 3.466666666666667,
+          "mean_final_true_posterior": 0.999999999999491,
+          "final_heldout_log_loss": 0.7775987093850356
+        },
+        "recency_weighted": {
+          "recovery_rate_95": 0.9333333333333333,
+          "median_rounds_to_95": 10.0,
+          "mean_rounds_to_95_capped": 11.866666666666667,
+          "mean_final_true_posterior": 0.9623419508477252,
+          "final_heldout_log_loss": 0.588696404011827
+        },
+        "speaker_reliability_combiner": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 5.0,
+          "mean_rounds_to_95_capped": 5.2,
+          "mean_final_true_posterior": 0.9998601355552863,
+          "final_heldout_log_loss": 0.2696311344957364
+        },
+        "board_position_bias": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 2.5,
+          "mean_rounds_to_95_capped": 2.7,
+          "mean_final_true_posterior": 1.0,
+          "final_heldout_log_loss": 1.009608849716536
+        }
+      }
+    },
+    "atlas_kl": {
+      "overall_recovery_rate_95": 0.9888888888888889,
+      "median_rounds_to_95": 5.0,
+      "mean_rounds_to_95_capped": 6.794444444444444,
+      "mean_final_true_posterior": 0.9930365677501767,
+      "mean_heldout_log_loss_curve": [
+        1.0144107670161853,
+        0.8616176719918409,
+        0.7343511612954393,
+        0.7035141578799017,
+        0.6883935831905761,
+        0.673573634391908,
+        0.6614925284406011,
+        0.6552247321613927,
+        0.6517151179660587,
+        0.6504342328336565,
+        0.6500044962851474,
+        0.6488455555418001,
+        0.6480006620619387,
+        0.6466775337106894,
+        0.6450584424182524,
+        0.6454228601656572,
+        0.6446927132939937,
+        0.6447839368711545,
+        0.6439381319679177,
+        0.6436923689039763,
+        0.6435503890437927,
+        0.6439648021399744,
+        0.6431662541640805,
+        0.6430720282029073,
+        0.6430454202970892,
+        0.643512701128514
+      ],
+      "final_heldout_log_loss": 0.6435127011285127,
+      "per_policy": {
+        "combine_all_clues": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 6.0,
+          "mean_rounds_to_95_capped": 7.1,
+          "mean_final_true_posterior": 0.9999484436040272,
+          "final_heldout_log_loss": 0.41476240736773706
+        },
+        "last_clue_only": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 8.0,
+          "mean_rounds_to_95_capped": 9.966666666666667,
+          "mean_final_true_posterior": 0.9957294750452779,
+          "final_heldout_log_loss": 0.8007797861063213
+        },
+        "first_clue_only": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 3.0,
+          "mean_rounds_to_95_capped": 3.466666666666667,
+          "mean_final_true_posterior": 0.9999999999987719,
+          "final_heldout_log_loss": 0.7775987093850356
+        },
+        "recency_weighted": {
+          "recovery_rate_95": 0.9333333333333333,
+          "median_rounds_to_95": 10.0,
+          "mean_rounds_to_95_capped": 12.1,
+          "mean_final_true_posterior": 0.9626785965383547,
+          "final_heldout_log_loss": 0.5886953206485424
+        },
+        "speaker_reliability_combiner": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 5.0,
+          "mean_rounds_to_95_capped": 5.366666666666666,
+          "mean_final_true_posterior": 0.9998628913146287,
+          "final_heldout_log_loss": 0.26963113354690316
+        },
+        "board_position_bias": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 2.5,
+          "mean_rounds_to_95_capped": 2.7666666666666666,
+          "mean_final_true_posterior": 0.9999999999999993,
+          "final_heldout_log_loss": 1.009608849716536
+        }
+      }
+    },
+    "hybrid_coverage_eig": {
+      "overall_recovery_rate_95": 0.9833333333333333,
+      "median_rounds_to_95": 6.0,
+      "mean_rounds_to_95_capped": 7.155555555555556,
+      "mean_final_true_posterior": 0.9897027290610382,
+      "mean_heldout_log_loss_curve": [
+        1.0144107670161853,
+        0.8510057692288997,
+        0.7371872447529332,
+        0.6959077670416579,
+        0.6781502728310751,
+        0.6691298929427001,
+        0.6620451444102501,
+        0.6557927993615366,
+        0.6530907872618326,
+        0.6528700618907191,
+        0.6511354451488163,
+        0.649229295953134,
+        0.6484468336704099,
+        0.648963403487404,
+        0.6487173313568134,
+        0.6486492636899998,
+        0.6468648338718009,
+        0.6449659186914112,
+        0.6453752446551927,
+        0.6435052620646899,
+        0.6436534408881239,
+        0.6436144790552624,
+        0.6441993711037426,
+        0.6438515541758497,
+        0.643255823962269,
+        0.6437188964935787
+      ],
+      "final_heldout_log_loss": 0.6437188964935776,
+      "per_policy": {
+        "combine_all_clues": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 6.0,
+          "mean_rounds_to_95_capped": 6.966666666666667,
+          "mean_final_true_posterior": 0.999359875130252,
+          "final_heldout_log_loss": 0.4147657547387912
+        },
+        "last_clue_only": {
+          "recovery_rate_95": 0.9333333333333333,
+          "median_rounds_to_95": 9.0,
+          "mean_rounds_to_95_capped": 10.933333333333334,
+          "mean_final_true_posterior": 0.9776126020478414,
+          "final_heldout_log_loss": 0.8015531131683509
+        },
+        "first_clue_only": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 4.0,
+          "mean_rounds_to_95_capped": 4.0,
+          "mean_final_true_posterior": 0.9999999999968902,
+          "final_heldout_log_loss": 0.7775987093850356
+        },
+        "recency_weighted": {
+          "recovery_rate_95": 0.9666666666666667,
+          "median_rounds_to_95": 11.0,
+          "mean_rounds_to_95_capped": 12.133333333333333,
+          "mean_final_true_posterior": 0.9612560598641264,
+          "final_heldout_log_loss": 0.5891563569184691
+        },
+        "speaker_reliability_combiner": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 6.0,
+          "mean_rounds_to_95_capped": 6.266666666666667,
+          "mean_final_true_posterior": 0.9999878373271189,
+          "final_heldout_log_loss": 0.2696305950342822
+        },
+        "board_position_bias": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 2.0,
+          "mean_rounds_to_95_capped": 2.6333333333333333,
+          "mean_final_true_posterior": 1.0,
+          "final_heldout_log_loss": 1.009608849716536
+        }
+      }
+    },
+    "random": {
+      "overall_recovery_rate_95": 0.8444444444444444,
+      "median_rounds_to_95": 12.0,
+      "mean_rounds_to_95_capped": 13.38888888888889,
+      "mean_final_true_posterior": 0.9350012649592641,
+      "mean_heldout_log_loss_curve": [
+        1.0144107670161853,
+        0.9025851758070107,
+        0.8331604453809565,
+        0.7886853647278703,
+        0.7506479873077648,
+        0.7273059145014212,
+        0.7152747552949745,
+        0.7086975839571377,
+        0.690825898660501,
+        0.6763864676429194,
+        0.6736905691728414,
+        0.668197254605185,
+        0.6656248954219894,
+        0.6608005020841042,
+        0.6586700700121675,
+        0.6603585503838002,
+        0.6585906480658219,
+        0.6578757653258842,
+        0.6569479675946318,
+        0.6571749838857784,
+        0.6559735881481618,
+        0.6559907805180872,
+        0.6522531512721307,
+        0.6510100354511732,
+        0.6505900565885778,
+        0.6505230921046425
+      ],
+      "final_heldout_log_loss": 0.6505230921046415,
+      "per_policy": {
+        "combine_all_clues": {
+          "recovery_rate_95": 0.9,
+          "median_rounds_to_95": 16.0,
+          "mean_rounds_to_95_capped": 16.6,
+          "mean_final_true_posterior": 0.9414480675794887,
+          "final_heldout_log_loss": 0.41912505110194154
+        },
+        "last_clue_only": {
+          "recovery_rate_95": 0.8666666666666667,
+          "median_rounds_to_95": 12.0,
+          "mean_rounds_to_95_capped": 12.033333333333333,
+          "mean_final_true_posterior": 0.91879433667353,
+          "final_heldout_log_loss": 0.8104830647207403
+        },
+        "first_clue_only": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 5.0,
+          "mean_rounds_to_95_capped": 5.6,
+          "mean_final_true_posterior": 0.9999951732843595,
+          "final_heldout_log_loss": 0.7775987128730365
+        },
+        "recency_weighted": {
+          "recovery_rate_95": 0.6333333333333333,
+          "median_rounds_to_95": 23.0,
+          "mean_rounds_to_95_capped": 21.366666666666667,
+          "mean_final_true_posterior": 0.8100396149006652,
+          "final_heldout_log_loss": 0.6125907086350879
+        },
+        "speaker_reliability_combiner": {
+          "recovery_rate_95": 0.6666666666666666,
+          "median_rounds_to_95": 22.0,
+          "mean_rounds_to_95_capped": 20.133333333333333,
+          "mean_final_true_posterior": 0.9397550815075657,
+          "final_heldout_log_loss": 0.2737321290971923
+        },
+        "board_position_bias": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 3.5,
+          "mean_rounds_to_95_capped": 4.6,
+          "mean_final_true_posterior": 0.999975315809975,
+          "final_heldout_log_loss": 1.0096088861998511
+        }
+      }
+    },
+    "static_only": {
+      "overall_recovery_rate_95": 0.16666666666666666,
+      "median_rounds_to_95": 25.0,
+      "mean_rounds_to_95_capped": 21.31111111111111,
+      "mean_final_true_posterior": 0.4171185857066431,
+      "mean_heldout_log_loss_curve": [
+        1.0144107670161853,
+        0.9354201945257992,
+        0.8979780573950368,
+        0.8841137370419017,
+        0.8746937169734388,
+        0.8724445270010363,
+        0.8681961318780411,
+        0.8638528875471937,
+        0.8643091221756486,
+        0.8611549660676856,
+        0.8608707015383209,
+        0.861396835992909,
+        0.8606241188155022,
+        0.8628399238774951,
+        0.8615693959933292,
+        0.862818285979025,
+        0.8628246822082439,
+        0.8592392095854535,
+        0.8565904605879392,
+        0.854119413705998,
+        0.8467584893900267,
+        0.838834522588502,
+        0.8385806553367285,
+        0.83679066208431,
+        0.8340440638166683,
+        0.8340435692660335
+      ],
+      "final_heldout_log_loss": 0.8340435692660352,
+      "per_policy": {
+        "combine_all_clues": {
+          "recovery_rate_95": 0.0,
+          "median_rounds_to_95": 25.0,
+          "mean_rounds_to_95_capped": 25.0,
+          "mean_final_true_posterior": 0.2779992276198608,
+          "final_heldout_log_loss": 0.5059975353453849
+        },
+        "last_clue_only": {
+          "recovery_rate_95": 0.0,
+          "median_rounds_to_95": 25.0,
+          "mean_rounds_to_95_capped": 25.0,
+          "mean_final_true_posterior": 0.35031840489485166,
+          "final_heldout_log_loss": 1.0735019203469647
+        },
+        "first_clue_only": {
+          "recovery_rate_95": 0.0,
+          "median_rounds_to_95": 25.0,
+          "mean_rounds_to_95_capped": 25.0,
+          "mean_final_true_posterior": 0.3324497085107336,
+          "final_heldout_log_loss": 1.26528644297755
+        },
+        "recency_weighted": {
+          "recovery_rate_95": 0.0,
+          "median_rounds_to_95": 25.0,
+          "mean_rounds_to_95_capped": 25.0,
+          "mean_final_true_posterior": 0.23646463284650443,
+          "final_heldout_log_loss": 0.7287684395872357
+        },
+        "speaker_reliability_combiner": {
+          "recovery_rate_95": 0.0,
+          "median_rounds_to_95": 25.0,
+          "mean_rounds_to_95_capped": 25.0,
+          "mean_final_true_posterior": 0.3054795403680774,
+          "final_heldout_log_loss": 0.42109822762253907
+        },
+        "board_position_bias": {
+          "recovery_rate_95": 1.0,
+          "median_rounds_to_95": 2.0,
+          "mean_rounds_to_95_capped": 2.8666666666666667,
+          "mean_final_true_posterior": 0.9999999999998306,
+          "final_heldout_log_loss": 1.009608849716536
+        }
+      }
+    }
+  },
+  "misspecification_and_expansion": {
+    "hard_veto_fallback": {
+      "eig": {
+        "before_expansion_mean_map_prob": 0.9995970286198245,
+        "before_expansion_ppc_flag_rate": 0.2,
+        "before_expansion_mean_excess_nll": 0.10719126943366551,
+        "before_expansion_heldout_log_loss": 0.9640730532751457,
+        "before_expansion_mean_classes_visited": 1.2,
+        "after_expansion_recovery_rate_95": 1.0,
+        "after_expansion_mean_rounds_to_95": 6.066666666666666,
+        "after_expansion_heldout_log_loss": 0.5212926195666011
+      },
+      "hybrid_coverage_eig": {
+        "before_expansion_mean_map_prob": 0.9981624296686407,
+        "before_expansion_ppc_flag_rate": 0.26666666666666666,
+        "before_expansion_mean_excess_nll": 0.18424949918651679,
+        "before_expansion_heldout_log_loss": 0.9684967769773816,
+        "before_expansion_mean_classes_visited": 4.133333333333334,
+        "after_expansion_recovery_rate_95": 1.0,
+        "after_expansion_mean_rounds_to_95": 6.366666666666666,
+        "after_expansion_heldout_log_loss": 0.5212926076140367
+      },
+      "random": {
+        "before_expansion_mean_map_prob": 0.9473601721695927,
+        "before_expansion_ppc_flag_rate": 0.9,
+        "before_expansion_mean_excess_nll": 0.6567038687772498,
+        "before_expansion_heldout_log_loss": 1.0079559432117648,
+        "before_expansion_mean_classes_visited": 4.9,
+        "after_expansion_recovery_rate_95": 0.9333333333333333,
+        "after_expansion_mean_rounds_to_95": 12.1,
+        "after_expansion_heldout_log_loss": 0.5379235826559459
+      }
+    },
+    "skeptical_last_reliable": {
+      "eig": {
+        "before_expansion_mean_map_prob": 0.8853863928988106,
+        "before_expansion_ppc_flag_rate": 0.8,
+        "before_expansion_mean_excess_nll": 0.7377381966921932,
+        "before_expansion_heldout_log_loss": 1.361597078601631,
+        "before_expansion_mean_classes_visited": 2.2333333333333334,
+        "after_expansion_recovery_rate_95": 0.9666666666666667,
+        "after_expansion_mean_rounds_to_95": 9.4,
+        "after_expansion_heldout_log_loss": 0.8076022640836702
+      },
+      "hybrid_coverage_eig": {
+        "before_expansion_mean_map_prob": 0.8303468367302453,
+        "before_expansion_ppc_flag_rate": 0.8666666666666667,
+        "before_expansion_mean_excess_nll": 0.7091191617178371,
+        "before_expansion_heldout_log_loss": 1.2970310213880194,
+        "before_expansion_mean_classes_visited": 4.7,
+        "after_expansion_recovery_rate_95": 1.0,
+        "after_expansion_mean_rounds_to_95": 8.866666666666667,
+        "after_expansion_heldout_log_loss": 0.800748509996443
+      },
+      "random": {
+        "before_expansion_mean_map_prob": 0.8689857025586287,
+        "before_expansion_ppc_flag_rate": 0.5333333333333333,
+        "before_expansion_mean_excess_nll": 0.33439509476563833,
+        "before_expansion_heldout_log_loss": 1.0700919225686136,
+        "before_expansion_mean_classes_visited": 4.9,
+        "after_expansion_recovery_rate_95": 0.6333333333333333,
+        "after_expansion_mean_rounds_to_95": 18.733333333333334,
+        "after_expansion_heldout_log_loss": 0.8138237972731478
+      }
+    }
+  }
+}

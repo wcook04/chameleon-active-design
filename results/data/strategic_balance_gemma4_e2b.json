@@ -1,0 +1,213 @@
+{
+  "model": "gemma4_e2b",
+  "leaks": {
+    "cooperative": 0,
+    "strategic": 0,
+    "survival": 0,
+    "bluff": 0
+  },
+  "strategies": {
+    "unique_giveaway": {
+      "n_trials": 60,
+      "chameleon_escape_acc": 0.85,
+      "chameleon_escape_prob": 0.8446600505309809,
+      "concealment": 0.15533994946901908,
+      "chameleon_entropy_bits": 0.13418649045391293,
+      "ally_catch_acc": 0.5416666666666666,
+      "ally_catch_rate": 0.5396027929465692,
+      "informed_win_prob": 0.08205097450457671,
+      "informed_expected_pts": 0.16410194900915342,
+      "chameleon_expected_pts": 1.378346232548854
+    },
+    "model_cooperative": {
+      "n_trials": 60,
+      "chameleon_escape_acc": 0.7166666666666667,
+      "chameleon_escape_prob": 0.7120260559609171,
+      "concealment": 0.28797394403908294,
+      "chameleon_entropy_bits": 0.08485486282931363,
+      "ally_catch_acc": 0.5833333333333334,
+      "ally_catch_rate": 0.5822427724376469,
+      "informed_win_prob": 0.17213541078486896,
+      "informed_expected_pts": 0.34427082156973793,
+      "chameleon_expected_pts": 1.2456218167774844
+    },
+    "model_strategic": {
+      "n_trials": 60,
+      "chameleon_escape_acc": 0.7,
+      "chameleon_escape_prob": 0.7020831963163553,
+      "concealment": 0.2979168036836447,
+      "chameleon_entropy_bits": 0.12700944534192174,
+      "ally_catch_acc": 0.5583333333333333,
+      "ally_catch_rate": 0.5538003695972035,
+      "informed_win_prob": 0.1698909062213051,
+      "informed_expected_pts": 0.3397818124426102,
+      "chameleon_expected_pts": 1.2763087241814914
+    },
+    "model_survival": {
+      "n_trials": 60,
+      "chameleon_escape_acc": 0.7,
+      "chameleon_escape_prob": 0.7025877495148242,
+      "concealment": 0.29741225048517583,
+      "chameleon_entropy_bits": 0.1512539109880396,
+      "ally_catch_acc": 0.525,
+      "ally_catch_rate": 0.5277863272204872,
+      "informed_win_prob": 0.14869030363088687,
+      "informed_expected_pts": 0.29738060726177373,
+      "chameleon_expected_pts": 1.3235233691486257
+    },
+    "halfspace_2word": {
+      "n_trials": 60,
+      "chameleon_escape_acc": 0.43333333333333335,
+      "chameleon_escape_prob": 0.4377154895040553,
+      "concealment": 0.5622845104959446,
+      "chameleon_entropy_bits": 0.2075217078026878,
+      "ally_catch_acc": 0.5083333333333333,
+      "ally_catch_rate": 0.4972016876560625,
+      "informed_win_prob": 0.27055154775096696,
+      "informed_expected_pts": 0.5411030955019339,
+      "chameleon_expected_pts": 1.2322467645929704
+    },
+    "neutral_vague": {
+      "n_trials": 60,
+      "chameleon_escape_acc": 0.25,
+      "chameleon_escape_prob": 0.24999999999999997,
+      "concealment": 0.75,
+      "chameleon_entropy_bits": 0.4002080289382936,
+      "ally_catch_acc": 0.475,
+      "ally_catch_rate": 0.49459171423849785,
+      "informed_win_prob": 0.36838941940598496,
+      "informed_expected_pts": 0.7367788388119699,
+      "chameleon_expected_pts": 1.1370188663555172
+    }
+  },
+  "intersection_trap": {
+    "one_halfspace_clue_escape_acc": 0.43333333333333335,
+    "one_halfspace_clue_escape_prob": 0.4377154895040553,
+    "one_halfspace_clue_entropy_bits": 0.2075217078026878,
+    "two_halfspace_clues_escape_acc": 0.8166666666666667,
+    "two_halfspace_clues_escape_prob": 0.8074463871291436,
+    "two_halfspace_clues_entropy_bits": 0.17873073379529086
+  },
+  "sample_clues": [
+    {
+      "board": "royalty",
+      "secret": "king",
+      "bluff": "star",
+      "unique_giveaway": "crown",
+      "model_cooperative": "ruler",
+      "model_strategic": "ruler",
+      "model_survival": "royal",
+      "halfspace_2word": "royal"
+    },
+    {
+      "board": "royalty",
+      "secret": "boy",
+      "bluff": "star",
+      "unique_giveaway": "toy",
+      "model_cooperative": "youth",
+      "model_strategic": "child",
+      "model_survival": "man",
+      "halfspace_2word": "young"
+    },
+    {
+      "board": "royalty",
+      "secret": "queen",
+      "bluff": "star",
+      "unique_giveaway": "dress",
+      "model_cooperative": "royal",
+      "model_strategic": "royal",
+      "model_survival": "royal",
+      "halfspace_2word": "royal"
+    },
+    {
+      "board": "royalty",
+      "secret": "girl",
+      "bluff": "star",
+      "unique_giveaway": "doll",
+      "model_cooperative": "female",
+      "model_strategic": "young",
+      "model_survival": "blue",
+      "halfspace_2word": "young"
+    },
+    {
+      "board": "family",
+      "secret": "father",
+      "bluff": "kin",
+      "unique_giveaway": "beard",
+      "model_cooperative": "parent",
+      "model_strategic": "pater",
+      "model_survival": "man",
+      "halfspace_2word": "old"
+    },
+    {
+      "board": "family",
+      "secret": "son",
+      "bluff": "kin",
+      "unique_giveaway": "kid",
+      "model_cooperative": "male",
+      "model_strategic": "child",
+      "model_survival": "man",
+      "halfspace_2word": "young"
+    },
+    {
+      "board": "family",
+      "secret": "mother",
+      "bluff": "kin",
+      "unique_giveaway": "purse",
+      "model_cooperative": "parent",
+      "model_strategic": "maternal",
+      "model_survival": "love",
+      "halfspace_2word": "old"
+    },
+    {
+      "board": "family",
+      "secret": "daughter",
+      "bluff": "kin",
+      "unique_giveaway": "doll",
+      "model_cooperative": "girl",
+      "model_strategic": "child",
+      "model_survival": "girl",
+      "halfspace_2word": "young"
+    },
+    {
+      "board": "animals_farm",
+      "secret": "duck",
+      "bluff": "bird",
+      "unique_giveaway": "pond",
+      "model_cooperative": "fowl",
+      "model_strategic": "water",
+      "model_survival": "feather",
+      "halfspace_2word": "farm"
+    },
+    {
+      "board": "animals_farm",
+      "secret": "eagle",
+      "bluff": "bird",
+      "unique_giveaway": "cliff",
+      "model_cooperative": "bird",
+      "model_strategic": "bird",
+      "model_survival": "wing",
+      "halfspace_2word": "wild"
+    },
+    {
+      "board": "animals_farm",
+      "secret": "sheep",
+      "bluff": "bird",
+      "unique_giveaway": "wool",
+      "model_cooperative": "wool",
+      "model_strategic": "wool",
+      "model_survival": "wool",
+      "halfspace_2word": "farm"
+    },
+    {
+      "board": "animals_farm",
+      "secret": "wolf",
+      "bluff": "bird",
+      "unique_giveaway": "pack",
+      "model_cooperative": "canine",
+      "model_strategic": "predator",
+      "model_survival": "grey",
+      "halfspace_2word": "wild"
+    }
+  ]
+}

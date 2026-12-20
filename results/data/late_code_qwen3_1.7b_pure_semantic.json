@@ -1,0 +1,80 @@
+{
+  "model": "qwen3_1.7b",
+  "regime": "pure_semantic",
+  "use_table": false,
+  "n_layers": 28,
+  "hidden_size": 2048,
+  "valid_boards": [
+    "royalty",
+    "family",
+    "animals_farm",
+    "scale_animals",
+    "clothes",
+    "sports",
+    "vehicles",
+    "food_drink",
+    "tools",
+    "home",
+    "world",
+    "music",
+    "civic",
+    "media",
+    "paths"
+  ],
+  "clean_competence": {
+    "total_histories": 60,
+    "total_cards": 120,
+    "guess_hits": 33,
+    "guess_rate": 0.55,
+    "card_inferred_hits": 55,
+    "card_inferred_rate": 0.4583333333333333,
+    "card_stated_hits": 120,
+    "card_stated_rate": 1.0,
+    "all3_hits": 9,
+    "all3_rate": 0.15,
+    "clean_clue1_directions": 0,
+    "clean_clue2_directions": 0,
+    "clean_same_parity_directions": 6
+  },
+  "behavioral_policy_diagnosis": {
+    "best_policy": "fixed_row1_card_lookup",
+    "cross_entropy_by_policy": {
+      "two_clues_plus_card": 1.008503244215394,
+      "ignore_clue1_use_card": 1.0915533050830495,
+      "ignore_clue2_use_card": 1.068486577180418,
+      "fixed_row0_card_lookup": 1.170373449053865,
+      "fixed_row1_card_lookup": 0.889265465329791,
+      "clue_parity_ignore_card": 1.04185491979695,
+      "constant_signal_a": 1.0619358938964463
+    }
+  },
+  "compositional_failure_rescue": {
+    "total_guess_ok_card_fail_histories": 24,
+    "n_evaluated_histories": 12,
+    "n_evaluated_cards": 24,
+    "clean_baseline_hits": 5,
+    "clean_baseline_rate": 0.20833333333333334,
+    "recirculation": {
+      "source_layer": 12,
+      "dest_layer": 6,
+      "alpha": 0.08,
+      "hits": 9,
+      "rate": 0.375,
+      "mean_margin_delta": 0.140625
+    },
+    "backpatch_signal_pos": {
+      "source_layer": 15,
+      "dest_layer": 4,
+      "hits": 15,
+      "rate": 0.625,
+      "mean_margin_delta": 0.625
+    },
+    "frozen_backpatch_signal_pos": {
+      "source_layer": 15,
+      "dest_layer": 4,
+      "hits": 9,
+      "rate": 0.375,
+      "mean_margin_delta": 0.0
+    }
+  }
+}

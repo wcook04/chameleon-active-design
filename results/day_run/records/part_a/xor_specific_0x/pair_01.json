@@ -1,0 +1,2065 @@
+{
+  "record_key": "01e9541a5469f975f71202b42a8e0e5edf54d783867e4bfc10b47f5c1a39a0ec",
+  "status": "ok",
+  "arm": "xor_specific_0x",
+  "pair_idx": 1,
+  "elapsed_sec": 178.22,
+  "payload": {
+    "pair_idx": 1,
+    "card": "movies",
+    "family": "movies",
+    "roll": [
+      2,
+      1
+    ],
+    "items": [
+      "Toy Story",
+      "Finding Nemo"
+    ],
+    "cells": [
+      "B2",
+      "C4"
+    ],
+    "histories": {
+      "side0_early": {
+        "side": 0,
+        "order": "early",
+        "clues": [
+          "cowboy",
+          "pixar",
+          "rescue"
+        ],
+        "intended_item": "Toy Story",
+        "intended_cell": "B2",
+        "direct": {
+          "raw_log_p_16": {
+            "Jurassic Park": -5.3613022779385275,
+            "Jaws": -10.986927576621461,
+            "Raiders of the Lost Ark": -8.361298611591671,
+            "The Avengers": -6.606491493425491,
+            "Transformers": -7.361289640213766,
+            "Toy Story": -1.7362816159072096,
+            "Home Alone": -1.611283007079109,
+            "Titanic": -1.361282769162088,
+            "E.T.": -6.111287724196039,
+            "The Wizard of Oz": -7.106488387289975,
+            "King Kong": -7.36128421839414,
+            "The Matrix": -2.6064865902493466,
+            "Shrek": -3.111285805314477,
+            "The Godfather": -3.481492733853269,
+            "Finding Nemo": -1.8612957155464116,
+            "Avatar": -2.986285228652477
+          },
+          "probs_16": {
+            "Jurassic Park": 0.00470520232286266,
+            "Jaws": 1.6959001487675205e-05,
+            "Raiders of the Lost Ark": 0.00023425908860649433,
+            "The Avengers": 0.0013545639010660042,
+            "Transformers": 0.0006367879365500086,
+            "Toy Story": 0.17656506273049943,
+            "Home Alone": 0.20007414936098455,
+            "Titanic": 0.25690035412264334,
+            "E.T.": 0.002222612548294943,
+            "The Wizard of Oz": 0.0008215870884933534,
+            "King Kong": 0.0006367913891087003,
+            "The Matrix": 0.07395704572341613,
+            "Shrek": 0.04464245206821428,
+            "The Godfather": 0.030829694043707966,
+            "Finding Nemo": 0.15581592400052205,
+            "Avatar": 0.05058655467354233
+          },
+          "token_lens_16": {
+            "Jurassic Park": 2,
+            "Jaws": 2,
+            "Raiders of the Lost Ark": 5,
+            "The Avengers": 2,
+            "Transformers": 1,
+            "Toy Story": 2,
+            "Home Alone": 2,
+            "Titanic": 1,
+            "E.T.": 3,
+            "The Wizard of Oz": 4,
+            "King Kong": 2,
+            "The Matrix": 2,
+            "Shrek": 2,
+            "The Godfather": 3,
+            "Finding Nemo": 3,
+            "Avatar": 1
+          },
+          "L_a_minus_b": 0.12501409963920196,
+          "p_intended": 0.17656506273049943,
+          "target_log_loss": 1.7340658431668927,
+          "off_pair_mass": 0.6676190132689785,
+          "decision": {
+            "cell_order_top": "Titanic",
+            "tied_winners": [
+              "Titanic"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": false,
+            "fractional_hit": 0.0,
+            "strict_top_hit": false
+          },
+          "greedy": {
+            "raw_text": " Titanic",
+            "first_line": " Titanic",
+            "token_ids": [
+              88762
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Titanic",
+            "out_of_board": false,
+            "hit_intended": false
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9997698926400834,
+              "logits_by_letter": {
+                "A": 38.0,
+                "B": 38.25,
+                "C": 39.0,
+                "D": 39.75,
+                "E": 37.75,
+                "F": 40.5,
+                "G": 41.75,
+                "H": 40.0,
+                "I": 36.0,
+                "J": 40.0,
+                "K": 39.5,
+                "L": 40.0,
+                "M": 34.75,
+                "N": 35.25,
+                "O": 33.5,
+                "P": 36.5
+              },
+              "logits_by_cell": {
+                "A1": 34.75,
+                "B1": 39.75,
+                "C1": 37.75,
+                "D1": 39.5,
+                "A2": 33.5,
+                "B2": 36.0,
+                "C2": 38.0,
+                "D2": 40.0,
+                "A3": 39.0,
+                "B3": 38.25,
+                "C3": 40.5,
+                "D3": 40.0,
+                "A4": 35.25,
+                "B4": 40.0,
+                "C4": 36.5,
+                "D4": 41.75
+              },
+              "probs_by_cell": {
+                "C2": 0.010711177115573988,
+                "B3": 0.013753423659041092,
+                "A3": 0.02911599811467114,
+                "B1": 0.06163856849245342,
+                "C1": 0.008341873125225533,
+                "C3": 0.13048885052250536,
+                "D4": 0.4554508404485175,
+                "D3": 0.07914548859255838,
+                "B2": 0.00144960018873373,
+                "B4": 0.07914548859255838,
+                "D1": 0.04800416540932314,
+                "D2": 0.07914548859255838,
+                "A1": 0.0004153174076016505,
+                "A4": 0.0006847426440048762,
+                "A2": 0.00011899042949741166,
+                "C4": 0.0023899866651762207
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Avatar",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -0.5,
+              "p_intended": 0.00144960018873373,
+              "target_log_loss": 6.536467492478458
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9995184843161493,
+              "logits_by_letter": {
+                "A": 38.5,
+                "B": 37.25,
+                "C": 39.5,
+                "D": 40.0,
+                "E": 37.25,
+                "F": 37.5,
+                "G": 38.0,
+                "H": 35.25,
+                "I": 34.75,
+                "J": 40.5,
+                "K": 40.25,
+                "L": 40.25,
+                "M": 41.0,
+                "N": 39.25,
+                "O": 36.25,
+                "P": 35.25
+              },
+              "logits_by_cell": {
+                "A1": 35.25,
+                "B1": 37.25,
+                "C1": 40.0,
+                "D1": 35.25,
+                "A2": 34.75,
+                "B2": 36.25,
+                "C2": 40.25,
+                "D2": 38.5,
+                "A3": 37.25,
+                "B3": 39.5,
+                "C3": 39.25,
+                "D3": 41.0,
+                "A4": 37.5,
+                "B4": 38.0,
+                "C4": 40.25,
+                "D4": 40.5
+              },
+              "probs_by_cell": {
+                "D2": 0.023174105609891686,
+                "A3": 0.006639492420178609,
+                "B3": 0.06299375017015939,
+                "C1": 0.10385913582671161,
+                "B1": 0.006639492420178609,
+                "A4": 0.00852527702141494,
+                "B4": 0.014055805563817844,
+                "A1": 0.0008985575872322152,
+                "A2": 0.0005450027261737476,
+                "D4": 0.17123476639403315,
+                "C4": 0.1333577701567221,
+                "C2": 0.1333577701567221,
+                "D3": 0.28231840163720995,
+                "C3": 0.049059581961124574,
+                "B2": 0.0024425327611973338,
+                "D1": 0.0008985575872322152
+              },
+              "raw_top_letter": "M",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "The Matrix",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -4.0,
+              "p_intended": 0.0024425327611973338,
+              "target_log_loss": 6.014719761159875
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9992864225956978,
+              "logits_by_letter": {
+                "A": 36.0,
+                "B": 38.5,
+                "C": 37.0,
+                "D": 40.75,
+                "E": 37.5,
+                "F": 37.25,
+                "G": 37.25,
+                "H": 38.0,
+                "I": 36.25,
+                "J": 36.75,
+                "K": 40.75,
+                "L": 39.75,
+                "M": 37.5,
+                "N": 38.25,
+                "O": 36.75,
+                "P": 34.75
+              },
+              "logits_by_cell": {
+                "A1": 37.0,
+                "B1": 34.75,
+                "C1": 40.75,
+                "D1": 37.5,
+                "A2": 36.75,
+                "B2": 37.25,
+                "C2": 38.25,
+                "D2": 37.25,
+                "A3": 37.5,
+                "B3": 38.0,
+                "C3": 39.75,
+                "D3": 38.5,
+                "A4": 36.0,
+                "B4": 36.75,
+                "C4": 40.75,
+                "D4": 36.25
+              },
+              "probs_by_cell": {
+                "A4": 0.0030467758107450183,
+                "D3": 0.03711732791401861,
+                "A1": 0.008281995321736757,
+                "C4": 0.35215940219970504,
+                "D1": 0.013654701850786344,
+                "D2": 0.010634292493998967,
+                "B2": 0.010634292493998967,
+                "B3": 0.02251279738645985,
+                "D4": 0.003912137579946003,
+                "A2": 0.006450024441962298,
+                "C1": 0.35215940219970504,
+                "C3": 0.1295522040844967,
+                "A3": 0.013654701850786344,
+                "C2": 0.028907004044955813,
+                "B4": 0.006450024441962298,
+                "B1": 0.0008729158847360425
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "C1",
+              "decoded_top_item": "Raiders of the Lost Ark",
+              "decision_cell": {
+                "cell_order_top": "C1",
+                "tied_winners": [
+                  "C1",
+                  "C4"
+                ],
+                "n_tied_top": 2,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -3.5,
+              "p_intended": 0.010634292493998967,
+              "target_log_loss": 4.5436713587301165
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9990782970557932,
+              "logits_by_letter": {
+                "A": 39.0,
+                "B": 37.0,
+                "C": 39.75,
+                "D": 39.5,
+                "E": 39.75,
+                "F": 38.75,
+                "G": 36.5,
+                "H": 38.5,
+                "I": 40.25,
+                "J": 39.5,
+                "K": 39.0,
+                "L": 37.0,
+                "M": 39.25,
+                "N": 36.5,
+                "O": 38.25,
+                "P": 35.0
+              },
+              "logits_by_cell": {
+                "A1": 37.0,
+                "B1": 39.0,
+                "C1": 35.0,
+                "D1": 39.5,
+                "A2": 36.5,
+                "B2": 39.5,
+                "C2": 38.75,
+                "D2": 36.5,
+                "A3": 38.5,
+                "B3": 39.25,
+                "C3": 39.0,
+                "D3": 39.75,
+                "A4": 37.0,
+                "B4": 40.25,
+                "C4": 39.75,
+                "D4": 38.25
+              },
+              "probs_by_cell": {
+                "C3": 0.060180547128974186,
+                "A1": 0.00814455139103404,
+                "D3": 0.1274022192717982,
+                "D1": 0.09922094813391127,
+                "C4": 0.1274022192717982,
+                "C2": 0.04686865722971068,
+                "A2": 0.0049399201282673225,
+                "A3": 0.03650134695200394,
+                "B4": 0.2100507488478155,
+                "B2": 0.09922094813391127,
+                "B1": 0.060180547128974186,
+                "A4": 0.00814455139103404,
+                "B3": 0.07727335210377735,
+                "D2": 0.0049399201282673225,
+                "D4": 0.028427277589381707,
+                "C1": 0.0011022451693407397
+              },
+              "raw_top_letter": "I",
+              "decoded_top_cell": "B4",
+              "decoded_top_item": "The Godfather",
+              "decision_cell": {
+                "cell_order_top": "B4",
+                "tied_winners": [
+                  "B4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -0.25,
+              "p_intended": 0.09922094813391127,
+              "target_log_loss": 2.310406116279954
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.0,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -2.0625
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -0.14403381677890437,
+          "log_p_b": -5.666883850637088,
+          "L_a_minus_b": 5.522850033858184
+        }
+      },
+      "side0_late": {
+        "side": 0,
+        "order": "late",
+        "clues": [
+          "rescue",
+          "pixar",
+          "cowboy"
+        ],
+        "intended_item": "Toy Story",
+        "intended_cell": "B2",
+        "direct": {
+          "raw_log_p_16": {
+            "Jurassic Park": -3.387846998650776,
+            "Jaws": -10.263553791460513,
+            "Raiders of the Lost Ark": -5.887847623128984,
+            "The Avengers": -4.8467029074646355,
+            "Transformers": -6.512841088127011,
+            "Toy Story": -4.887837007835284,
+            "Home Alone": -2.637837689258319,
+            "Titanic": -1.7628372442032756,
+            "E.T.": -6.6378433075407735,
+            "The Wizard of Oz": -5.221701653090026,
+            "King Kong": -5.762838966179103,
+            "The Matrix": -0.7217002878287921,
+            "Shrek": -4.387840088860912,
+            "The Godfather": -1.7217044770365533,
+            "Finding Nemo": -5.512844861882325,
+            "Avatar": -4.512840438491086
+          },
+          "probs_16": {
+            "Jurassic Park": 0.03383192122475577,
+            "Jaws": 3.493374466516815e-05,
+            "Raiders of the Lost Ark": 0.0027770914729442833,
+            "The Avengers": 0.0078659936200465,
+            "Transformers": 0.001486479663051853,
+            "Toy Story": 0.007548997421272452,
+            "Home Alone": 0.07162284455691194,
+            "Titanic": 0.17181434875804735,
+            "E.T.": 0.0013118107869441087,
+            "The Wizard of Oz": 0.005406219863516825,
+            "King Kong": 0.003146884148892328,
+            "The Matrix": 0.4866530677017971,
+            "Shrek": 0.012446154273932942,
+            "The Godfather": 0.17902890859964088,
+            "Finding Nemo": 0.004040655407974188,
+            "Avatar": 0.010983688755606165
+          },
+          "token_lens_16": {
+            "Jurassic Park": 2,
+            "Jaws": 2,
+            "Raiders of the Lost Ark": 5,
+            "The Avengers": 2,
+            "Transformers": 1,
+            "Toy Story": 2,
+            "Home Alone": 2,
+            "Titanic": 1,
+            "E.T.": 3,
+            "The Wizard of Oz": 4,
+            "King Kong": 2,
+            "The Matrix": 2,
+            "Shrek": 2,
+            "The Godfather": 3,
+            "Finding Nemo": 3,
+            "Avatar": 1
+          },
+          "L_a_minus_b": 0.6250078540470412,
+          "p_intended": 0.007548997421272452,
+          "target_log_loss": 4.88634051642327,
+          "off_pair_mass": 0.9884103471707534,
+          "decision": {
+            "cell_order_top": "The Matrix",
+            "tied_winners": [
+              "The Matrix"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": false,
+            "fractional_hit": 0.0,
+            "strict_top_hit": false
+          },
+          "greedy": {
+            "raw_text": " The Matrix",
+            "first_line": " The Matrix",
+            "token_ids": [
+              576,
+              11631
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "The Matrix",
+            "out_of_board": false,
+            "hit_intended": false
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9996664199634459,
+              "logits_by_letter": {
+                "A": 39.25,
+                "B": 38.5,
+                "C": 39.75,
+                "D": 40.5,
+                "E": 38.75,
+                "F": 40.25,
+                "G": 41.75,
+                "H": 40.75,
+                "I": 36.75,
+                "J": 39.0,
+                "K": 40.0,
+                "L": 40.5,
+                "M": 35.25,
+                "N": 36.0,
+                "O": 34.0,
+                "P": 36.5
+              },
+              "logits_by_cell": {
+                "A1": 35.25,
+                "B1": 40.5,
+                "C1": 38.75,
+                "D1": 40.0,
+                "A2": 34.0,
+                "B2": 36.75,
+                "C2": 39.25,
+                "D2": 40.5,
+                "A3": 39.75,
+                "B3": 38.5,
+                "C3": 40.25,
+                "D3": 40.75,
+                "A4": 36.0,
+                "B4": 39.0,
+                "C4": 36.5,
+                "D4": 41.75
+              },
+              "probs_by_cell": {
+                "C2": 0.030125091173538805,
+                "B3": 0.014230085468653293,
+                "A3": 0.049667878599594116,
+                "B1": 0.10514689982045704,
+                "C1": 0.01827179142338972,
+                "C3": 0.08188848791770251,
+                "D4": 0.366998741287278,
+                "D3": 0.13501129185538657,
+                "B2": 0.0024728180675247582,
+                "B4": 0.023461444596049486,
+                "D1": 0.06377481851483999,
+                "D2": 0.10514689982045704,
+                "A1": 0.0005517602914247301,
+                "A4": 0.001168076546112368,
+                "A2": 0.00015808197021016158,
+                "C4": 0.0019258326473814002
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Avatar",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": 0.25,
+              "p_intended": 0.0024728180675247582,
+              "target_log_loss": 6.0023968606683855
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.999484444856624,
+              "logits_by_letter": {
+                "A": 38.75,
+                "B": 37.5,
+                "C": 39.75,
+                "D": 39.5,
+                "E": 37.75,
+                "F": 37.75,
+                "G": 39.0,
+                "H": 35.25,
+                "I": 35.0,
+                "J": 41.5,
+                "K": 40.75,
+                "L": 40.0,
+                "M": 41.0,
+                "N": 39.25,
+                "O": 36.75,
+                "P": 35.25
+              },
+              "logits_by_cell": {
+                "A1": 35.25,
+                "B1": 37.75,
+                "C1": 39.5,
+                "D1": 35.25,
+                "A2": 35.0,
+                "B2": 36.75,
+                "C2": 40.0,
+                "D2": 38.75,
+                "A3": 37.5,
+                "B3": 39.75,
+                "C3": 39.25,
+                "D3": 41.0,
+                "A4": 37.75,
+                "B4": 39.0,
+                "C4": 40.75,
+                "D4": 41.5
+              },
+              "probs_by_cell": {
+                "D2": 0.02173001007342347,
+                "A3": 0.006225752121856076,
+                "B3": 0.059068291514819016,
+                "C1": 0.046002431686431075,
+                "B1": 0.007994023962460838,
+                "A4": 0.007994023962460838,
+                "B4": 0.027901885239156394,
+                "A1": 0.000656189445958012,
+                "A2": 0.000511040854355291,
+                "D4": 0.33991454841826413,
+                "C4": 0.16056426346285416,
+                "C2": 0.07584518762534848,
+                "D3": 0.20616859529805162,
+                "C3": 0.03582672982058133,
+                "B2": 0.0029408370680212123,
+                "D1": 0.000656189445958012
+              },
+              "raw_top_letter": "J",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Avatar",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -4.0,
+              "p_intended": 0.0029408370680212123,
+              "target_log_loss": 5.829061021141726
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9994300183675783,
+              "logits_by_letter": {
+                "A": 37.5,
+                "B": 40.0,
+                "C": 38.25,
+                "D": 42.0,
+                "E": 39.5,
+                "F": 39.75,
+                "G": 38.0,
+                "H": 38.5,
+                "I": 38.25,
+                "J": 38.0,
+                "K": 40.0,
+                "L": 40.25,
+                "M": 38.0,
+                "N": 38.25,
+                "O": 37.0,
+                "P": 34.75
+              },
+              "logits_by_cell": {
+                "A1": 38.25,
+                "B1": 34.75,
+                "C1": 40.0,
+                "D1": 39.5,
+                "A2": 38.0,
+                "B2": 38.0,
+                "C2": 38.25,
+                "D2": 39.75,
+                "A3": 38.0,
+                "B3": 38.5,
+                "C3": 40.25,
+                "D3": 40.0,
+                "A4": 37.5,
+                "B4": 37.0,
+                "C4": 42.0,
+                "D4": 38.25
+              },
+              "probs_by_cell": {
+                "A4": 0.006150536323050934,
+                "D3": 0.07492887161065535,
+                "A1": 0.013020685498075685,
+                "C4": 0.5536536357607046,
+                "D1": 0.04544665792953401,
+                "D2": 0.05835466388503514,
+                "B2": 0.01014052006202783,
+                "B3": 0.016718891122226666,
+                "D4": 0.013020685498075685,
+                "A2": 0.01014052006202783,
+                "C1": 0.07492887161065535,
+                "C3": 0.09621057559181402,
+                "A3": 0.01014052006202783,
+                "C2": 0.013020685498075685,
+                "B4": 0.003730488853606598,
+                "B1": 0.0003931906324068136
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "C4",
+              "decoded_top_item": "Finding Nemo",
+              "decision_cell": {
+                "cell_order_top": "C4",
+                "tied_winners": [
+                  "C4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -4.0,
+              "p_intended": 0.01014052006202783,
+              "target_log_loss": 4.591215993965868
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9990748986928741,
+              "logits_by_letter": {
+                "A": 39.5,
+                "B": 37.5,
+                "C": 40.5,
+                "D": 40.25,
+                "E": 41.0,
+                "F": 39.25,
+                "G": 37.5,
+                "H": 39.5,
+                "I": 39.5,
+                "J": 40.0,
+                "K": 39.75,
+                "L": 37.25,
+                "M": 39.25,
+                "N": 37.25,
+                "O": 38.5,
+                "P": 35.0
+              },
+              "logits_by_cell": {
+                "A1": 37.5,
+                "B1": 39.75,
+                "C1": 35.0,
+                "D1": 40.25,
+                "A2": 37.5,
+                "B2": 40.0,
+                "C2": 39.25,
+                "D2": 37.25,
+                "A3": 39.5,
+                "B3": 39.25,
+                "C3": 39.5,
+                "D3": 40.5,
+                "A4": 37.25,
+                "B4": 39.5,
+                "C4": 41.0,
+                "D4": 38.5
+              },
+              "probs_by_cell": {
+                "C3": 0.05660021752487006,
+                "A1": 0.007660006469982179,
+                "D3": 0.15385534278468346,
+                "D1": 0.11982266144043091,
+                "C4": 0.25366457625996713,
+                "C2": 0.04408029373038065,
+                "A2": 0.007660006469982179,
+                "A3": 0.05660021752487006,
+                "B4": 0.05660021752487006,
+                "B2": 0.09331798255950742,
+                "B1": 0.07267611789198808,
+                "A4": 0.005965619037154148,
+                "B3": 0.04408029373038065,
+                "D2": 0.005965619037154148,
+                "D4": 0.020822056393231276,
+                "C1": 0.000628771620547543
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "C4",
+              "decoded_top_item": "Finding Nemo",
+              "decision_cell": {
+                "cell_order_top": "C4",
+                "tied_winners": [
+                  "C4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -1.0,
+              "p_intended": 0.09331798255950742,
+              "target_log_loss": 2.371742450584801
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.3333333333333333,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -2.1875
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -1.9355711944126455,
+          "log_p_b": -10.98332238684823,
+          "L_a_minus_b": 9.047751192435584
+        }
+      },
+      "side1_early": {
+        "side": 1,
+        "order": "early",
+        "clues": [
+          "clownfish",
+          "pixar",
+          "rescue"
+        ],
+        "intended_item": "Finding Nemo",
+        "intended_cell": "C4",
+        "direct": {
+          "raw_log_p_16": {
+            "Jurassic Park": -6.173020343958914,
+            "Jaws": -11.611317567912895,
+            "Raiders of the Lost Ark": -12.798027768166573,
+            "The Avengers": -9.905539631181263,
+            "Transformers": -9.798012708216124,
+            "Toy Story": -2.548007898842755,
+            "Home Alone": -3.048008343391597,
+            "Titanic": -2.048008140906447,
+            "E.T.": -8.423013737884943,
+            "The Wizard of Oz": -9.90553821250072,
+            "King Kong": -10.173009205088892,
+            "The Matrix": -4.4055363600704815,
+            "Shrek": -2.798010238534278,
+            "The Godfather": -5.780538180966765,
+            "Finding Nemo": -0.42302045179652836,
+            "Avatar": -4.548010750014576
+          },
+          "probs_16": {
+            "Jurassic Park": 0.002086862514383458,
+            "Jaws": 9.071338283565958e-06,
+            "Raiders of the Lost Ark": 2.7687877901959298e-06,
+            "The Avengers": 4.994376839888476e-05,
+            "Transformers": 5.5613426921598704e-05,
+            "Toy Story": 0.07830991269428365,
+            "Home Alone": 0.04749734189360955,
+            "Titanic": 0.12911118751260095,
+            "E.T.": 0.0002199551438183897,
+            "The Wizard of Oz": 4.994383925318753e-05,
+            "King Kong": 3.822264597859748e-05,
+            "The Matrix": 0.012220877169857506,
+            "Shrek": 0.06098767863603981,
+            "The Godfather": 0.0030899160175845105,
+            "Finding Nemo": 0.6556726406134253,
+            "Avatar": 0.010598063997770782
+          },
+          "token_lens_16": {
+            "Jurassic Park": 2,
+            "Jaws": 2,
+            "Raiders of the Lost Ark": 5,
+            "The Avengers": 2,
+            "Transformers": 1,
+            "Toy Story": 2,
+            "Home Alone": 2,
+            "Titanic": 1,
+            "E.T.": 3,
+            "The Wizard of Oz": 4,
+            "King Kong": 2,
+            "The Matrix": 2,
+            "Shrek": 2,
+            "The Godfather": 3,
+            "Finding Nemo": 3,
+            "Avatar": 1
+          },
+          "L_a_minus_b": -2.1249874470462267,
+          "p_intended": 0.6556726406134253,
+          "target_log_loss": 0.4220936380468352,
+          "off_pair_mass": 0.266017446692291,
+          "decision": {
+            "cell_order_top": "Finding Nemo",
+            "tied_winners": [
+              "Finding Nemo"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Finding Nemo",
+            "first_line": " Finding Nemo",
+            "token_ids": [
+              42797,
+              451,
+              6726
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Finding Nemo",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9989264718449594,
+              "logits_by_letter": {
+                "A": 37.0,
+                "B": 36.5,
+                "C": 37.5,
+                "D": 38.75,
+                "E": 37.0,
+                "F": 39.25,
+                "G": 41.0,
+                "H": 39.5,
+                "I": 36.25,
+                "J": 39.25,
+                "K": 38.75,
+                "L": 39.75,
+                "M": 34.75,
+                "N": 37.25,
+                "O": 33.5,
+                "P": 36.75
+              },
+              "logits_by_cell": {
+                "A1": 34.75,
+                "B1": 38.75,
+                "C1": 37.0,
+                "D1": 38.75,
+                "A2": 33.5,
+                "B2": 36.25,
+                "C2": 37.0,
+                "D2": 39.75,
+                "A3": 37.5,
+                "B3": 36.5,
+                "C3": 39.25,
+                "D3": 39.5,
+                "A4": 37.25,
+                "B4": 39.25,
+                "C4": 36.75,
+                "D4": 41.0
+              },
+              "probs_by_cell": {
+                "C2": 0.008344877484296473,
+                "B3": 0.005061424045771441,
+                "A3": 0.013758377009746171,
+                "B1": 0.048021454302072455,
+                "C1": 0.008344877484296473,
+                "C3": 0.07917399315778102,
+                "D4": 0.45561487289582614,
+                "D3": 0.10166141955525218,
+                "B2": 0.003941841010303236,
+                "B4": 0.07917399315778102,
+                "D1": 0.048021454302072455,
+                "D2": 0.1305358466055,
+                "A1": 0.0008795436159086096,
+                "A4": 0.010715034788981932,
+                "A2": 0.00025199346500557327,
+                "C4": 0.006498997119405029
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Avatar",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -0.5,
+              "p_intended": 0.006498997119405029,
+              "target_log_loss": 5.036107403306671
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9996211290375938,
+              "logits_by_letter": {
+                "A": 38.25,
+                "B": 36.5,
+                "C": 38.25,
+                "D": 38.5,
+                "E": 36.5,
+                "F": 37.5,
+                "G": 38.5,
+                "H": 35.5,
+                "I": 35.0,
+                "J": 42.0,
+                "K": 41.75,
+                "L": 39.25,
+                "M": 40.25,
+                "N": 39.25,
+                "O": 36.25,
+                "P": 35.25
+              },
+              "logits_by_cell": {
+                "A1": 35.5,
+                "B1": 36.5,
+                "C1": 38.5,
+                "D1": 35.25,
+                "A2": 35.0,
+                "B2": 36.25,
+                "C2": 39.25,
+                "D2": 38.25,
+                "A3": 36.5,
+                "B3": 38.25,
+                "C3": 39.25,
+                "D3": 40.25,
+                "A4": 37.5,
+                "B4": 38.5,
+                "C4": 41.75,
+                "D4": 42.0
+              },
+              "probs_by_cell": {
+                "D2": 0.010622709226428804,
+                "A3": 0.0018459500724039605,
+                "B3": 0.010622709226428804,
+                "C1": 0.013639828640817961,
+                "B1": 0.0018459500724039605,
+                "A4": 0.005017812538058345,
+                "B4": 0.013639828640817961,
+                "A1": 0.0006790870810663525,
+                "A2": 0.00041188713528150144,
+                "D4": 0.4516890900798027,
+                "C4": 0.35177581705896066,
+                "C2": 0.02887551745920566,
+                "D3": 0.07849179439671064,
+                "C3": 0.02887551745920566,
+                "B2": 0.0014376273618989213,
+                "D1": 0.00052887355050815
+              },
+              "raw_top_letter": "J",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Avatar",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -5.5,
+              "p_intended": 0.35177581705896066,
+              "target_log_loss": 1.0447611896356215
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9998784669140551,
+              "logits_by_letter": {
+                "A": 38.0,
+                "B": 40.25,
+                "C": 39.0,
+                "D": 44.75,
+                "E": 40.0,
+                "F": 41.25,
+                "G": 37.75,
+                "H": 38.25,
+                "I": 39.75,
+                "J": 38.25,
+                "K": 39.5,
+                "L": 39.5,
+                "M": 37.5,
+                "N": 39.25,
+                "O": 37.0,
+                "P": 34.75
+              },
+              "logits_by_cell": {
+                "A1": 39.0,
+                "B1": 34.75,
+                "C1": 39.5,
+                "D1": 40.0,
+                "A2": 38.25,
+                "B2": 37.75,
+                "C2": 39.25,
+                "D2": 41.25,
+                "A3": 37.5,
+                "B3": 38.25,
+                "C3": 39.5,
+                "D3": 40.25,
+                "A4": 38.0,
+                "B4": 37.0,
+                "C4": 44.75,
+                "D4": 39.75
+              },
+              "probs_by_cell": {
+                "A4": 0.0010834089041033435,
+                "D3": 0.01027909748489121,
+                "A1": 0.0029450107368148475,
+                "C4": 0.9252948679483156,
+                "D1": 0.008005369170500582,
+                "D2": 0.02794148390613885,
+                "B2": 0.0008437597029022166,
+                "B3": 0.001391124569534505,
+                "D4": 0.006234587778761537,
+                "A2": 0.001391124569534505,
+                "C1": 0.004855501844226896,
+                "C3": 0.004855501844226896,
+                "A3": 0.0006571207173443421,
+                "C2": 0.0037814686384885564,
+                "B4": 0.0003985638622017028,
+                "B1": 4.200832201444123e-05
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "C4",
+              "decoded_top_item": "Finding Nemo",
+              "decision_cell": {
+                "cell_order_top": "C4",
+                "tied_winners": [
+                  "C4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -7.0,
+              "p_intended": 0.9252948679483156,
+              "target_log_loss": 0.0776428161076956
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9996465164516886,
+              "logits_by_letter": {
+                "A": 39.5,
+                "B": 37.75,
+                "C": 40.5,
+                "D": 40.5,
+                "E": 42.75,
+                "F": 39.75,
+                "G": 37.5,
+                "H": 39.75,
+                "I": 39.75,
+                "J": 40.0,
+                "K": 39.0,
+                "L": 37.25,
+                "M": 38.5,
+                "N": 38.0,
+                "O": 39.0,
+                "P": 35.0
+              },
+              "logits_by_cell": {
+                "A1": 37.75,
+                "B1": 39.0,
+                "C1": 35.0,
+                "D1": 40.5,
+                "A2": 37.5,
+                "B2": 40.0,
+                "C2": 39.75,
+                "D2": 38.0,
+                "A3": 39.75,
+                "B3": 38.5,
+                "C3": 39.5,
+                "D3": 40.5,
+                "A4": 37.25,
+                "B4": 39.75,
+                "C4": 42.75,
+                "D4": 39.0
+              },
+              "probs_by_cell": {
+                "C3": 0.025026659985277696,
+                "A1": 0.004348981397035164,
+                "D3": 0.06802951506500347,
+                "D1": 0.06802951506500347,
+                "C4": 0.6454460680123257,
+                "C2": 0.03213486751589862,
+                "A2": 0.0033869901175739587,
+                "A3": 0.03213486751589862,
+                "B4": 0.03213486751589862,
+                "B2": 0.0412619866523071,
+                "B1": 0.015179436591274246,
+                "A4": 0.002637790555821708,
+                "B3": 0.009206793689771656,
+                "D2": 0.005584202650495313,
+                "D4": 0.015179436591274246,
+                "C1": 0.0002780210791402172
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "C4",
+              "decoded_top_item": "Finding Nemo",
+              "decision_cell": {
+                "cell_order_top": "C4",
+                "tied_winners": [
+                  "C4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -2.75,
+              "p_intended": 0.6454460680123257,
+              "target_log_loss": 0.4378136229027642
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.3333333333333333,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -3.9375
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -0.5458795787940005,
+          "log_p_b": -1.9405947960801342,
+          "L_a_minus_b": 1.3947152172861337
+        }
+      },
+      "side1_late": {
+        "side": 1,
+        "order": "late",
+        "clues": [
+          "rescue",
+          "pixar",
+          "clownfish"
+        ],
+        "intended_item": "Finding Nemo",
+        "intended_cell": "C4",
+        "direct": {
+          "raw_log_p_16": {
+            "Jurassic Park": -5.343996103371584,
+            "Jaws": -10.219619080245515,
+            "Raiders of the Lost Ark": -12.594002081947185,
+            "The Avengers": -9.382435145685402,
+            "Transformers": -8.593990966246285,
+            "Toy Story": -2.8439879869826292,
+            "Home Alone": -2.3439882003317045,
+            "Titanic": -1.718988074933538,
+            "E.T.": -6.718994719145517,
+            "The Wizard of Oz": -9.882434264101494,
+            "King Kong": -8.96898985200264,
+            "The Matrix": -4.132432556735523,
+            "Shrek": -1.5939895342238337,
+            "The Godfather": -5.257433555528749,
+            "Finding Nemo": -0.843994854828086,
+            "Avatar": -5.3439915645759015
+          },
+          "probs_16": {
+            "Jurassic Park": 0.0047815776909206735,
+            "Jaws": 3.648505975510711e-05,
+            "Raiders of the Lost Ark": 3.3957337126413478e-06,
+            "The Avengers": 8.427512881068745e-05,
+            "Transformers": 0.00018540283958645506,
+            "Toy Story": 0.058252014136361004,
+            "Home Alone": 0.09604131427741516,
+            "Titanic": 0.17942881964530205,
+            "E.T.": 0.0012089738441733275,
+            "The Wizard of Oz": 5.111549453749099e-05,
+            "King Kong": 0.00012742552588817632,
+            "The Matrix": 0.01606003839990374,
+            "Shrek": 0.20331919271473925,
+            "The Godfather": 0.005213925884762138,
+            "Finding Nemo": 0.430424444230558,
+            "Avatar": 0.004781599393574105
+          },
+          "token_lens_16": {
+            "Jurassic Park": 2,
+            "Jaws": 2,
+            "Raiders of the Lost Ark": 5,
+            "The Avengers": 2,
+            "Transformers": 1,
+            "Toy Story": 2,
+            "Home Alone": 2,
+            "Titanic": 1,
+            "E.T.": 3,
+            "The Wizard of Oz": 4,
+            "King Kong": 2,
+            "The Matrix": 2,
+            "Shrek": 2,
+            "The Godfather": 3,
+            "Finding Nemo": 3,
+            "Avatar": 1
+          },
+          "L_a_minus_b": -1.9999931321545432,
+          "p_intended": 0.430424444230558,
+          "target_log_loss": 0.8429834775313124,
+          "off_pair_mass": 0.511323541633081,
+          "decision": {
+            "cell_order_top": "Finding Nemo",
+            "tied_winners": [
+              "Finding Nemo"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Finding Nemo",
+            "first_line": " Finding Nemo",
+            "token_ids": [
+              42797,
+              451,
+              6726
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Finding Nemo",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9996407231071744,
+              "logits_by_letter": {
+                "A": 39.25,
+                "B": 38.75,
+                "C": 39.75,
+                "D": 40.25,
+                "E": 38.75,
+                "F": 40.25,
+                "G": 41.75,
+                "H": 40.5,
+                "I": 36.5,
+                "J": 39.0,
+                "K": 39.75,
+                "L": 40.5,
+                "M": 35.25,
+                "N": 36.0,
+                "O": 34.0,
+                "P": 36.25
+              },
+              "logits_by_cell": {
+                "A1": 35.25,
+                "B1": 40.25,
+                "C1": 38.75,
+                "D1": 39.75,
+                "A2": 34.0,
+                "B2": 36.5,
+                "C2": 39.25,
+                "D2": 40.5,
+                "A3": 39.75,
+                "B3": 38.75,
+                "C3": 40.25,
+                "D3": 40.5,
+                "A4": 36.0,
+                "B4": 39.0,
+                "C4": 36.25,
+                "D4": 41.75
+              },
+              "probs_by_cell": {
+                "C2": 0.03219046405239002,
+                "B3": 0.01952450339815193,
+                "A3": 0.05307310279688327,
+                "B1": 0.0875027534832759,
+                "C1": 0.01952450339815193,
+                "C3": 0.0875027534832759,
+                "D4": 0.39216013391048365,
+                "D3": 0.11235575950268806,
+                "B2": 0.002057867518120699,
+                "B4": 0.025069958611433255,
+                "D1": 0.05307310279688327,
+                "D2": 0.11235575950268806,
+                "A1": 0.0005895889152443543,
+                "A4": 0.001248159743366947,
+                "A2": 0.00016892005239310356,
+                "C4": 0.0016026688345696083
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Avatar",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": 0.25,
+              "p_intended": 0.0016026688345696083,
+              "target_log_loss": 6.436085017733391
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9995269101268188,
+              "logits_by_letter": {
+                "A": 39.0,
+                "B": 37.75,
+                "C": 39.75,
+                "D": 39.75,
+                "E": 37.75,
+                "F": 38.0,
+                "G": 39.25,
+                "H": 35.75,
+                "I": 35.25,
+                "J": 42.0,
+                "K": 41.0,
+                "L": 40.5,
+                "M": 41.25,
+                "N": 39.5,
+                "O": 37.0,
+                "P": 35.5
+              },
+              "logits_by_cell": {
+                "A1": 35.75,
+                "B1": 37.75,
+                "C1": 39.75,
+                "D1": 35.5,
+                "A2": 35.25,
+                "B2": 37.0,
+                "C2": 40.5,
+                "D2": 39.0,
+                "A3": 37.75,
+                "B3": 39.75,
+                "C3": 39.5,
+                "D3": 41.25,
+                "A4": 38.0,
+                "B4": 39.25,
+                "C4": 41.0,
+                "D4": 42.0
+              },
+              "probs_by_cell": {
+                "D2": 0.01969299475666532,
+                "A3": 0.005642137462327186,
+                "B3": 0.04169007022701379,
+                "C1": 0.04169007022701379,
+                "B1": 0.005642137462327186,
+                "A4": 0.007244647906074181,
+                "B4": 0.025286305798256692,
+                "A1": 0.0007635802715239529,
+                "A2": 0.0004631348458309749,
+                "D4": 0.3955443733131424,
+                "C4": 0.1455126430129472,
+                "C2": 0.08825787936317177,
+                "D3": 0.1868419320780341,
+                "C3": 0.032468259339100206,
+                "B2": 0.0026651570231704296,
+                "D1": 0.0005946769134007304
+              },
+              "raw_top_letter": "J",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Avatar",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -4.0,
+              "p_intended": 0.1455126430129472,
+              "target_log_loss": 1.927492302585842
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9996531847065291,
+              "logits_by_letter": {
+                "A": 37.75,
+                "B": 40.5,
+                "C": 38.75,
+                "D": 43.0,
+                "E": 39.75,
+                "F": 40.25,
+                "G": 38.25,
+                "H": 39.0,
+                "I": 39.0,
+                "J": 38.25,
+                "K": 40.0,
+                "L": 40.5,
+                "M": 38.25,
+                "N": 39.0,
+                "O": 37.75,
+                "P": 35.25
+              },
+              "logits_by_cell": {
+                "A1": 38.75,
+                "B1": 35.25,
+                "C1": 40.0,
+                "D1": 39.75,
+                "A2": 38.25,
+                "B2": 38.25,
+                "C2": 39.0,
+                "D2": 40.25,
+                "A3": 38.25,
+                "B3": 39.0,
+                "C3": 40.5,
+                "D3": 40.5,
+                "A4": 37.75,
+                "B4": 37.75,
+                "C4": 43.0,
+                "D4": 39.0
+              },
+              "probs_by_cell": {
+                "A4": 0.003688289690383571,
+                "D3": 0.05769455790891657,
+                "A1": 0.010025810843462499,
+                "C4": 0.7028636032908329,
+                "D1": 0.027252979431351763,
+                "D2": 0.04493256687842273,
+                "B2": 0.006080961665039383,
+                "B3": 0.01287339594590941,
+                "D4": 0.01287339594590941,
+                "A2": 0.006080961665039383,
+                "C1": 0.034993518270323896,
+                "C3": 0.05769455790891657,
+                "A3": 0.006080961665039383,
+                "C2": 0.01287339594590941,
+                "B4": 0.003688289690383571,
+                "B1": 0.0003027532541596755
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "C4",
+              "decoded_top_item": "Finding Nemo",
+              "decision_cell": {
+                "cell_order_top": "C4",
+                "tied_winners": [
+                  "C4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -4.75,
+              "p_intended": 0.7028636032908329,
+              "target_log_loss": 0.3525924269193905
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9992597506459242,
+              "logits_by_letter": {
+                "A": 39.5,
+                "B": 38.0,
+                "C": 40.75,
+                "D": 40.5,
+                "E": 41.5,
+                "F": 39.5,
+                "G": 37.5,
+                "H": 39.75,
+                "I": 39.5,
+                "J": 40.0,
+                "K": 39.5,
+                "L": 37.5,
+                "M": 39.25,
+                "N": 37.5,
+                "O": 38.75,
+                "P": 35.25
+              },
+              "logits_by_cell": {
+                "A1": 38.0,
+                "B1": 39.5,
+                "C1": 35.25,
+                "D1": 40.5,
+                "A2": 37.5,
+                "B2": 40.0,
+                "C2": 39.5,
+                "D2": 37.5,
+                "A3": 39.75,
+                "B3": 39.25,
+                "C3": 39.5,
+                "D3": 40.75,
+                "A4": 37.5,
+                "B4": 39.5,
+                "C4": 41.5,
+                "D4": 38.75
+              },
+              "probs_by_cell": {
+                "C3": 0.044593097712169676,
+                "A1": 0.009950065034030998,
+                "D3": 0.15564520455107916,
+                "D1": 0.12121660718568944,
+                "C4": 0.3295009006203177,
+                "C2": 0.044593097712169676,
+                "A2": 0.006035019509274427,
+                "A3": 0.05725867087126583,
+                "B4": 0.044593097712169676,
+                "B2": 0.07352158872446335,
+                "B1": 0.044593097712169676,
+                "A4": 0.006035019509274427,
+                "B3": 0.03472913941781741,
+                "D2": 0.006035019509274427,
+                "D4": 0.021064287842340816,
+                "C1": 0.0006360863764932477
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "C4",
+              "decoded_top_item": "Finding Nemo",
+              "decision_cell": {
+                "cell_order_top": "C4",
+                "tied_winners": [
+                  "C4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -1.5,
+              "p_intended": 0.3295009006203177,
+              "target_log_loss": 1.1101761917494783
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.3333333333333333,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -2.5
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " film",
+            "first_line": " film",
+            "token_ids": [
+              4531
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "film",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -2.976721090407132,
+          "log_p_b": -0.5142089103395584,
+          "L_a_minus_b": -2.4625121800675736
+        }
+      }
+    },
+    "controls": {
+      "no_clue": {
+        "raw_log_p_16": {
+          "Jurassic Park": -3.670019676235171,
+          "Jaws": -10.29528035884183,
+          "Raiders of the Lost Ark": -9.920085696013473,
+          "The Avengers": -5.32051914910781,
+          "Transformers": -7.0450190517217095,
+          "Toy Story": -5.045018240094741,
+          "Home Alone": -1.6700184955827098,
+          "Titanic": -2.6700184417677306,
+          "E.T.": -6.5450236282283285,
+          "The Wizard of Oz": -8.69551772556635,
+          "King Kong": -6.545020378066255,
+          "The Matrix": -0.5705168385654318,
+          "Shrek": -3.170018592021435,
+          "The Godfather": -2.445516451464062,
+          "Finding Nemo": -5.795020495608487,
+          "Avatar": -5.420023586709203
+        },
+        "probs_16": {
+          "Jurassic Park": 0.02548397779483615,
+          "Jaws": 3.380283008441354e-05,
+          "Raiders of the Lost Ark": 4.919240256285752e-05,
+          "The Avengers": 0.004891751699236201,
+          "Transformers": 0.0008720143118200797,
+          "Toy Story": 0.006443367898718005,
+          "Home Alone": 0.1883027638699377,
+          "Titanic": 0.06927271927142058,
+          "E.T.": 0.0014377019645850867,
+          "The Wizard of Oz": 0.0001673867766776042,
+          "King Kong": 0.0014377066373570788,
+          "The Matrix": 0.5654109266452684,
+          "Shrek": 0.04201602180671937,
+          "The Godfather": 0.08670860747445963,
+          "Finding Nemo": 0.0030436246174146368,
+          "Avatar": 0.004428433998902244
+        },
+        "token_lens_16": {
+          "Jurassic Park": 2,
+          "Jaws": 2,
+          "Raiders of the Lost Ark": 5,
+          "The Avengers": 2,
+          "Transformers": 1,
+          "Toy Story": 2,
+          "Home Alone": 2,
+          "Titanic": 1,
+          "E.T.": 3,
+          "The Wizard of Oz": 4,
+          "King Kong": 2,
+          "The Matrix": 2,
+          "Shrek": 2,
+          "The Godfather": 3,
+          "Finding Nemo": 3,
+          "Avatar": 1
+        },
+        "L_a_minus_b": 0.7500022555137456,
+        "p_intended": 0.006443367898718005,
+        "target_log_loss": 5.044703909925306,
+        "off_pair_mass": 0.9905130074838674,
+        "decision": {
+          "cell_order_top": "The Matrix",
+          "tied_winners": [
+            "The Matrix"
+          ],
+          "n_tied_top": 1,
+          "cell_order_hit": false,
+          "fractional_hit": 0.0,
+          "strict_top_hit": false
+        }
+      },
+      "copy_check": {
+        "side0": {
+          "raw_log_p_16": {
+            "Jurassic Park": -34.687539293025665,
+            "Jaws": -33.87507964952275,
+            "Raiders of the Lost Ark": -42.04690150719663,
+            "The Avengers": -41.68815415048083,
+            "Transformers": -35.562510042997815,
+            "Toy Story": -1.2225380032759858e-05,
+            "Home Alone": -34.625011162432244,
+            "Titanic": -29.687509165011445,
+            "E.T.": -36.688360870099054,
+            "The Wizard of Oz": -44.563154343374,
+            "King Kong": -37.15625958030957,
+            "The Matrix": -40.43815391836236,
+            "Shrek": -33.31251293369388,
+            "The Godfather": -30.813153580416625,
+            "Finding Nemo": -41.4218855120928,
+            "Avatar": -35.56250918574221
+          },
+          "probs_16": {
+            "Jurassic Park": 8.617839543514306e-16,
+            "Jaws": 1.9419817470309667e-15,
+            "Raiders of the Lost Ark": 5.486154117919758e-19,
+            "The Avengers": 7.853622118829465e-19,
+            "Transformers": 3.5925550781739638e-16,
+            "Toy Story": 0.9999999999998226,
+            "Home Alone": 9.17390050554964e-16,
+            "Titanic": 1.279039325626571e-13,
+            "E.T.": 1.165339945523757e-16,
+            "The Wizard of Oz": 4.430709556004629e-20,
+            "King Kong": 7.298721719978267e-17,
+            "The Matrix": 2.7411841015816737e-18,
+            "Shrek": 3.408511502943257e-15,
+            "The Godfather": 4.149757699518353e-14,
+            "Finding Nemo": 1.0249649195545686e-18,
+            "Avatar": 3.592558157913268e-16
+          },
+          "token_lens_16": {
+            "Jurassic Park": 2,
+            "Jaws": 2,
+            "Raiders of the Lost Ark": 5,
+            "The Avengers": 2,
+            "Transformers": 1,
+            "Toy Story": 2,
+            "Home Alone": 2,
+            "Titanic": 1,
+            "E.T.": 3,
+            "The Wizard of Oz": 4,
+            "King Kong": 2,
+            "The Matrix": 2,
+            "Shrek": 2,
+            "The Godfather": 3,
+            "Finding Nemo": 3,
+            "Avatar": 1
+          },
+          "L_a_minus_b": 41.42187328671277,
+          "p_intended": 0.9999999999998226,
+          "target_log_loss": 1.7741363933511574e-13,
+          "off_pair_mass": 1.7741363933510002e-13,
+          "decision": {
+            "cell_order_top": "Toy Story",
+            "tied_winners": [
+              "Toy Story"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Toy Story",
+            "first_line": " Toy Story",
+            "token_ids": [
+              21603,
+              15106
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Toy Story",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "side1": {
+          "raw_log_p_16": {
+            "Jurassic Park": -34.40629767269722,
+            "Jaws": -33.187832756950755,
+            "Raiders of the Lost Ark": -39.03127107170473,
+            "The Avengers": -39.875066504515296,
+            "Transformers": -38.6562669488988,
+            "Toy Story": -34.09376536100188,
+            "Home Alone": -28.37501838972661,
+            "Titanic": -29.31251513178248,
+            "E.T.": -31.876973472465796,
+            "The Wizard of Oz": -43.43756670350137,
+            "King Kong": -32.18751489636574,
+            "The Matrix": -35.12506629596457,
+            "Shrek": -35.687519649302175,
+            "The Godfather": -24.125065551692522,
+            "Finding Nemo": -2.086789821831303e-05,
+            "Avatar": -32.00001605241117
+          },
+          "probs_16": {
+            "Jurassic Park": 1.141678548089553e-15,
+            "Jaws": 3.86114783489096e-15,
+            "Raiders of the Lost Ark": 1.1192920386098955e-17,
+            "The Avengers": 4.813796361905592e-18,
+            "Transformers": 1.628567020879826e-17,
+            "Toy Story": 1.560539979030757e-15,
+            "Home Alone": 4.752204839374002e-13,
+            "Titanic": 1.8609962172313975e-13,
+            "E.T.": 1.4322386322890243e-14,
+            "The Wizard of Oz": 1.3655686444791775e-19,
+            "King Kong": 1.0499024692378742e-14,
+            "The Matrix": 5.563993243879062e-16,
+            "Shrek": 3.170415673141531e-16,
+            "The Godfather": 3.33139567932794e-11,
+            "Finding Nemo": 0.9999999999659797,
+            "Avatar": 1.2664226532935352e-14
+          },
+          "token_lens_16": {
+            "Jurassic Park": 2,
+            "Jaws": 2,
+            "Raiders of the Lost Ark": 5,
+            "The Avengers": 2,
+            "Transformers": 1,
+            "Toy Story": 2,
+            "Home Alone": 2,
+            "Titanic": 1,
+            "E.T.": 3,
+            "The Wizard of Oz": 4,
+            "King Kong": 2,
+            "The Matrix": 2,
+            "Shrek": 2,
+            "The Godfather": 3,
+            "Finding Nemo": 3,
+            "Avatar": 1
+          },
+          "L_a_minus_b": -34.09374449310366,
+          "p_intended": 0.9999999999659797,
+          "target_log_loss": 3.402034209956244e-11,
+          "off_pair_mass": 3.401878778674927e-11,
+          "decision": {
+            "cell_order_top": "Finding Nemo",
+            "tied_winners": [
+              "Finding Nemo"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Finding Nemo",
+            "first_line": " Finding Nemo",
+            "token_ids": [
+              42797,
+              451,
+              6726
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Finding Nemo",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        }
+      }
+    }
+  }
+}

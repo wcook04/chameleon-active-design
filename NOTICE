@@ -1,0 +1,70 @@
+Chameleon Active Design
+Copyright 2026 Will Cook
+
+The hidden-word game The Chameleon was designed by Rikki Tahta and published by
+Big Potato Games.
+  https://bigpotato.com/products/the-chameleon
+  https://www.sutherlandshire.nsw.gov.au/__data/assets/pdf_file/0037/77887/Chameleon-rulebook.pdf
+
+The full-board study uses six topic grids transcribed from the rulebook and
+photographs of cards, with two code-card mappings. Six supplementary grids
+are included for earlier pilot work. Sealed accusations followed by a second
+ballot are a research adaptation.
+
+The strategic clue study credits Mustafa O. Karabag, Jan Sobotka and Ufuk
+Topcu's Chameleon experiments and Adar Avsian and Larry Heck's SNEAK protocol
+for evaluating a message with an informed ally and an uninformed listener.
+  https://arxiv.org/abs/2501.19398v2
+  https://arxiv.org/abs/2603.29846v2
+
+The active-design work credits Daniel R. Cavagnaro, Jay I Myung, Mark A. Pitt
+and Janne V. Kujala's mutual-information design, Noémi Éltető, Nathaniel D. Daw,
+Kimberly L. Stachenfeld and Kevin J. Miller's ATLAS, and Surya Shetty and Ulisses
+Braga-Neto's LLM-IDEA. The candidate-expansion benchmark credits Kevin Murphy's
+Model Discovery Agent and JooKyung Yuh and colleagues' Bayesian Model Discovery.
+  https://pubmed.ncbi.nlm.nih.gov/20028226/
+  https://arxiv.org/html/2606.12386v1
+  https://arxiv.org/abs/2610.11253v1
+  https://arxiv.org/abs/2608.09696v5
+  https://arxiv.org/abs/2610.25747v1
+
+The readout and intervention work credits Daniel Balcells and colleagues for
+belief-state probing, Andrew and William Gao for key/value experiments, and
+Reya Dawlah and colleagues for testing role binding separately from verbal
+reports. The depth diagnostics draw on backpatching by Eden Biran and colleagues
+and the frozen control of Michael A. Lepori, Michael C. Mozer and Asma
+Ghandeharioun. Mozer and colleagues' Recirculation inspired the previous-token
+feedback variant.
+  https://arxiv.org/abs/2609.17376
+  https://arxiv.org/html/2611.05344v1
+  https://arxiv.org/abs/2611.19176
+  https://aclanthology.org/2024.emnlp-main.781/
+  https://aclanthology.org/2025.naacl-long.155/
+  https://arxiv.org/abs/2608.17981v3
+
+Cross-model transfer credits Vivien Cheng, Jerry Liu, Morris Yau and Chris Ré's
+Plato's Key and Sergei Parfenov's small-model replication. Will Cook's
+Naming Monday, Looking Up Thursday (month-swap-study, v0.1.16) supplies the
+shared-prefix naming/action comparison and the answer-gradient control.
+Its README, reproduction guide and artifact inventory also serve as the
+documentation model for this repository. Its Git-tracked file role checker
+also informs this repository's layout check.
+The research report adapts the predecessor paper's LaTeX presentation.
+  https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+  https://github.com/P0rt/platos-key-small-models
+  https://github.com/wcook04/month-swap-study/blob/v0.1.16/README.md
+  https://github.com/wcook04/month-swap-study/blob/v0.1.16/case-studies/fact-control.md
+  https://github.com/wcook04/month-swap-study/blob/v0.1.16/scripts/check_layout.py
+  https://github.com/wcook04/month-swap-study/blob/v0.1.16/paper/month-swaps.tex
+
+Model experiments use open-weight checkpoints from their respective publishers.
+The checkpoint licenses and attribution terms apply to the upstream releases.
+Model weights are obtained separately.
+  Qwen: https://huggingface.co/Qwen/Qwen2.5-0.5B
+  Qwen: https://huggingface.co/Qwen/Qwen3-1.7B
+  Qwen: https://huggingface.co/Qwen/Qwen3-4B
+  Hugging Face: https://huggingface.co/HuggingFaceTB/SmolLM2-360M
+  Google: https://huggingface.co/google/gemma-4-E2B-it
+
+See docs/related-work.md for the methodological links and CITATION.cff for
+machine-readable citation metadata.

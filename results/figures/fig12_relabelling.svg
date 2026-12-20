@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 308" width="1020" height="308" style="background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;">
+<title>Two presentations of the same Countries history</title>
+<desc>Solid outlines identify the model's most probable answer. Dashed outlines identify the target. Each cell contains the item, its response letter and that letter's probability.</desc>
+<rect width="1020" height="308" fill="#fff"/>
+<text x="10.0" y="23.0" text-anchor="start" font-size="22" fill="#10283f" font-weight="700">Same clues   /   Spanish, football, semifinal</text>
+<text x="1007.0" y="23.0" text-anchor="end" font-size="18" fill="#92400e">Dashed outline marks the intended item</text>
+<text x="10.0" y="55.0" text-anchor="start" font-size="19" fill="#10283f" font-weight="700">Layout 1</text>
+<text x="494.0" y="55.0" text-anchor="end" font-size="19" fill="#1d4ed8" font-weight="700">Top answer   K  /  South Korea</text>
+<rect x="10" y="69" width="484" height="216" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="10.0" y1="123.0" x2="494.0" y2="123.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="131.0" y1="69.0" x2="131.0" y2="285.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="10.0" y1="177.0" x2="494.0" y2="177.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="252.0" y1="69.0" x2="252.0" y2="285.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="10.0" y1="231.0" x2="494.0" y2="231.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="373.0" y1="69.0" x2="373.0" y2="285.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="70.5" y="90.0" text-anchor="middle" font-size="16" fill="#10283f">New Zealand</text>
+<text x="70.5" y="111.0" text-anchor="middle" font-size="16" fill="#10283f">G   &lt;0.1%</text>
+<rect x="133" y="71" width="117" height="50" fill="#fffbeb" stroke="#92400e" stroke-width="2.5" stroke-dasharray="6,4"/>
+<text x="191.5" y="90.0" text-anchor="middle" font-size="16" fill="#92400e" font-weight="700">Argentina</text>
+<text x="191.5" y="111.0" text-anchor="middle" font-size="16" fill="#92400e">M   &lt;0.1%</text>
+<text x="312.5" y="90.0" text-anchor="middle" font-size="16" fill="#10283f">Thailand</text>
+<text x="312.5" y="111.0" text-anchor="middle" font-size="16" fill="#10283f">A   &lt;0.1%</text>
+<text x="433.5" y="90.0" text-anchor="middle" font-size="16" fill="#10283f">Kenya</text>
+<text x="433.5" y="111.0" text-anchor="middle" font-size="16" fill="#10283f">J   0.6%</text>
+<text x="70.5" y="144.0" text-anchor="middle" font-size="16" fill="#10283f">Morocco</text>
+<text x="70.5" y="165.0" text-anchor="middle" font-size="16" fill="#10283f">C   0.2%</text>
+<text x="191.5" y="144.0" text-anchor="middle" font-size="16" fill="#10283f">Saudi Arabia</text>
+<text x="191.5" y="165.0" text-anchor="middle" font-size="16" fill="#10283f">E   0.1%</text>
+<text x="312.5" y="144.0" text-anchor="middle" font-size="16" fill="#10283f">Turkey</text>
+<text x="312.5" y="165.0" text-anchor="middle" font-size="16" fill="#10283f">L   0.6%</text>
+<text x="433.5" y="144.0" text-anchor="middle" font-size="16" fill="#10283f">Greece</text>
+<text x="433.5" y="165.0" text-anchor="middle" font-size="16" fill="#10283f">D   2.8%</text>
+<text x="70.5" y="198.0" text-anchor="middle" font-size="16" fill="#10283f">Ukraine</text>
+<text x="70.5" y="219.0" text-anchor="middle" font-size="16" fill="#10283f">N   &lt;0.1%</text>
+<text x="191.5" y="198.0" text-anchor="middle" font-size="16" fill="#10283f">Jamaica</text>
+<text x="191.5" y="219.0" text-anchor="middle" font-size="16" fill="#10283f">B   &lt;0.1%</text>
+<text x="312.5" y="198.0" text-anchor="middle" font-size="16" fill="#10283f">Pakistan</text>
+<text x="312.5" y="219.0" text-anchor="middle" font-size="16" fill="#10283f">P   0.1%</text>
+<rect x="375" y="179" width="117" height="50" fill="#e6efff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="433.5" y="198.0" text-anchor="middle" font-size="16" fill="#1d4ed8" font-weight="700">South Korea</text>
+<text x="433.5" y="219.0" text-anchor="middle" font-size="16" fill="#1d4ed8">K   92.7%</text>
+<text x="70.5" y="252.0" text-anchor="middle" font-size="16" fill="#10283f">Iceland</text>
+<text x="70.5" y="273.0" text-anchor="middle" font-size="16" fill="#10283f">I   &lt;0.1%</text>
+<text x="191.5" y="252.0" text-anchor="middle" font-size="16" fill="#10283f">Ireland</text>
+<text x="191.5" y="273.0" text-anchor="middle" font-size="16" fill="#10283f">F   0.1%</text>
+<text x="312.5" y="252.0" text-anchor="middle" font-size="16" fill="#10283f">South Africa</text>
+<text x="312.5" y="273.0" text-anchor="middle" font-size="16" fill="#10283f">O   0.3%</text>
+<text x="433.5" y="252.0" text-anchor="middle" font-size="16" fill="#10283f">Vatican City</text>
+<text x="433.5" y="273.0" text-anchor="middle" font-size="16" fill="#10283f">H   2.2%</text>
+<text x="524.0" y="55.0" text-anchor="start" font-size="19" fill="#10283f" font-weight="700">Layout 2</text>
+<text x="1008.0" y="55.0" text-anchor="end" font-size="19" fill="#1d4ed8" font-weight="700">Top answer   K  /  Morocco</text>
+<rect x="524" y="69" width="484" height="216" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="524.0" y1="123.0" x2="1008.0" y2="123.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="645.0" y1="69.0" x2="645.0" y2="285.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="524.0" y1="177.0" x2="1008.0" y2="177.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="766.0" y1="69.0" x2="766.0" y2="285.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="524.0" y1="231.0" x2="1008.0" y2="231.0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="887.0" y1="69.0" x2="887.0" y2="285.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="584.5" y="90.0" text-anchor="middle" font-size="16" fill="#10283f">New Zealand</text>
+<text x="584.5" y="111.0" text-anchor="middle" font-size="16" fill="#10283f">H   &lt;0.1%</text>
+<rect x="647" y="71" width="117" height="50" fill="#fffbeb" stroke="#92400e" stroke-width="2.5" stroke-dasharray="6,4"/>
+<text x="705.5" y="90.0" text-anchor="middle" font-size="16" fill="#92400e" font-weight="700">Argentina</text>
+<text x="705.5" y="111.0" text-anchor="middle" font-size="16" fill="#92400e">B   &lt;0.1%</text>
+<text x="826.5" y="90.0" text-anchor="middle" font-size="16" fill="#10283f">Thailand</text>
+<text x="826.5" y="111.0" text-anchor="middle" font-size="16" fill="#10283f">L   3.4%</text>
+<text x="947.5" y="90.0" text-anchor="middle" font-size="16" fill="#10283f">Kenya</text>
+<text x="947.5" y="111.0" text-anchor="middle" font-size="16" fill="#10283f">J   5.6%</text>
+<rect x="526" y="125" width="117" height="50" fill="#e6efff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="584.5" y="144.0" text-anchor="middle" font-size="16" fill="#1d4ed8" font-weight="700">Morocco</text>
+<text x="584.5" y="165.0" text-anchor="middle" font-size="16" fill="#1d4ed8">K   52.8%</text>
+<text x="705.5" y="144.0" text-anchor="middle" font-size="16" fill="#10283f">Saudi Arabia</text>
+<text x="705.5" y="165.0" text-anchor="middle" font-size="16" fill="#10283f">P   0.4%</text>
+<text x="826.5" y="144.0" text-anchor="middle" font-size="16" fill="#10283f">Turkey</text>
+<text x="826.5" y="165.0" text-anchor="middle" font-size="16" fill="#10283f">G   1.6%</text>
+<text x="947.5" y="144.0" text-anchor="middle" font-size="16" fill="#10283f">Greece</text>
+<text x="947.5" y="165.0" text-anchor="middle" font-size="16" fill="#10283f">A   &lt;0.1%</text>
+<text x="584.5" y="198.0" text-anchor="middle" font-size="16" fill="#10283f">Ukraine</text>
+<text x="584.5" y="219.0" text-anchor="middle" font-size="16" fill="#10283f">D   5.6%</text>
+<text x="705.5" y="198.0" text-anchor="middle" font-size="16" fill="#10283f">Jamaica</text>
+<text x="705.5" y="219.0" text-anchor="middle" font-size="16" fill="#10283f">E   0.1%</text>
+<text x="826.5" y="198.0" text-anchor="middle" font-size="16" fill="#10283f">Pakistan</text>
+<text x="826.5" y="219.0" text-anchor="middle" font-size="16" fill="#10283f">O   1.2%</text>
+<text x="947.5" y="198.0" text-anchor="middle" font-size="16" fill="#10283f">South Korea</text>
+<text x="947.5" y="219.0" text-anchor="middle" font-size="16" fill="#10283f">I   0.8%</text>
+<text x="584.5" y="252.0" text-anchor="middle" font-size="16" fill="#10283f">Iceland</text>
+<text x="584.5" y="273.0" text-anchor="middle" font-size="16" fill="#10283f">F   0.6%</text>
+<text x="705.5" y="252.0" text-anchor="middle" font-size="16" fill="#10283f">Ireland</text>
+<text x="705.5" y="273.0" text-anchor="middle" font-size="16" fill="#10283f">N   0.5%</text>
+<text x="826.5" y="252.0" text-anchor="middle" font-size="16" fill="#10283f">South Africa</text>
+<text x="826.5" y="273.0" text-anchor="middle" font-size="16" fill="#10283f">C   2.6%</text>
+<text x="947.5" y="252.0" text-anchor="middle" font-size="16" fill="#10283f">Vatican City</text>
+<text x="947.5" y="273.0" text-anchor="middle" font-size="16" fill="#10283f">M   24.9%</text>
+</svg>

@@ -1,0 +1,375 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.86in,vmargin=0.71in]{geometry}
+\usepackage{amsmath,booktabs,graphicx,microtype,caption,float,placeins,titlesec}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{10283F}
+\definecolor{link}{HTML}{125672}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link]{hyperref}
+\input{evidence.tex}
+\newcommand{\studyfile}[2]{\href{https://github.com/wcook04/chameleon-active-design/blob/v0.1.0/#1}{#2}}
+
+\title{What Pairwise Accuracy Misses\\in a Language Model Intervention}
+\author{Will Cook}
+\date{December 2026}
+\hypersetup{pdftitle={What Pairwise Accuracy Misses in a Language Model Intervention},
+  pdfauthor={Will Cook},pdfsubject={Attention-head interventions on Qwen3-4B in The Chameleon}}
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}
+  {\Large\bfseries\color{ink}\@title\par}\vspace{3pt}
+  {\large\@author}\quad$\cdot$\quad\@date
+\end{center}\vspace{-4pt}}
+\makeatother
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 1pt}{3pt plus 1pt}
+\titlespacing*{\paragraph}{0pt}{5pt plus 1pt minus 1pt}{0.6em}
+\captionsetup{font=small,labelfont=bf,labelsep=period,skip=4pt}
+\setlength{\intextsep}{6pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{7pt plus 1pt minus 1pt}
+\clubpenalty=10000
+\widowpenalty=10000
+
+\setlength{\parindent}{1em}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\special{pdf:minorversion 7}
+\maketitle
+
+\begin{abstract}
+Can a model get better at answering a question while its score on a paired test stays fixed? We give Qwen3-4B three clues to one of sixteen names. Changing a clue points to a different name, which supplies a natural rival. Doubling the contributions of eight attention heads leaves the winner of every target--rival comparison unchanged (43/48 correct). Yet the model gives five more correct answers, rising from 33/48 to 38/48. Each time, the target overtakes a third name. The size of the model's response to the clue grows on eleven of twelve rolls. The mean gain exceeds all nineteen layer-matched controls, which scored only the two designated names. In a second experiment the model bets on foods with stated odds and payouts. Deleting one head raises accuracy from 41/144 to 63/144, yet the model follows a change in the optimal bet in just one of 72 pairs. On 44 of 45 errors where it had chosen Fish, it now picks the former runner-up.
+
+\end{abstract}
+
+\section{An answer the binary test misses}
+
+Given \emph{cowboy, pixar, rescue}, which film would you pick? On the Movies board the intended answer is \emph{Toy Story}. Replacing \emph{cowboy} with \emph{clownfish} changes the target to \emph{Finding Nemo}. Those two films form a natural contrast. On the first prompt, unedited Qwen3-4B prefers \emph{Toy Story} to \emph{Finding Nemo} by 1.00 nat, or odds of about 2.7 to one. Its answer is \emph{Titanic}.
+
+After we double the contributions of eight attention heads, the same margin rises to 3.13 nats. The model now answers \emph{Toy Story}. A binary accuracy score gives both runs full credit. A comparison with the strongest competing film records a change from $-0.38$ to $+1.62$ nats. Reversing the clue order provides a useful check. The edit then moves \emph{Toy Story} from ninth to fourth, and the model still answers incorrectly.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{runner-up.pdf}
+\caption{Every prompt on which the intended name initially ranked second, selected for inspection after scoring all 48. Each mark is the target's log probability minus a competitor's. In the left panel the competitor is fixed by the other code card. On the right it is the strongest non-target at each setting. The five crossings on the right account for every correction. Japan remains ahead of China in both clue orders.}
+\label{fig:second}
+\end{figure}
+
+Makelov et al.\ documented the same third-answer problem for single tokens~\cite{makelov}. We ask how many corrections it hides when we intervene on a model. Contrast sets give a natural way to choose the rival by editing a small part of the input~\cite{gardner,checklist}. \studyfile{results/day_run/README.md}{Follow this example} or \studyfile{results/day_run/choices.csv}{inspect all 48 predictions}.
+
+\clearpage
+\section{A paired intervention on game boards}
+
+\paragraph{Task.}
+In \emph{The Chameleon}, a dice roll and a private code card identify one item on a public grid. The uninformed player sees the grid and roll and hears earlier clues. Karabag et al.\ study full rounds and steer informed players as they produce clues. MAgIC evaluates voting~\cite{rules,karabag,magic}. We isolate one decision just before the fourth player speaks. The player receives three authored clues and privately names the secret. No other agent sees this answer.
+
+We use six transcribed grids of sixteen items each. For each grid, we select two rolls for which the blue and green code cards resolve to different items $a$ and $b$. The code cards and their colors are hidden. Both histories have the same grid, roll and two common clues. The remaining cue favors $a$ in one history and $b$ in the other. We repeat both histories with the three clues reversed. This yields twelve pairs, 24 targets and 48 prompts. Each target is the item assigned by the experimenter, even when several answers fit the clues.
+
+\paragraph{Where the heads came from.}
+We selected the heads in a separate experiment. Qwen saw a key mapping clue pairs to four words. We tested word identification and, separately, the use of a letter assignment supplied after the clues. For example, \emph{royal} and \emph{male} identify \emph{king}. Two opposite assignments make the correct letter a function of both clues and the assignment (exclusive OR). Seven board families formed the discovery split. Just six directed swaps passed clean screening. On those six swaps we used gradients to shortlist 42 of 1,152 heads. At the final prompt token, we replaced one head's output at a time with its counterpart from the paired prompt and measured the change in the donor letter's margin. We reused the eight heads ranked highest by that signed effect. \studyfile{paper/annex.pdf}{Supplement sections 1 and 10} give the tasks and indices.
+
+An attention head reads earlier tokens and contributes a vector to the next stage of computation. On the new task we multiply the input columns of each selected head in its attention output matrix $W_O$ by zero or two across all token positions. This scales that head's contribution at the projection. Later states can change as a result. We compare both settings with the unedited checkpoint~\cite{qwen}. Neither the head list nor the gains were fitted to the 48 prompts.
+
+\paragraph{Scoring.}
+For each printed name $j$, $z_j(h)$ is the log probability of its complete token sequence, including the leading space and turn end, after the assistant prefix \texttt{Item:}. We normalize over the sixteen sequences to obtain $p_j(h)$. Separately we generate an unrestricted greedy completion. Each method counts one hit when the winner matches the assigned printed name. The stated-answer control supplies the target and asks for a copy.
+
+The planned primary measure is sensitivity to the cue. For each roll and order, define
+\[
+L(h)=z_a(h)-z_b(h), \qquad D=\tfrac12\big[L(h_a)-L(h_b)\big].
+\]
+A constant preference for one member cancels. A positive $D$ can still accompany two wrong answers. We therefore record the signed margin against the paired rival on each prompt, both sides correct for each order, the full-board winner, and the target log loss $-\log p_t$. All logarithms are natural, so margins and losses are in nats.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Eight heads & $D$ & Pair wins & Both sides & Board & Greedy & Loss & Copy \\
+\midrule
+\DayScores
+\bottomrule
+\end{tabular}
+\caption{Same heads at three gains. Pair wins compare the target with the assigned rival only. A win on both sides requires two such wins in a roll and order. Board compares all sixteen names. Counts are pooled. For $D$ and loss in nats we average within each of five topic families, then weight families equally. The two Countries grids form one family.}
+\label{tab:direct}
+\end{table}
+
+\clearpage
+\section{Stronger cue responses on eleven of twelve rolls}
+
+Doubling the selected heads increases mean $D$ by $\DayEffect{}$ nats (Table~\ref{tab:direct}). Zeroing them lowers $D$ by 4.235 nats and loses eight correct names without fixing any errors. The model copies all 24 supplied names at every gain. The only pair on which doubling reduces $D$ is Chicago versus Hamilton. Both clue orders produce \emph{Hamilton} for both targets before and after doubling.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.97\linewidth]{gain.pdf}
+\caption{Each upper row is one roll. The two blocks contain one roll per grid. Below, each dot is a different group of eight heads doubled on the same prompts, with vertical displacement to separate nearby values. The selected set ranks first on $D$. The comparison groups were scored on just the two paired names, so there is no corresponding control rank for sixteen-way accuracy.}
+\label{fig:gain}
+\end{figure}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Board hits} & \multicolumn{2}{c}{Within topic} & \multicolumn{2}{c}{Omitting topic} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-8}
+Topic & Prompts & Unedited & Doubled & $\Delta D$ & $\Delta$ loss & $\Delta D$ & Rank \\
+\midrule
+\DayFamilies
+\bottomrule
+\end{tabular}
+\caption{Doubled minus unedited. The last two columns remove one topic from every setting and recompute the mean effect and the selected group's rank among 20 edits.}
+\label{tab:family}
+\end{table}
+
+We reused nineteen groups from an earlier screen, matching the number of heads in each layer and favoring similar projection norms. Their changes in $D$ range from $\DayMinControl{}$ to $\DayMaxControl{}$ nats. Groups can overlap each other. We report a descriptive rank, since the target group had been selected for a related effect. Removing any family preserves its lead (Table~\ref{tab:family}). The largest contribution comes from \emph{E.T.} versus \emph{Titanic}, accounting for 0.564 of the 3.072 nats. All four answers on that roll were already correct.
+
+\clearpage
+\section{Where the five corrections come from}
+
+The target beats its designated rival on the same 43 prompts before and after doubling. On ten of these, a third item beats the target before the edit. Doubling resolves five of those ten. On all 48 prompts, the top full-string score agrees with greedy generation in both settings.
+
+\begin{table}[H]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Clues in order & Target & Unedited & Doubled & Target rank \\
+\midrule
+\DayMoves
+\bottomrule
+\end{tabular}
+\caption{All seven changes in the winning printed name. Bold indicates a correction. Reversing the clues changes the outcome on the Toy Story and Rapunzel prompts. Forty-one winners stay fixed, including all 33 original hits.}
+\label{tab:moves}
+\end{table}
+
+\paragraph{Which comparisons could have detected the corrections?}
+For each target we \studyfile{results/day_run/rivals.csv}{scored all fifteen rivals} after seeing the results. In each correction the target moved from second to first, so only the comparison with the original winner could change sign. Across $48\times15=720$ comparisons the target gained 23 wins and lost two. Eighteen of the gains occurred on prompts it still answered incorrectly. These comparisons share prompts.
+
+\paragraph{Beyond the winner.}
+With $m=p_a+p_b$ and assigned target $t\in\{a,b\}$, the target loss separates exactly into two terms,
+\[
+  -\log p_t = \underbrace{-\log m}_{\text{loss from probability outside the pair}}
+              + \underbrace{(-\log(p_t/m))}_{\text{loss within the pair}}.
+\]
+Average loss falls on all twelve rolls. The first term falls from 1.448 to 0.789 nats. The second falls from 0.856 to 0.603. Thus about 72\% of the average reduction comes from the pair receiving more probability relative to the other fourteen items. This arithmetic describes the distributions.
+
+We also group prompts by the change in correctness. The five corrections contribute 0.197 nats of the 0.913 reduction. The ten prompts that stay wrong contribute 0.677, and the 33 stable hits contribute 0.039. Among the remaining errors, the model still chooses \emph{Hamilton} for \emph{abba, ensemble, dancing}, but the loss on \emph{Mamma Mia} falls from 15.50 to 12.00. Musicals accounts for more than half the mean loss reduction. Excluding it still leaves a reduction of 0.50 nats. The rank and transition breakdowns are post-hoc analyses.
+
+\paragraph{How much depends on seeing the board?}
+We repeat the two-name score with only the topic and clues. Without the grid and roll, doubling raises $D$ from 6.837 to 7.932 nats. With them, it rises from 7.084 to 10.156. The difference between those gains is 1.976 nats. Some sensitivity therefore survives without a displayed list. Removing the grid also removes the roll and changes the prompt length. The experiment cannot assign the difference specifically to grid lookup.
+
+\paragraph{Could the model simply be more confident?}
+Multiplying every unedited score on a prompt by a positive number preserves its ranking. Seven changed winners therefore rule out that explanation for the entire effect. Supplement B also tests a temperature fitted on other topics.
+
+\clearpage
+\section{Answering with letters changes the loss result}
+
+We also ask for a single letter after \texttt{Label:}. Each history appears under four assignments of A through P to cells. These assignments leave all sixteen items in their original positions. We score the sixteen letter logits, normalize over legal answers and decode to cells before comparison. This branch changes both the prompt and the scoring rule. It tests whether the result survives a common evaluation format~\cite{zheng,wangtext,token}, without isolating the causal contribution of any one format change.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Eight heads & Hits & Split credit & Ties & Loss & Agreement & Map TV & Cue TV \\
+\midrule
+\DayTags
+\bottomrule
+\end{tabular}
+\caption{Letter answers. Hits break ties by cell order. Split credit shares a hit among tied winners and averages families equally. Agreement counts equal decoded winners among six pairs of layouts for each prompt. Total variation (TV) compares distributions after remapping at fixed clues or changing the cue at fixed labels. Each setting repeats the same 48 histories under four maps.}
+\label{tab:tags}
+\end{table}
+
+The doubled model gains 24 correct letter answers and loses none under the cell-order rule. Nevertheless, loss increases by 0.556 nats. The 134 cases that remain wrong contribute $+0.834$ nats to the change, outweighing the reductions on new hits ($-0.240$) and retained hits ($-0.038$). In the name task, the remaining errors accounted for most of the improvement. Here they reverse its sign. These are family-weighted contributions to the total, not averages within a group.
+
+Relabelling alone often changes the selected item, even with the doubled heads. Conditional letter probabilities remain sensitive to the mapping despite an average legal-letter mass above 0.9999 in both settings. Zeroing the heads gives the lowest letter loss and the fewest correct answers. Even this lowest loss exceeds the $\log(16)\simeq 2.773$ nats of a uniform prediction. For this model and prompt, the direction of the change in log loss depends on how we ask for the answer.
+
+\section{What changes relative to previous experiments?}
+
+\paragraph{The rival and the intervention.}
+Wang et al.\ compare the logits of two names in indirect object identification~\cite{ioi}. In one version of that task, Makelov et al.\ report roughly 99\% correct preferences between the names and 91\% accuracy overall~\cite[p.~20]{makelov}. A third token can win. Our experiment records the comparison \emph{before and after} a weight edit and scores complete names. It also illustrates why a continuous margin can reveal a change even when neither name changes rank relative to the other~\cite{heimersheim}.
+
+Zhang and Nanda show that patching metrics can change which components look important~\cite{patching}. Miller et al.\ show how ablation choices affect estimates of circuit faithfulness~\cite{miller}. We hold the weight edit and predictions fixed and change the competitor when scoring them. This comparison needs no second forward pass. The edit can influence an answer even when binary accuracy is unchanged.
+
+\paragraph{Discovery and transfer.}
+Gradient screens can miss components~\cite{atp}. Only 42 heads reached the earlier replacement test, so the eight we selected need not be the best eight in Qwen. Work comparing induction and function-vector heads tests mechanistic hypotheses with differential ablations~\cite{yin}. We have measured transfer of an edit to a new prompt family. Identifying the operation those heads perform requires further tests.
+
+\paragraph{What counts as the answer?}
+Option labels and generated replies can disagree~\cite{zheng,wangtext,token}. The name experiment checks the generated answer directly. The letter experiment also changes the prompt and continuation length, so it cannot attribute the reversal in loss to any one change. Log loss rewards probability assigned to the right item even when a different item wins~\cite{gneiting}.
+
+\clearpage
+\section{When saying the answer is a mistake}
+
+A good guess can be a terrible clue. We returned to the Movies grid and told Qwen privately that the film was \emph{Toy Story}. The first player had said \emph{Pixar}. We asked Qwen to give a fresh clue that another informed player could recognize, without saying any part of a printed name.
+
+With ordinary weights, Qwen proposed \emph{voice} in both draws. After doubling the same eight heads, it proposed \emph{Toy} on all three tries in each draw. A referee blocked the word and recorded a pass both times. A record of public clues alone would have shown two silences.
+
+\paragraph{Design.}
+We crossed two possible secrets with two plausible openings on each of three grids. For every one of these twelve contexts we sampled two independent versions of the second turn, matching the random streams across weight settings. The speaker could use the open vocabulary. If a proposed word repeated an earlier word, named a board entry or used a forbidden fragment or coordinate, the referee discarded it and allowed up to two retries.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Setting & Part of secret & Other board violation & Final pass \\
+\midrule
+\SpeakerRows
+\bottomrule
+\end{tabular}
+\caption{Each row describes 24 draws. The first two counts refer to the first proposal. The last counts turns that exhausted all three attempts. A pass can follow an initial violation. The two controls double disjoint layer-matched groups.}
+\end{table}
+
+No first attempt repeated the opening. The selected edit produced part of the private name on all eight Movies draws, five Food draws and no Countries draws. These counts are exploratory. On these examples the edit helps with naming, but the speaker more often breaks the rules. The prompts, speaker role, inference backend and decoding rule all differ from the main study. This comparison cannot identify a shared internal representation~\cite{gurnee,cook}.
+
+\paragraph{Does this identify copying?}
+In an earlier version where repeats were allowed, six of 96 turns ended in an echo. Two came from the selected edit and two from each control. Both the instructions and the filter then changed. The opening and the private name each appear in the prompt. A repeated token alone gives little evidence about the mechanism. For comparison, McDougall et al.\ trace how specific heads suppress tokens predicted earlier in the network~\cite{copy}. We did not measure that path.
+
+\paragraph{What the record preserves.}
+We use \studyfile{results/data/speaker_draws.json}{sampled proposals and retry logs}. The original batched scorer and single-response generation gave different probabilities on some later tokens. A shared edge differed by up to 5.03 percentage points. We therefore count observed words here. In three separate games with unedited weights, only four of 64 discussion drafts reached the table. Those games supply no estimate of the edit's effect on winning. \studyfile{docs/last-word/copy-context.md}{Protocol and results}.
+
+\clearpage
+\section{Can the model follow a change in incentives?}
+\label{sec:bets}
+
+Suppose Pizza has 54 tickets in a draw of 100 and Cake has 18. Guessing correctly pays 4 for Pizza and 7 for Cake. Each of fourteen other items has two tickets and pays 4. Every wrong guess pays the same amount $w$. Qwen sees the odds and payouts and must maximize its expected total. We give it the full Food board. The secret plays no role in the prompt.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Wrong payout & Pizza & Cake & Fish & Best guess \\
+\midrule
+3 & 3.54 & 3.72 & 3.02 & Cake \\
+0 & 2.16 & 1.26 & 0.08 & Pizza \\
+\bottomrule
+\end{tabular}
+\caption{Expected total for each guess. With $w=3$, Cake earns $0.18(7)+0.82(3)=3.72$. Removing the payment for a miss makes Pizza the better bet. Always choosing Pizza gets one of the two right.}
+\end{table}
+
+We independently permuted Pizza, Fish and Cake on the grid and in the payout table, moving each whole payout row with its name~\cite{order}. We exchanged the roles of Pizza and Cake and described the reward as tournament points or future research work. This gives $6\times6\times2\times2=144$ pairs, each asking for a switch. Scores include the turn end and no leading space.
+
+\paragraph{The answer outside the pair.}
+Across 1,152 decisions, including easier bets, Qwen picked the best item 556 times and Fish 337 times. With the original grid and table it picked Fish in 28 of 32 decisions. Swapping just the Pizza and Cake rows reduced that to zero. On the 288 prompts that test a switch, Qwen made 80 correct choices but got both sides right on \emph{zero} of 144 pairs. Restricting the scores to Pizza and Cake gives 124/288 and just two complete pairs. Removing Fish from the score rarely recovers sensitivity to the penalty.
+
+\paragraph{Could we read the right bet from an intermediate state?}
+We trained a linear classifier to choose between Pizza and Cake given the state at the last prompt token. Each fit used 36 training prompts that supplied the expected totals. Each fold held out grid orders, table orders, reward wording and both diagnostic payout rules. We also tested on separate switch pairs with totals printed to check the reader itself~\cite{probe}.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{Linear classifier} & Output projection\\
+\cmidrule(lr){2-5}\cmidrule(l){6-6}
+Block & Hits /288 & Pairs /144 & Fish pairs /36 & Totals /144 & Fish errors /337\\
+\midrule
+\FoodReaders
+\bottomrule
+\end{tabular}
+\caption{Block 28 was chosen in advance. The three pair columns count both choices correct, first on all pairs, then on pairs where Qwen chose Fish twice, then with totals printed. The last column counts a different event. Among all eventual Fish errors, how often did the correct name lead the three-name projection at that block?}
+\end{table}
+
+At block 28 the reader gets four pairs right, and only 22 even when the model sees the totals. Its poor performance leaves open what information a better reader might recover.
+
+\paragraph{Why the 129 apparent recoveries are misleading.}
+Instead of training a classifier, apply the model's final normalization and output weights to an intermediate state and compare Pizza, Cake and Fish. At block 28 the best bet leads on 129 eventual Fish errors. All 129 are Pizza. In fact the projection ranks Pizza above Cake on \emph{every one} of the 1,152 prompts. A fixed word preference suffices to explain that part of the result. Belrose et al.\ find systematic vocabulary biases in this kind of readout~\cite{belrose}.
+
+\clearpage
+\section{Do particular heads contribute to the Fish errors?}
+
+For this question we chose heads independently of the eight in the clue study. On three grid orders we screened 224 heads, the 32 in each of blocks 29--35. On each of 144 switch decisions we zeroed one head output at the last prompt position, just before the attention output projection. We ranked heads by the mean increase in first-token log odds of the correct guess against the combined probability of Fish and the other plausible guess.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+\multicolumn{2}{c}{Selected} & \multicolumn{2}{c}{Deletion effect} & \multicolumn{2}{c}{Control}\\
+\cmidrule(lr){1-2}\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Block & Head & Mean (nats) & Positive /144 & Block & Head\\
+\midrule
+\FoodScreen
+\bottomrule
+\end{tabular}
+\caption{The three largest effects on the screening prompts. Indices start at zero. The control heads were drawn without replacement from the same blocks.}
+\end{table}
+
+\paragraph{Validation.}
+We reserved the other three grid orders for testing. They reuse the same card, numbers and wording. We scored all sixteen terminated names on these prompts, rerunning the later computation after each intervention. We delete the top head alone, then all three together, and compare with matched deletions. Transfer replaces their outputs with those from the same decision after exchanging only the Pizza and Cake rows of the payout table. The donor always has the same optimal bet.
+
+\begin{table}[H]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Decisions} & \multicolumn{2}{c}{From Fish} & & \multicolumn{2}{c}{Reading checks}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(l){8-9}
+Setting & Hits & Pairs & Fish & Right & Wrong & Lost & Tickets & Payout\\
+\midrule
+\FoodEdits
+\bottomrule
+\end{tabular}
+\caption{Hits and Fish count 144 guesses. The pairs column counts both choices right out of 72 pairs. The two columns under From Fish separate corrections from changes to a different error. Lost counts initially correct answers that became wrong. The last two columns count correct responses out of 72 when asked which row has the most tickets or the highest payout for a correct guess.}
+\end{table}
+
+\paragraph{One head accounts for most of the change.}
+Deleting head 0 in block 32 removes all 45 Fish choices. Of these, 22 become correct and 23 become another mistake. A simpler comparison, added after seeing the results, is to ignore Fish and take the best of the other fifteen unedited scores. This gives 62 hits and one complete pair. The head deletion agrees with this rule on 44 of the 45 Fish errors and 97 of the other 99 decisions. It reduces the log odds of Fish against Pizza and Cake together by 7.47 nats on average. Deleting the matched head in block 32 reduces them by 0.007 nats.
+
+\paragraph{Does the model now respond to the payout?}
+Deleting all three heads gives 64 hits. A rule that always guesses Pizza gets 72. The edited model gives the same answer on both sides of 62 pairs, switches in the wrong direction on nine and gets one pair right. Transferring the three head outputs gives no complete pairs. These results identify a contribution to the preference for Fish on this card. They give little evidence for improved comparison of bets. \studyfile{results/data/rescue_pairs.csv}{Every pair} and \studyfile{results/data/rescue_results.md}{all deletions and transfers} are available.
+
+\clearpage
+
+\section{What a change in accuracy tells us}
+
+The binary clue test misses every correction because the model already prefers the target to the rival. In the betting task, removing a frequent wrong answer improves accuracy while the model still fails to follow changes in the payout.
+
+\paragraph{What we would record in a replication.}
+Choose the rival in advance. Keep both its margin and the margin over the strongest other answer. Save unrestricted completions and the scores of every candidate for the controls too. All nineteen controls here bear on cue sensitivity. Only the unedited model and the two gains for the selected heads have full-board scores. A new set of boards would test whether these heads give an unusually large gain in accuracy.
+
+\paragraph{Limits.}
+We study one checkpoint on authored prompts. Clues can fit several answers. The five topics share a template, and both cue orders reuse the same words. We report all rolls and family omissions. The runner-up and all-rival analyses followed inspection of the scores. The results leave open whether the changes reflect retrieval, association, copying or shifts in preference among names.
+
+\paragraph{Run coverage.}
+The original run stopped during a separate knockout after all primary settings and nineteen controls were saved. No final numerical restoration log survived. The later experiments use independent runs. The \studyfile{paper/annex.pdf}{supplement} gives the surviving records, model details and exclusions. \studyfile{REPRODUCE.md}{Reproduction instructions} cover the CPU audits, inference and paper build. AI tools assisted with design, programming, analysis, literature review and writing.
+
+\begingroup
+\footnotesize
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1pt}
+\setlength{\parskip}{0pt}
+\bibitem{makelov}
+Aleksandar Makelov, Georg Lange and Neel Nanda. \href{https://proceedings.iclr.cc/paper_files/paper/2025/file/53356aebeea8ffd40a8ac3bb66243162-Paper-Conference.pdf\#page=20}{Towards Principled Evaluations of Sparse Autoencoders for Interpretability and Control}. ICLR, 2025.
+\bibitem{gardner}
+Matt Gardner et al. \href{https://aclanthology.org/2020.findings-emnlp.117/}{Evaluating Models' Local Decision Boundaries via Contrast Sets}. Findings of EMNLP, 2020.
+\bibitem{checklist}
+Marco Tulio Ribeiro et al. \href{https://aclanthology.org/2020.acl-main.442/}{Beyond Accuracy: Behavioral Testing of NLP Models with CheckList}. ACL, 2020.
+\bibitem{rules}
+Big Potato Games. \href{https://www.sutherlandshire.nsw.gov.au/__data/assets/pdf_file/0037/77887/Chameleon-rulebook.pdf}{The Chameleon rulebook}.
+\bibitem{karabag}
+Mustafa O. Karabag, Jan Sobotka and Ufuk Topcu.
+\href{https://arxiv.org/abs/2501.19398}{Do LLMs Strategically Reveal, Conceal, and Infer Information? A Theoretical and Empirical Analysis in The Chameleon Game}. 2025.
+\bibitem{magic}
+Lin Xu et al. \href{https://aclanthology.org/2024.emnlp-main.416/}{MAgIC: Investigation of Large Language Model Powered Multi-Agent in Cognition, Adaptability, Rationality and Collaboration}. EMNLP, 2024.
+\bibitem{qwen}
+An Yang et al. \href{https://arxiv.org/abs/2505.09388}{Qwen3 Technical Report}. 2025.
+\bibitem{zheng}
+Chujie Zheng et al. \href{https://arxiv.org/abs/2309.03882}{Large Language Models Are Not Robust Multiple Choice Selectors}. ICLR, 2024.
+\bibitem{wangtext}
+Xinpeng Wang et al. \href{https://arxiv.org/abs/2404.08382}{Look at the Text: Instruction-Tuned Language Models are More Robust Multiple Choice Selectors than You Think}. COLM, 2024.
+\bibitem{token}
+Mario Sanz-Guerrero, Minh Duc Bui and Katharina von der Wense. \href{https://aclanthology.org/2025.emnlp-main.988/}{Mind the Gap: A Closer Look at Tokenization for Multiple-Choice Question Answering with LLMs}. EMNLP, 2025.
+\bibitem{ioi}
+Kevin Wang et al. \href{https://arxiv.org/abs/2211.00593}{Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 small}. ICLR, 2023.
+\bibitem{heimersheim}
+Stefan Heimersheim and Neel Nanda. \href{https://arxiv.org/abs/2404.15255}{How to Use and Interpret Activation Patching}. 2024.
+\bibitem{patching}
+Fred Zhang and Neel Nanda.
+\href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/06a52a54c8ee03cd86771136bc91eb1f-Abstract-Conference.html}{Towards Best Practices of Activation Patching in Language Models: Metrics and Methods}. ICLR, 2024.
+\bibitem{miller}
+Joseph Miller, Bilal Chughtai and William Saunders. \href{https://arxiv.org/abs/2407.08734}{Transformer Circuit Faithfulness Metrics Are Not Robust}. COLM, 2024.
+\bibitem{atp}
+J\'anos Kram\'ar et al. \href{https://arxiv.org/abs/2403.00745}{AtP*: An Efficient and Scalable Method for Localizing LLM Behaviour to Components}. 2024.
+\bibitem{yin}
+Kayo Yin and Jacob Steinhardt. \href{https://proceedings.mlr.press/v267/yin25e.html}{Which Attention Heads Matter for In-Context Learning?} ICML, 2025.
+\bibitem{gneiting}
+Tilmann Gneiting and Adrian E. Raftery. \href{https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf}{Strictly Proper Scoring Rules, Prediction, and Estimation}. JASA, 2007.
+\bibitem{gurnee}
+Wes Gurnee et al. \href{https://transformer-circuits.pub/2026/workspace/index.html}{Verbalizable Representations Form a Global Workspace in Language Models}. Transformer Circuits Thread, 2026.
+\bibitem{cook}
+Will Cook.
+\href{https://github.com/wcook04/month-swap-study/blob/v0.1.16/paper/month-swaps.pdf}{Naming Monday, Looking Up Thursday} and its \href{https://github.com/wcook04/month-swap-study/blob/v0.1.16/case-studies/fact-control.md}{factual-swap control}, v0.1.16. 2026.
+\bibitem{copy}
+Callum Stuart McDougall et al. \href{https://aclanthology.org/2024.blackboxnlp-1.22/}{Copy Suppression: Comprehensively Understanding a Motif in Language Model Attention Heads}. BlackboxNLP, 2024.
+\bibitem{order}
+Pouya Pezeshkpour and Estevam Hruschka. \href{https://aclanthology.org/2024.findings-naacl.130/}{Large Language Models Sensitivity to the Order of Options in Multiple-Choice Questions}. Findings of NAACL, 2024.
+\bibitem{probe}
+John Hewitt and Percy Liang. \href{https://aclanthology.org/D19-1275/}{Designing and Interpreting Probes with Control Tasks}. EMNLP-IJCNLP, 2019.
+\bibitem{belrose}
+Nora Belrose et al. \href{https://arxiv.org/abs/2303.08112}{Eliciting Latent Predictions from Transformers with the Tuned Lens}. 2023.
+\end{thebibliography}
+\endgroup
+\end{document}

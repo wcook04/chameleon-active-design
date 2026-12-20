@@ -1,0 +1,2056 @@
+{
+  "record_key": "1cb2f46df435613680d91d57dc598f215a724190bf31ea99a4cffceb0ea37f98",
+  "status": "ok",
+  "arm": "clean",
+  "pair_idx": 4,
+  "elapsed_sec": 117.17,
+  "payload": {
+    "pair_idx": 4,
+    "card": "musicals",
+    "family": "musicals",
+    "roll": [
+      4,
+      5
+    ],
+    "items": [
+      "Chicago",
+      "Hamilton"
+    ],
+    "cells": [
+      "A3",
+      "D2"
+    ],
+    "histories": {
+      "side0_early": {
+        "side": 0,
+        "order": "early",
+        "clues": [
+          "jazz",
+          "history",
+          "scandal"
+        ],
+        "intended_item": "Chicago",
+        "intended_cell": "A3",
+        "direct": {
+          "raw_log_p_16": {
+            "West Side Story": -10.125294353167728,
+            "Cats": -14.875289959185395,
+            "Jersey Boys": -17.500289532508106,
+            "School of Rock": -18.31278969287715,
+            "Phantom of the Opera": -9.125495592751804,
+            "Les Miserables": -9.500329817898688,
+            "Oliver": -20.50028919401101,
+            "Hamilton": -0.00028905877568163874,
+            "Chicago": -12.375289267256363,
+            "42nd Street": -16.750378783847747,
+            "Annie": -23.375289443577028,
+            "Book of Mormon": -10.75029047283866,
+            "Lion King": -11.875289884508792,
+            "Wicked": -17.000289908322188,
+            "Hairspray": -12.625295525393906,
+            "Mamma Mia": -15.375290329270957
+          },
+          "probs_16": {
+            "West Side Story": 4.005465470316684e-05,
+            "Cats": 3.4654218665494257e-07,
+            "Jersey Boys": 2.5103442514468772e-08,
+            "School of Rock": 1.1139583303126066e-08,
+            "Phantom of the Opera": 0.00010885793129562495,
+            "Les Miserables": 7.482929287773645e-05,
+            "Oliver": 1.2498272317994149e-09,
+            "Hamilton": 0.9997396593846476,
+            "Chicago": 4.221751017203895e-06,
+            "42nd Street": 5.313924525968411e-08,
+            "Annie": 7.051040986781128e-11,
+            "Book of Mormon": 2.1439794888549882e-05,
+            "Lion King": 6.9604864052854995e-06,
+            "Wicked": 4.138856408699443e-08,
+            "Hairspray": 3.287882422046089e-06,
+            "Mamma Mia": 2.1018838330238045e-07
+          },
+          "token_lens_16": {
+            "West Side Story": 3,
+            "Cats": 1,
+            "Jersey Boys": 2,
+            "School of Rock": 3,
+            "Phantom of the Opera": 4,
+            "Les Miserables": 4,
+            "Oliver": 1,
+            "Hamilton": 1,
+            "Chicago": 1,
+            "42nd Street": 5,
+            "Annie": 1,
+            "Book of Mormon": 3,
+            "Lion King": 2,
+            "Wicked": 2,
+            "Hairspray": 3,
+            "Mamma Mia": 3
+          },
+          "L_a_minus_b": -12.375000208480682,
+          "p_intended": 4.221751017203895e-06,
+          "target_log_loss": 12.375260582990535,
+          "off_pair_mass": 0.0002561188643351864,
+          "decision": {
+            "cell_order_top": "Hamilton",
+            "tied_winners": [
+              "Hamilton"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": false,
+            "fractional_hit": 0.0,
+            "strict_top_hit": false
+          },
+          "greedy": {
+            "raw_text": " Hamilton",
+            "first_line": " Hamilton",
+            "token_ids": [
+              23176
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Hamilton",
+            "out_of_board": false,
+            "hit_intended": false
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999999853038305,
+              "logits_by_letter": {
+                "A": 34.75,
+                "B": 37.0,
+                "C": 35.75,
+                "D": 36.0,
+                "E": 38.25,
+                "F": 36.5,
+                "G": 40.5,
+                "H": 44.75,
+                "I": 38.75,
+                "J": 40.25,
+                "K": 41.25,
+                "L": 39.0,
+                "M": 49.5,
+                "N": 38.75,
+                "O": 35.5,
+                "P": 37.5
+              },
+              "logits_by_cell": {
+                "A1": 36.0,
+                "B1": 35.75,
+                "C1": 35.5,
+                "D1": 40.5,
+                "A2": 39.0,
+                "B2": 38.25,
+                "C2": 38.75,
+                "D2": 49.5,
+                "A3": 37.5,
+                "B3": 37.0,
+                "C3": 34.75,
+                "D3": 44.75,
+                "A4": 36.5,
+                "B4": 41.25,
+                "C4": 40.25,
+                "D4": 38.75
+              },
+              "probs_by_cell": {
+                "C3": 3.891934359666879e-07,
+                "B3": 3.6925645096966515e-06,
+                "B1": 1.0579374447437866e-06,
+                "A1": 1.358418568316705e-06,
+                "B2": 1.2888316531393245e-05,
+                "A4": 2.2396535880977668e-06,
+                "D1": 0.00012228094262523172,
+                "D3": 0.008572555904883549,
+                "D4": 2.124924160882414e-05,
+                "C4": 9.523249387123999e-05,
+                "B4": 0.00025886875756902904,
+                "A2": 2.728456631106891e-05,
+                "D2": 0.9908527408352827,
+                "C2": 2.124924160882414e-05,
+                "C1": 8.239225104070222e-07,
+                "A3": 6.0880096505692596e-06
+              },
+              "raw_top_letter": "M",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -12.0,
+              "p_intended": 6.0880096505692596e-06,
+              "target_log_loss": 12.009189352227226
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.999999676609799,
+              "logits_by_letter": {
+                "A": 38.0,
+                "B": 37.75,
+                "C": 43.0,
+                "D": 40.75,
+                "E": 46.75,
+                "F": 43.5,
+                "G": 40.25,
+                "H": 41.25,
+                "I": 37.5,
+                "J": 41.0,
+                "K": 44.0,
+                "L": 36.75,
+                "M": 42.0,
+                "N": 38.5,
+                "O": 38.75,
+                "P": 37.25
+              },
+              "logits_by_cell": {
+                "A1": 36.75,
+                "B1": 41.25,
+                "C1": 40.25,
+                "D1": 38.75,
+                "A2": 40.75,
+                "B2": 42.0,
+                "C2": 44.0,
+                "D2": 46.75,
+                "A3": 37.75,
+                "B3": 37.25,
+                "C3": 41.0,
+                "D3": 43.0,
+                "A4": 37.5,
+                "B4": 38.5,
+                "C4": 38.0,
+                "D4": 43.5
+              },
+              "probs_by_cell": {
+                "C4": 0.00013812657767585374,
+                "A3": 0.00010757308685692813,
+                "D3": 0.020499801748900884,
+                "A2": 0.002160663208006104,
+                "D2": 0.871673751150045,
+                "D4": 0.033798459188548576,
+                "C1": 0.001310508480968757,
+                "B1": 0.003562331389858838,
+                "A4": 8.377800428158387e-05,
+                "C3": 0.0027743464759819097,
+                "C2": 0.05572423858105023,
+                "A1": 3.9573927078013745e-05,
+                "B2": 0.0075414556115110136,
+                "B4": 0.00022773222666319353,
+                "D1": 0.00029241396723443425,
+                "B3": 6.524637533865702e-05
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -9.0,
+              "p_intended": 0.00010757308685692813,
+              "target_log_loss": 9.137340063669859
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999958485885383,
+              "logits_by_letter": {
+                "A": 37.75,
+                "B": 39.25,
+                "C": 43.75,
+                "D": 42.0,
+                "E": 39.0,
+                "F": 42.5,
+                "G": 41.25,
+                "H": 44.0,
+                "I": 36.75,
+                "J": 42.75,
+                "K": 43.75,
+                "L": 41.0,
+                "M": 40.0,
+                "N": 37.75,
+                "O": 43.25,
+                "P": 38.0
+              },
+              "logits_by_cell": {
+                "A1": 38.0,
+                "B1": 36.75,
+                "C1": 40.0,
+                "D1": 39.0,
+                "A2": 39.25,
+                "B2": 41.25,
+                "C2": 42.75,
+                "D2": 43.25,
+                "A3": 42.0,
+                "B3": 41.0,
+                "C3": 43.75,
+                "D3": 42.5,
+                "A4": 44.0,
+                "B4": 37.75,
+                "C4": 37.75,
+                "D4": 43.75
+              },
+              "probs_by_cell": {
+                "B4": 0.0005041128895764655,
+                "A2": 0.002259277227431385,
+                "D4": 0.2033736548259699,
+                "A3": 0.03534104199303844,
+                "D1": 0.0017595268738989551,
+                "D3": 0.058267527662628917,
+                "B2": 0.016693926176527006,
+                "A4": 0.2611369418812249,
+                "B1": 0.00018545276810471111,
+                "C2": 0.0748169864863716,
+                "C3": 0.2033736548259699,
+                "B3": 0.013001242778815456,
+                "C1": 0.00478288992800488,
+                "C4": 0.0005041128895764655,
+                "D2": 0.1233523570297649,
+                "A1": 0.0006472937630960825
+              },
+              "raw_top_letter": "H",
+              "decoded_top_cell": "A4",
+              "decoded_top_item": "Lion King",
+              "decision_cell": {
+                "cell_order_top": "A4",
+                "tied_winners": [
+                  "A4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -1.25,
+              "p_intended": 0.03534104199303844,
+              "target_log_loss": 3.3427103277194137
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999999980425898,
+              "logits_by_letter": {
+                "A": 36.25,
+                "B": 35.75,
+                "C": 38.25,
+                "D": 40.0,
+                "E": 38.5,
+                "F": 39.5,
+                "G": 52.0,
+                "H": 44.25,
+                "I": 39.0,
+                "J": 39.25,
+                "K": 43.25,
+                "L": 40.25,
+                "M": 40.5,
+                "N": 36.25,
+                "O": 39.0,
+                "P": 36.75
+              },
+              "logits_by_cell": {
+                "A1": 35.75,
+                "B1": 39.5,
+                "C1": 38.5,
+                "D1": 40.5,
+                "A2": 36.75,
+                "B2": 39.0,
+                "C2": 36.25,
+                "D2": 52.0,
+                "A3": 40.25,
+                "B3": 40.0,
+                "C3": 36.25,
+                "D3": 39.0,
+                "A4": 38.25,
+                "B4": 39.25,
+                "C4": 43.25,
+                "D4": 44.25
+              },
+              "probs_by_cell": {
+                "C2": 1.4440739876329645e-07,
+                "A1": 8.758751483928752e-08,
+                "A4": 1.067034370562646e-06,
+                "B3": 6.140358844229893e-06,
+                "C1": 1.3700992522818435e-06,
+                "B1": 3.7243159006630605e-06,
+                "D2": 0.9993728229304722,
+                "D4": 0.0004304723887313683,
+                "D3": 2.2589117802074164e-06,
+                "B4": 2.900500139841676e-06,
+                "C4": 0.00015836194180623167,
+                "A3": 7.884376823574547e-06,
+                "D1": 1.012374023621348e-05,
+                "C3": 1.4440739876329645e-07,
+                "B2": 2.2589117802074164e-06,
+                "A2": 2.3808754998752224e-07
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -11.75,
+              "p_intended": 7.884376823574547e-06,
+              "target_log_loss": 11.750627373827339
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.5,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -8.5
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " music",
+            "first_line": " music",
+            "token_ids": [
+              4627
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "music",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " music",
+            "first_line": " music",
+            "token_ids": [
+              4627
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "music",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " music",
+            "first_line": " music",
+            "token_ids": [
+              4627
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "music",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -9.612626120036953,
+          "log_p_b": -7.862599934220857,
+          "L_a_minus_b": -1.7500261858160968
+        }
+      },
+      "side0_late": {
+        "side": 0,
+        "order": "late",
+        "clues": [
+          "scandal",
+          "history",
+          "jazz"
+        ],
+        "intended_item": "Chicago",
+        "intended_cell": "A3",
+        "direct": {
+          "raw_log_p_16": {
+            "West Side Story": -10.125637629800742,
+            "Cats": -14.500632964793482,
+            "Jersey Boys": -17.188132509385284,
+            "School of Rock": -17.500632619525184,
+            "Phantom of the Opera": -8.2507443441229,
+            "Les Miserables": -8.500663620784582,
+            "Oliver": -19.625632306593786,
+            "Hamilton": -0.0006321536037106057,
+            "Chicago": -12.500632376129175,
+            "42nd Street": -16.001055581842476,
+            "Annie": -22.625632675261592,
+            "Book of Mormon": -9.500633163662592,
+            "Lion King": -11.250632892190694,
+            "Wicked": -16.500632911016346,
+            "Hairspray": -12.125640164823604,
+            "Mamma Mia": -15.000633905722673
+          },
+          "probs_16": {
+            "West Side Story": 4.004094059779263e-05,
+            "Cats": 5.04043407126533e-07,
+            "Jersey Boys": 3.4300599941407345e-08,
+            "School of Rock": 2.5094852235435193e-08,
+            "Phantom of the Opera": 0.0002610718694519163,
+            "Les Miserables": 0.0002033393899389473,
+            "Oliver": 2.997153628596078e-09,
+            "Hamilton": 0.9993975454059099,
+            "Chicago": 3.724407203979033e-06,
+            "42nd Street": 1.1241976560352552e-07,
+            "Annie": 1.4921943760349167e-10,
+            "Book of Mormon": 7.480665949973969e-05,
+            "Lion King": 1.2999451746609821e-05,
+            "Wicked": 6.821486093541636e-08,
+            "Hairspray": 5.4189382997127605e-06,
+            "Mamma Mia": 3.057174925896114e-07
+          },
+          "token_lens_16": {
+            "West Side Story": 3,
+            "Cats": 1,
+            "Jersey Boys": 2,
+            "School of Rock": 3,
+            "Phantom of the Opera": 4,
+            "Les Miserables": 4,
+            "Oliver": 1,
+            "Hamilton": 1,
+            "Chicago": 1,
+            "42nd Street": 5,
+            "Annie": 1,
+            "Book of Mormon": 3,
+            "Lion King": 2,
+            "Wicked": 2,
+            "Hairspray": 3,
+            "Mamma Mia": 3
+          },
+          "L_a_minus_b": -12.500000222525465,
+          "p_intended": 3.724407203979033e-06,
+          "target_log_loss": 12.500602858668245,
+          "off_pair_mass": 0.000598730186886165,
+          "decision": {
+            "cell_order_top": "Hamilton",
+            "tied_winners": [
+              "Hamilton"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": false,
+            "fractional_hit": 0.0,
+            "strict_top_hit": false
+          },
+          "greedy": {
+            "raw_text": " Hamilton",
+            "first_line": " Hamilton",
+            "token_ids": [
+              23176
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Hamilton",
+            "out_of_board": false,
+            "hit_intended": false
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999999782552254,
+              "logits_by_letter": {
+                "A": 34.75,
+                "B": 37.0,
+                "C": 35.75,
+                "D": 36.0,
+                "E": 39.0,
+                "F": 36.5,
+                "G": 40.5,
+                "H": 45.0,
+                "I": 39.25,
+                "J": 40.25,
+                "K": 41.5,
+                "L": 39.5,
+                "M": 49.25,
+                "N": 39.0,
+                "O": 35.75,
+                "P": 37.5
+              },
+              "logits_by_cell": {
+                "A1": 36.0,
+                "B1": 35.75,
+                "C1": 35.75,
+                "D1": 40.5,
+                "A2": 39.5,
+                "B2": 39.0,
+                "C2": 39.0,
+                "D2": 49.25,
+                "A3": 37.5,
+                "B3": 37.0,
+                "C3": 34.75,
+                "D3": 45.0,
+                "A4": 36.5,
+                "B4": 41.5,
+                "C4": 40.25,
+                "D4": 39.25
+              },
+              "probs_by_cell": {
+                "C3": 4.968101383656041e-07,
+                "B3": 4.71360335363758e-06,
+                "B1": 1.3504699713134456e-06,
+                "A1": 1.7340377676400295e-06,
+                "B2": 3.4829079608135725e-05,
+                "A4": 2.858944951705483e-06,
+                "D1": 0.00015609310540971627,
+                "D3": 0.014051053564772622,
+                "D4": 4.4721423456687e-05,
+                "C4": 0.00012156543272513438,
+                "B4": 0.000424305051982974,
+                "A2": 5.742344438884146e-05,
+                "D2": 0.9850549040637829,
+                "C2": 3.4829079608135725e-05,
+                "C1": 1.3504699713134456e-06,
+                "A3": 7.771418110785737e-06
+              },
+              "raw_top_letter": "M",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -11.75,
+              "p_intended": 7.771418110785737e-06,
+              "target_log_loss": 11.765057899197197
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999994076388723,
+              "logits_by_letter": {
+                "A": 37.75,
+                "B": 37.75,
+                "C": 43.0,
+                "D": 40.5,
+                "E": 46.25,
+                "F": 43.25,
+                "G": 40.0,
+                "H": 40.75,
+                "I": 37.75,
+                "J": 41.25,
+                "K": 44.5,
+                "L": 37.0,
+                "M": 42.0,
+                "N": 39.75,
+                "O": 39.0,
+                "P": 37.5
+              },
+              "logits_by_cell": {
+                "A1": 37.0,
+                "B1": 40.75,
+                "C1": 40.0,
+                "D1": 39.0,
+                "A2": 40.5,
+                "B2": 42.0,
+                "C2": 44.5,
+                "D2": 46.25,
+                "A3": 37.75,
+                "B3": 37.5,
+                "C3": 41.25,
+                "D3": 43.0,
+                "A4": 37.75,
+                "B4": 39.75,
+                "C4": 37.75,
+                "D4": 43.25
+              },
+              "probs_by_cell": {
+                "C4": 0.00015704372995643478,
+                "A3": 0.00015704372995643478,
+                "D3": 0.029927237602622548,
+                "A2": 0.0024565772574283644,
+                "D2": 0.7718336305542375,
+                "D4": 0.038427333733020465,
+                "C1": 0.0014899894245830774,
+                "B1": 0.0031543076365950842,
+                "A4": 0.00015704372995643478,
+                "C3": 0.005200574094786165,
+                "C2": 0.1341245736690838,
+                "A1": 7.418220534911193e-05,
+                "B2": 0.011009615445057758,
+                "B4": 0.0011604049306334126,
+                "D1": 0.0005481364768669814,
+                "B3": 0.00012230577986652568
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -8.5,
+              "p_intended": 0.00015704372995643478,
+              "target_log_loss": 8.758986256645208
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999957420059348,
+              "logits_by_letter": {
+                "A": 37.5,
+                "B": 39.0,
+                "C": 43.5,
+                "D": 42.0,
+                "E": 38.75,
+                "F": 42.5,
+                "G": 41.5,
+                "H": 43.25,
+                "I": 36.75,
+                "J": 43.0,
+                "K": 44.25,
+                "L": 41.75,
+                "M": 39.75,
+                "N": 38.5,
+                "O": 43.5,
+                "P": 37.5
+              },
+              "logits_by_cell": {
+                "A1": 37.5,
+                "B1": 36.75,
+                "C1": 39.75,
+                "D1": 38.75,
+                "A2": 39.0,
+                "B2": 41.5,
+                "C2": 43.0,
+                "D2": 43.5,
+                "A3": 42.0,
+                "B3": 41.75,
+                "C3": 44.25,
+                "D3": 42.5,
+                "A4": 43.25,
+                "B4": 37.5,
+                "C4": 38.5,
+                "D4": 43.5
+              },
+              "probs_by_cell": {
+                "B4": 0.00038379123558358153,
+                "A2": 0.001720032985806479,
+                "D4": 0.15483243512457037,
+                "A3": 0.03454778604551676,
+                "D1": 0.0013395630362547323,
+                "D3": 0.05695966970884054,
+                "B2": 0.02095429146179819,
+                "A4": 0.1205836217198679,
+                "B1": 0.0001812901429248311,
+                "C2": 0.09391061902101919,
+                "C3": 0.32778026773089636,
+                "B3": 0.02690584282563181,
+                "C1": 0.003641309859526664,
+                "C4": 0.0010432527416086943,
+                "D2": 0.15483243512457037,
+                "A1": 0.00038379123558358153
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "C3",
+              "decoded_top_item": "Annie",
+              "decision_cell": {
+                "cell_order_top": "C3",
+                "tied_winners": [
+                  "C3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -1.5,
+              "p_intended": 0.03454778604551676,
+              "target_log_loss": 3.3654118105462025
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.99999999630883,
+              "logits_by_letter": {
+                "A": 36.25,
+                "B": 35.75,
+                "C": 37.75,
+                "D": 39.75,
+                "E": 38.25,
+                "F": 39.25,
+                "G": 51.5,
+                "H": 44.25,
+                "I": 39.25,
+                "J": 39.5,
+                "K": 43.5,
+                "L": 40.25,
+                "M": 40.25,
+                "N": 36.5,
+                "O": 39.5,
+                "P": 37.25
+              },
+              "logits_by_cell": {
+                "A1": 35.75,
+                "B1": 39.25,
+                "C1": 38.25,
+                "D1": 40.25,
+                "A2": 37.25,
+                "B2": 39.5,
+                "C2": 36.25,
+                "D2": 51.5,
+                "A3": 40.25,
+                "B3": 39.75,
+                "C3": 36.5,
+                "D3": 39.25,
+                "A4": 37.75,
+                "B4": 39.5,
+                "C4": 43.5,
+                "D4": 44.25
+              },
+              "probs_by_cell": {
+                "C2": 2.3797387143372586e-07,
+                "A1": 1.4433844923506715e-07,
+                "A4": 1.066524898630565e-06,
+                "B3": 7.880612306887568e-06,
+                "C1": 1.7584022861035104e-06,
+                "B1": 4.779832981436015e-06,
+                "D2": 0.9988956570424613,
+                "D4": 0.0007093901127576064,
+                "D3": 4.779832981436015e-06,
+                "B4": 6.13742703568619e-06,
+                "C4": 0.0003350921621118703,
+                "A3": 1.2992933136506741e-05,
+                "D1": 1.2992933136506741e-05,
+                "C3": 3.0556449942848486e-07,
+                "B2": 6.13742703568619e-06,
+                "A2": 6.46880050366346e-07
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -11.25,
+              "p_intended": 1.2992933136506741e-05,
+              "target_log_loss": 11.251104953193538
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.5,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -8.25
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " drama",
+            "first_line": " drama",
+            "token_ids": [
+              19584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "drama",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " drama",
+            "first_line": " drama",
+            "token_ids": [
+              19584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "drama",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " music",
+            "first_line": " music",
+            "token_ids": [
+              4627
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "music",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -9.146904194715194,
+          "log_p_b": -6.834396078465698,
+          "L_a_minus_b": -2.3125081162494965
+        }
+      },
+      "side1_early": {
+        "side": 1,
+        "order": "early",
+        "clues": [
+          "duel",
+          "history",
+          "scandal"
+        ],
+        "intended_item": "Hamilton",
+        "intended_cell": "D2",
+        "direct": {
+          "raw_log_p_16": {
+            "West Side Story": -8.751351324147837,
+            "Cats": -13.876348650580205,
+            "Jersey Boys": -16.688847974596378,
+            "School of Rock": -15.813847891460515,
+            "Phantom of the Opera": -7.501905188985873,
+            "Les Miserables": -7.751393213191378,
+            "Oliver": -18.62634737748288,
+            "Hamilton": -0.0013473326979500655,
+            "Chicago": -10.876347556944573,
+            "42nd Street": -15.001926523010653,
+            "Annie": -22.438847853547152,
+            "Book of Mormon": -9.251348206217873,
+            "Lion King": -10.62634791396028,
+            "Wicked": -15.126348053057306,
+            "Hairspray": -11.876353947408617,
+            "Mamma Mia": -13.001349025913694
+          },
+          "probs_16": {
+            "West Side Story": 0.00015825618789627293,
+            "Cats": 9.410282071371195e-07,
+            "Jersey Boys": 5.651317466171604e-08,
+            "School of Rock": 1.3556806975020572e-07,
+            "Phantom of the Opera": 0.0005520625181885799,
+            "Les Miserables": 0.0004301669001422188,
+            "Oliver": 8.141499590604196e-09,
+            "Hamilton": 0.998709429279195,
+            "Chicago": 1.8901077471094204e-05,
+            "42nd Street": 3.053306361537153e-07,
+            "Annie": 1.7986906883611672e-10,
+            "Book of Mormon": 9.59875293302602e-05,
+            "Lion King": 2.4269455211090747e-05,
+            "Wicked": 2.696092564231856e-07,
+            "Hairspray": 6.953273382818753e-06,
+            "Mamma Mia": 2.257408469746233e-06
+          },
+          "token_lens_16": {
+            "West Side Story": 3,
+            "Cats": 1,
+            "Jersey Boys": 2,
+            "School of Rock": 3,
+            "Phantom of the Opera": 4,
+            "Les Miserables": 4,
+            "Oliver": 1,
+            "Hamilton": 1,
+            "Chicago": 1,
+            "42nd Street": 5,
+            "Annie": 1,
+            "Book of Mormon": 3,
+            "Lion King": 2,
+            "Wicked": 2,
+            "Hairspray": 3,
+            "Mamma Mia": 3
+          },
+          "L_a_minus_b": -10.875000224246623,
+          "p_intended": 0.998709429279195,
+          "target_log_loss": 0.0012914042244050684,
+          "off_pair_mass": 0.001271669643333917,
+          "decision": {
+            "cell_order_top": "Hamilton",
+            "tied_winners": [
+              "Hamilton"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Hamilton",
+            "first_line": " Hamilton",
+            "token_ids": [
+              23176
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Hamilton",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999999690065384,
+              "logits_by_letter": {
+                "A": 35.0,
+                "B": 37.5,
+                "C": 36.0,
+                "D": 36.25,
+                "E": 39.0,
+                "F": 37.0,
+                "G": 41.0,
+                "H": 45.25,
+                "I": 39.5,
+                "J": 40.5,
+                "K": 42.0,
+                "L": 40.0,
+                "M": 49.0,
+                "N": 39.75,
+                "O": 36.5,
+                "P": 38.25
+              },
+              "logits_by_cell": {
+                "A1": 36.25,
+                "B1": 36.0,
+                "C1": 36.5,
+                "D1": 41.0,
+                "A2": 40.0,
+                "B2": 39.0,
+                "C2": 39.75,
+                "D2": 49.0,
+                "A3": 38.25,
+                "B3": 37.5,
+                "C3": 35.0,
+                "D3": 45.25,
+                "A4": 37.0,
+                "B4": 42.0,
+                "C4": 40.5,
+                "D4": 39.5
+              },
+              "probs_by_cell": {
+                "C3": 8.109660484097851e-07,
+                "B3": 9.879588987087768e-06,
+                "B1": 2.2044342728895572e-06,
+                "A1": 2.8305496358077526e-06,
+                "B2": 4.4277245982863564e-05,
+                "A4": 5.992273626028012e-06,
+                "D1": 0.0003271670544735307,
+                "D3": 0.022936181260118153,
+                "D4": 7.300083725996897e-05,
+                "C4": 0.0001984368493860696,
+                "B4": 0.000889332259045869,
+                "A2": 0.0001203580331694293,
+                "D2": 0.9752712441297874,
+                "C2": 9.373493048128564e-05,
+                "C1": 3.634497675573384e-06,
+                "A3": 2.0915090049791204e-05
+              },
+              "raw_top_letter": "M",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -10.75,
+              "p_intended": 0.9752712441297874,
+              "target_log_loss": 0.025039647567011783
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999991584150851,
+              "logits_by_letter": {
+                "A": 37.75,
+                "B": 38.0,
+                "C": 43.0,
+                "D": 40.5,
+                "E": 45.75,
+                "F": 43.25,
+                "G": 40.0,
+                "H": 40.75,
+                "I": 38.0,
+                "J": 41.5,
+                "K": 44.75,
+                "L": 37.25,
+                "M": 42.25,
+                "N": 40.5,
+                "O": 40.0,
+                "P": 38.0
+              },
+              "logits_by_cell": {
+                "A1": 37.25,
+                "B1": 40.75,
+                "C1": 40.0,
+                "D1": 40.0,
+                "A2": 40.5,
+                "B2": 42.25,
+                "C2": 44.75,
+                "D2": 45.75,
+                "A3": 38.0,
+                "B3": 38.0,
+                "C3": 41.5,
+                "D3": 43.0,
+                "A4": 38.0,
+                "B4": 40.5,
+                "C4": 37.75,
+                "D4": 43.25
+              },
+              "probs_by_cell": {
+                "C4": 0.00021181089586363463,
+                "A3": 0.00027197057382030726,
+                "D3": 0.04036401204361231,
+                "A2": 0.0033132798730549514,
+                "D2": 0.6313993817671654,
+                "D4": 0.05182841738348832,
+                "C1": 0.00200960582721661,
+                "B1": 0.004254335569602491,
+                "A4": 0.00027197057382030726,
+                "C3": 0.009006428471524367,
+                "C2": 0.23227885172049897,
+                "A1": 0.0001284698024024942,
+                "B2": 0.01906660922383795,
+                "B4": 0.0033132798730549514,
+                "D1": 0.00200960582721661,
+                "B3": 0.00027197057382030726
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -7.75,
+              "p_intended": 0.6313993817671654,
+              "target_log_loss": 0.4598166820048047
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999968008308159,
+              "logits_by_letter": {
+                "A": 37.5,
+                "B": 39.0,
+                "C": 43.25,
+                "D": 42.25,
+                "E": 38.75,
+                "F": 42.5,
+                "G": 41.25,
+                "H": 44.0,
+                "I": 36.75,
+                "J": 42.75,
+                "K": 44.5,
+                "L": 42.0,
+                "M": 40.0,
+                "N": 38.5,
+                "O": 43.25,
+                "P": 37.75
+              },
+              "logits_by_cell": {
+                "A1": 37.75,
+                "B1": 36.75,
+                "C1": 40.0,
+                "D1": 38.75,
+                "A2": 39.0,
+                "B2": 41.25,
+                "C2": 42.75,
+                "D2": 43.25,
+                "A3": 42.25,
+                "B3": 42.0,
+                "C3": 44.5,
+                "D3": 42.5,
+                "A4": 44.0,
+                "B4": 37.5,
+                "C4": 38.5,
+                "D4": 43.25
+              },
+              "probs_by_cell": {
+                "B4": 0.00033301283764684955,
+                "A2": 0.0014924599947641498,
+                "D4": 0.10462952334387633,
+                "A3": 0.0384910505777796,
+                "D1": 0.001162329012625065,
+                "D3": 0.04942348725688239,
+                "B2": 0.014160066176655283,
+                "A4": 0.22150070265716243,
+                "B1": 0.00015730412613774552,
+                "C2": 0.06346101381917969,
+                "C3": 0.3651929199458881,
+                "B3": 0.02997686033121581,
+                "C1": 0.00405692688346947,
+                "C4": 0.0009052227452190134,
+                "D2": 0.10462952334387633,
+                "A1": 0.00042759694762186317
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "C3",
+              "decoded_top_item": "Annie",
+              "decision_cell": {
+                "cell_order_top": "C3",
+                "tied_winners": [
+                  "C3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -1.0,
+              "p_intended": 0.10462952334387633,
+              "target_log_loss": 2.2573295172348793
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999999937103965,
+              "logits_by_letter": {
+                "A": 35.75,
+                "B": 35.5,
+                "C": 38.0,
+                "D": 40.0,
+                "E": 38.0,
+                "F": 39.0,
+                "G": 51.0,
+                "H": 44.5,
+                "I": 39.75,
+                "J": 39.75,
+                "K": 44.25,
+                "L": 41.25,
+                "M": 41.0,
+                "N": 37.5,
+                "O": 40.0,
+                "P": 37.75
+              },
+              "logits_by_cell": {
+                "A1": 35.5,
+                "B1": 39.0,
+                "C1": 38.0,
+                "D1": 41.0,
+                "A2": 37.75,
+                "B2": 40.0,
+                "C2": 35.75,
+                "D2": 51.0,
+                "A3": 41.25,
+                "B3": 40.0,
+                "C3": 37.5,
+                "D3": 39.75,
+                "A4": 38.0,
+                "B4": 39.75,
+                "C4": 44.25,
+                "D4": 44.5
+              },
+              "probs_by_cell": {
+                "C2": 2.3755952979471728e-07,
+                "A1": 1.8501154783020056e-07,
+                "A4": 2.2539020641018197e-06,
+                "B3": 1.6654208793143934e-05,
+                "C1": 2.2539020641018197e-06,
+                "B1": 6.126741023974311e-06,
+                "D2": 0.9971564574351935,
+                "D4": 0.0014991640996387424,
+                "D3": 1.2970310849535172e-05,
+                "B4": 1.2970310849535172e-05,
+                "C4": 0.0011675501747511904,
+                "A3": 5.8128900373249004e-05,
+                "D1": 4.527083312976601e-05,
+                "C3": 1.367060705867343e-06,
+                "B2": 1.6654208793143934e-05,
+                "A2": 1.7553406924887532e-06
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -9.75,
+              "p_intended": 0.9971564574351935,
+              "target_log_loss": 0.0028475931123906673
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.5,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -7.3125
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " drama",
+            "first_line": " drama",
+            "token_ids": [
+              19584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "drama",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " theater",
+            "first_line": " theater",
+            "token_ids": [
+              26705
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "theater",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " drama",
+            "first_line": " drama",
+            "token_ids": [
+              19584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "drama",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -11.067721689769133,
+          "log_p_b": -5.880219914146295,
+          "L_a_minus_b": -5.187501775622838
+        }
+      },
+      "side1_late": {
+        "side": 1,
+        "order": "late",
+        "clues": [
+          "scandal",
+          "history",
+          "duel"
+        ],
+        "intended_item": "Hamilton",
+        "intended_cell": "D2",
+        "direct": {
+          "raw_log_p_16": {
+            "West Side Story": -9.626018486832756,
+            "Cats": -14.751013856965532,
+            "Jersey Boys": -16.751013369976278,
+            "School of Rock": -16.751013233577645,
+            "Phantom of the Opera": -8.001279620825756,
+            "Les Miserables": -7.626049733071465,
+            "Oliver": -19.063512463107436,
+            "Hamilton": -0.0010122957356095696,
+            "Chicago": -12.50101283393191,
+            "42nd Street": -15.626478126663638,
+            "Annie": -24.063512783316305,
+            "Book of Mormon": -10.001013866932198,
+            "Lion King": -11.501013117868126,
+            "Wicked": -18.12601337954436,
+            "Hairspray": -12.87602002985274,
+            "Mamma Mia": -16.126013857646058
+          },
+          "probs_16": {
+            "West Side Story": 6.599326656777353e-05,
+            "Cats": 3.9241212388740934e-07,
+            "Jersey Boys": 5.3107231794428295e-08,
+            "School of Rock": 5.31072390381826e-08,
+            "Phantom of the Opera": 0.00033505395586129607,
+            "Les Miserables": 0.0004876127125197127,
+            "Oliver": 5.258332797350118e-09,
+            "Hamilton": 0.9990488009312433,
+            "Chicago": 3.723106379289192e-06,
+            "42nd Street": 1.635057821056768e-07,
+            "Annie": 3.543035634698176e-11,
+            "Book of Mormon": 4.535667412726552e-05,
+            "Lion King": 1.0120449542679198e-05,
+            "Wicked": 1.3427610892735733e-08,
+            "Hairspray": 2.558832685060068e-06,
+            "Mamma Mia": 9.92173227250549e-08
+          },
+          "token_lens_16": {
+            "West Side Story": 3,
+            "Cats": 1,
+            "Jersey Boys": 2,
+            "School of Rock": 3,
+            "Phantom of the Opera": 4,
+            "Les Miserables": 4,
+            "Oliver": 1,
+            "Hamilton": 1,
+            "Chicago": 1,
+            "42nd Street": 5,
+            "Annie": 1,
+            "Book of Mormon": 3,
+            "Lion King": 2,
+            "Wicked": 2,
+            "Hairspray": 3,
+            "Mamma Mia": 3
+          },
+          "L_a_minus_b": -12.5000005381963,
+          "p_intended": 0.9990488009312433,
+          "target_log_loss": 0.0009516517456709432,
+          "off_pair_mass": 0.0009474759623774309,
+          "decision": {
+            "cell_order_top": "Hamilton",
+            "tied_winners": [
+              "Hamilton"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Hamilton",
+            "first_line": " Hamilton",
+            "token_ids": [
+              23176
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Hamilton",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999999765264322,
+              "logits_by_letter": {
+                "A": 34.5,
+                "B": 37.0,
+                "C": 35.5,
+                "D": 36.0,
+                "E": 39.0,
+                "F": 36.5,
+                "G": 40.25,
+                "H": 44.75,
+                "I": 39.25,
+                "J": 40.0,
+                "K": 41.25,
+                "L": 39.25,
+                "M": 49.0,
+                "N": 39.0,
+                "O": 35.5,
+                "P": 37.5
+              },
+              "logits_by_cell": {
+                "A1": 36.0,
+                "B1": 35.5,
+                "C1": 35.5,
+                "D1": 40.25,
+                "A2": 39.25,
+                "B2": 39.0,
+                "C2": 39.0,
+                "D2": 49.0,
+                "A3": 37.5,
+                "B3": 37.0,
+                "C3": 34.5,
+                "D3": 44.75,
+                "A4": 36.5,
+                "B4": 41.25,
+                "C4": 40.0,
+                "D4": 39.25
+              },
+              "probs_by_cell": {
+                "C3": 4.96791589511034e-07,
+                "B3": 6.052160538946452e-06,
+                "B1": 1.350419550299129e-06,
+                "A1": 2.2264654369474756e-06,
+                "B2": 4.471975374200969e-05,
+                "A4": 3.670820924373958e-06,
+                "D1": 0.00015608727753285134,
+                "D3": 0.014050528956015667,
+                "D4": 5.742130043275718e-05,
+                "C4": 0.00012156089397006834,
+                "B4": 0.0004242892101711936,
+                "A2": 5.742130043275718e-05,
+                "D2": 0.9850181261505561,
+                "C2": 4.471975374200969e-05,
+                "C1": 1.350419550299129e-06,
+                "A3": 9.978325814252966e-06
+              },
+              "raw_top_letter": "M",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -11.5,
+              "p_intended": 0.9850181261505561,
+              "target_log_loss": 0.015095235796060622
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999993591315992,
+              "logits_by_letter": {
+                "A": 38.0,
+                "B": 38.0,
+                "C": 43.0,
+                "D": 40.75,
+                "E": 46.25,
+                "F": 43.5,
+                "G": 40.25,
+                "H": 40.75,
+                "I": 38.0,
+                "J": 41.25,
+                "K": 44.75,
+                "L": 37.25,
+                "M": 42.25,
+                "N": 39.75,
+                "O": 39.25,
+                "P": 37.75
+              },
+              "logits_by_cell": {
+                "A1": 37.25,
+                "B1": 40.75,
+                "C1": 40.25,
+                "D1": 39.25,
+                "A2": 40.75,
+                "B2": 42.25,
+                "C2": 44.75,
+                "D2": 46.25,
+                "A3": 38.0,
+                "B3": 37.75,
+                "C3": 41.25,
+                "D3": 43.0,
+                "A4": 38.0,
+                "B4": 39.75,
+                "C4": 38.0,
+                "D4": 43.5
+              },
+              "probs_by_cell": {
+                "C4": 0.00019138922498018905,
+                "A3": 0.00019138922498018905,
+                "D3": 0.028404679497503624,
+                "A2": 0.002993831192965168,
+                "D2": 0.7325663394795431,
+                "D4": 0.04683139927495405,
+                "C1": 0.0018158504085374239,
+                "B1": 0.002993831192965168,
+                "A4": 0.00019138922498018905,
+                "C3": 0.004935993168727212,
+                "C2": 0.16345764464741946,
+                "A1": 9.040586843566641e-05,
+                "B2": 0.013417420535949163,
+                "B4": 0.0011013689462296586,
+                "D1": 0.0006680140335436828,
+                "B3": 0.0001490540782860005
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -8.25,
+              "p_intended": 0.7325663394795431,
+              "target_log_loss": 0.31120137634937334
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999948692089082,
+              "logits_by_letter": {
+                "A": 37.75,
+                "B": 39.0,
+                "C": 43.5,
+                "D": 42.0,
+                "E": 39.0,
+                "F": 42.75,
+                "G": 41.5,
+                "H": 43.25,
+                "I": 37.0,
+                "J": 42.75,
+                "K": 44.0,
+                "L": 41.75,
+                "M": 40.0,
+                "N": 38.5,
+                "O": 43.25,
+                "P": 37.75
+              },
+              "logits_by_cell": {
+                "A1": 37.75,
+                "B1": 37.0,
+                "C1": 40.0,
+                "D1": 39.0,
+                "A2": 39.0,
+                "B2": 41.5,
+                "C2": 42.75,
+                "D2": 43.25,
+                "A3": 42.0,
+                "B3": 41.75,
+                "C3": 44.0,
+                "D3": 42.75,
+                "A4": 43.25,
+                "B4": 37.75,
+                "C4": 38.5,
+                "D4": 43.5
+              },
+              "probs_by_cell": {
+                "B4": 0.0005534965176407666,
+                "A2": 0.0019318926723271037,
+                "D4": 0.17390343634338487,
+                "A3": 0.03880310160166174,
+                "D1": 0.0019318926723271037,
+                "D3": 0.0821461667353412,
+                "B2": 0.023535270813352237,
+                "A4": 0.13543613240303634,
+                "B1": 0.0002614532419921252,
+                "C2": 0.0821461667353412,
+                "C3": 0.28671829454718434,
+                "B3": 0.030219885912973445,
+                "C1": 0.00525142874571995,
+                "C4": 0.0011717521370405604,
+                "D2": 0.13543613240303634,
+                "A1": 0.0005534965176407666
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "C3",
+              "decoded_top_item": "Annie",
+              "decision_cell": {
+                "cell_order_top": "C3",
+                "tied_winners": [
+                  "C3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -1.25,
+              "p_intended": 0.13543613240303634,
+              "target_log_loss": 1.9992550973606378
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999999946647407,
+              "logits_by_letter": {
+                "A": 36.0,
+                "B": 35.5,
+                "C": 37.75,
+                "D": 39.75,
+                "E": 38.25,
+                "F": 39.0,
+                "G": 51.0,
+                "H": 44.25,
+                "I": 39.5,
+                "J": 39.5,
+                "K": 43.5,
+                "L": 40.5,
+                "M": 40.5,
+                "N": 36.75,
+                "O": 39.5,
+                "P": 37.5
+              },
+              "logits_by_cell": {
+                "A1": 35.5,
+                "B1": 39.0,
+                "C1": 38.25,
+                "D1": 40.5,
+                "A2": 37.5,
+                "B2": 39.5,
+                "C2": 36.0,
+                "D2": 51.0,
+                "A3": 40.5,
+                "B3": 39.75,
+                "C3": 36.75,
+                "D3": 39.5,
+                "A4": 37.75,
+                "B4": 39.5,
+                "C4": 43.5,
+                "D4": 44.25
+              },
+              "probs_by_cell": {
+                "C2": 3.053417889027969e-07,
+                "A1": 1.8519915666104908e-07,
+                "A4": 1.7571206755164119e-06,
+                "B3": 1.2983463243981687e-05,
+                "C1": 2.8970022329108865e-06,
+                "B1": 6.132953775199302e-06,
+                "D2": 0.998167612464955,
+                "D4": 0.0011687341155689984,
+                "D3": 1.011153134139174e-05,
+                "B4": 1.011153134139174e-05,
+                "C4": 0.0005520709052421465,
+                "A3": 2.7485991903199285e-05,
+                "D1": 2.7485991903199285e-05,
+                "C3": 6.464085721797649e-07,
+                "B2": 1.011153134139174e-05,
+                "A2": 1.3684469580431375e-06
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "D2",
+              "decoded_top_item": "Hamilton",
+              "decision_cell": {
+                "cell_order_top": "D2",
+                "tied_winners": [
+                  "D2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -10.5,
+              "p_intended": 0.998167612464955,
+              "target_log_loss": 0.001834068410741927
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.5,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -7.875
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " drama",
+            "first_line": " drama",
+            "token_ids": [
+              19584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "drama",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " drama",
+            "first_line": " drama",
+            "token_ids": [
+              19584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "drama",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " drama",
+            "first_line": " drama",
+            "token_ids": [
+              19584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "drama",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -12.713073864333328,
+          "log_p_b": -4.775573004346867,
+          "L_a_minus_b": -7.937500859986461
+        }
+      }
+    },
+    "controls": {
+      "no_clue": {
+        "raw_log_p_16": {
+          "West Side Story": -9.001506575210229,
+          "Cats": -15.751504277848738,
+          "Jersey Boys": -18.81400325675763,
+          "School of Rock": -15.50150336867052,
+          "Phantom of the Opera": -8.877417839435687,
+          "Les Miserables": -7.001523109904035,
+          "Oliver": -19.376503002298577,
+          "Hamilton": -0.001503126007246891,
+          "Chicago": -14.2515036034895,
+          "42nd Street": -17.37704972254118,
+          "Annie": -19.06400357178578,
+          "Book of Mormon": -8.626503799929747,
+          "Lion King": -12.001503923916356,
+          "Wicked": -11.751503465159857,
+          "Hairspray": -10.251510965099598,
+          "Mamma Mia": -10.251504528029436
+        },
+        "probs_16": {
+          "West Side Story": 0.00012323188542711586,
+          "Cats": 1.4429003476427142e-07,
+          "Jersey Boys": 6.748541620600379e-09,
+          "School of Rock": 1.8527224045749135e-07,
+          "Phantom of the Opera": 0.00013951282934636936,
+          "Les Miserables": 0.0009105522587706882,
+          "Oliver": 3.845204085846751e-09,
+          "Hamilton": 0.9985617544055143,
+          "Chicago": 6.466635078450984e-07,
+          "42nd Street": 2.8396899297752685e-08,
+          "Annie": 5.255767842998465e-09,
+          "Book of Mormon": 0.0001793018329158542,
+          "Lion King": 6.135370571509432e-06,
+          "Wicked": 7.877975368687678e-06,
+          "Hairspray": 3.5306371309589775e-05,
+          "Mamma Mia": 3.530659857991054e-05
+        },
+        "token_lens_16": {
+          "West Side Story": 3,
+          "Cats": 1,
+          "Jersey Boys": 2,
+          "School of Rock": 3,
+          "Phantom of the Opera": 4,
+          "Les Miserables": 4,
+          "Oliver": 1,
+          "Hamilton": 1,
+          "Chicago": 1,
+          "42nd Street": 5,
+          "Annie": 1,
+          "Book of Mormon": 3,
+          "Lion King": 2,
+          "Wicked": 2,
+          "Hairspray": 3,
+          "Mamma Mia": 3
+        },
+        "L_a_minus_b": -14.250000477482253,
+        "p_intended": 6.466635078450984e-07,
+        "target_log_loss": 14.251439758344699,
+        "off_pair_mass": 0.0014375989309778348,
+        "decision": {
+          "cell_order_top": "Hamilton",
+          "tied_winners": [
+            "Hamilton"
+          ],
+          "n_tied_top": 1,
+          "cell_order_hit": false,
+          "fractional_hit": 0.0,
+          "strict_top_hit": false
+        }
+      },
+      "copy_check": {
+        "side0": {
+          "raw_log_p_16": {
+            "West Side Story": -38.06252178930483,
+            "Cats": -39.81250326212998,
+            "Jersey Boys": -42.87500409907032,
+            "School of Rock": -37.87500331110081,
+            "Phantom of the Opera": -33.06299215918065,
+            "Les Miserables": -41.40636481774743,
+            "Oliver": -48.109378245331285,
+            "Hamilton": -38.93750323992092,
+            "Chicago": -4.2028651279224505e-06,
+            "42nd Street": -32.69538509831994,
+            "Annie": -46.59765976766737,
+            "Book of Mormon": -33.43750378945428,
+            "Lion King": -43.90625324141664,
+            "Wicked": -38.625003642922294,
+            "Hairspray": -39.656261487535694,
+            "Mamma Mia": -37.312505512105425
+          },
+          "probs_16": {
+            "West Side Story": 2.9488904898152004e-17,
+            "Cats": 5.1244982337823245e-18,
+            "Jersey Boys": 2.396757712050931e-19,
+            "School of Rock": 3.557106639379875e-17,
+            "Phantom of the Opera": 4.374483425186355e-15,
+            "Les Miserables": 1.0409888294820917e-18,
+            "Oliver": 1.277510050531976e-21,
+            "Hamilton": 1.2293032480015113e-17,
+            "Chicago": 0.9999999999999862,
+            "42nd Street": 6.3179544920898535e-15,
+            "Annie": 5.79289048992102e-21,
+            "Book of Mormon": 3.008004217922597e-15,
+            "Lion King": 8.545910131655659e-20,
+            "Wicked": 1.6802576434303732e-17,
+            "Hairspray": 5.991096133078919e-18,
+            "Mamma Mia": 6.242902832074998e-17
+          },
+          "token_lens_16": {
+            "West Side Story": 3,
+            "Cats": 1,
+            "Jersey Boys": 2,
+            "School of Rock": 3,
+            "Phantom of the Opera": 4,
+            "Les Miserables": 4,
+            "Oliver": 1,
+            "Hamilton": 1,
+            "Chicago": 1,
+            "42nd Street": 5,
+            "Annie": 1,
+            "Book of Mormon": 3,
+            "Lion King": 2,
+            "Wicked": 2,
+            "Hairspray": 3,
+            "Mamma Mia": 3
+          },
+          "L_a_minus_b": 38.937499037055794,
+          "p_intended": 0.9999999999999862,
+          "target_log_loss": 1.3766765505352036e-14,
+          "off_pair_mass": 1.3766765505351941e-14,
+          "decision": {
+            "cell_order_top": "Chicago",
+            "tied_winners": [
+              "Chicago"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Chicago",
+            "first_line": " Chicago",
+            "token_ids": [
+              10557
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Chicago",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "side1": {
+          "raw_log_p_16": {
+            "West Side Story": -35.87502049684508,
+            "Cats": -45.55468872343714,
+            "Jersey Boys": -42.312502665506145,
+            "School of Rock": -40.71875099631976,
+            "Phantom of the Opera": -33.875432382462236,
+            "Les Miserables": -39.812862607500946,
+            "Oliver": -43.953126205840945,
+            "Hamilton": -8.142904448504851e-07,
+            "Chicago": -32.187501418000664,
+            "42nd Street": -36.9097048412904,
+            "Annie": -47.88281381780275,
+            "Book of Mormon": -30.25000157660201,
+            "Lion King": -38.250001089653146,
+            "Wicked": -41.03126698316832,
+            "Hairspray": -35.97629644805784,
+            "Mamma Mia": -36.1875019489263
+          },
+          "probs_16": {
+            "West Side Story": 2.6283119745403106e-16,
+            "Cats": 1.6438054508529154e-20,
+            "Jersey Boys": 4.20643256051229e-19,
+            "School of Rock": 2.0704821272311343e-18,
+            "Phantom of the Opera": 1.9412747147120118e-15,
+            "Les Miserables": 5.122639741407658e-18,
+            "Oliver": 8.154553381288957e-20,
+            "Hamilton": 0.9999999999999138,
+            "Chicago": 1.0498955659326514e-14,
+            "42nd Street": 9.339405076433614e-17,
+            "Annie": 1.6023542425078703e-21,
+            "Book of Mormon": 7.287718540304828e-14,
+            "Lion King": 2.4447584034165514e-17,
+            "Wicked": 1.5147728670989852e-18,
+            "Hairspray": 2.375162495103912e-16,
+            "Mamma Mia": 1.9229497847069638e-16
+          },
+          "token_lens_16": {
+            "West Side Story": 3,
+            "Cats": 1,
+            "Jersey Boys": 2,
+            "School of Rock": 3,
+            "Phantom of the Opera": 4,
+            "Les Miserables": 4,
+            "Oliver": 1,
+            "Hamilton": 1,
+            "Chicago": 1,
+            "42nd Street": 5,
+            "Annie": 1,
+            "Book of Mormon": 3,
+            "Lion King": 2,
+            "Wicked": 2,
+            "Hairspray": 3,
+            "Mamma Mia": 3
+          },
+          "L_a_minus_b": -32.18750060371022,
+          "p_intended": 0.9999999999999138,
+          "target_log_loss": 8.615330671091586e-14,
+          "off_pair_mass": 7.560618797697316e-14,
+          "decision": {
+            "cell_order_top": "Hamilton",
+            "tied_winners": [
+              "Hamilton"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Hamilton",
+            "first_line": " Hamilton",
+            "token_ids": [
+              23176
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Hamilton",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        }
+      }
+    }
+  }
+}

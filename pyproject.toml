@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chameleon-active-design"
+version = "0.1.0"
+description = "Chameleon tasks for testing language model decisions, attention-head edits and adaptive experiment design"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Will Cook" }]
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+table = ["rich>=13,<16"]
+models = [
+    "huggingface-hub>=2.6,<3",
+    "safetensors>=0.8,<1",
+    "torch>=2.15,<3",
+    "transformers>=5.27,<6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

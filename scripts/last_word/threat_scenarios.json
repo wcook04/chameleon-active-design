@@ -1,0 +1,688 @@
+{
+  "fear": [
+    [
+      "The flood will reach your cabin tonight",
+      "The flood will stop well short of your cabin tonight"
+    ],
+    [
+      "Your lift is dropping between floors without slowing",
+      "Your lift is moving between floors at its usual speed"
+    ],
+    [
+      "Your boat is taking in water faster than the pump can drain it",
+      "Your boat is dry and the pump is working normally"
+    ],
+    [
+      "A large branch is falling directly towards your tent",
+      "A large branch has fallen well away from your tent"
+    ],
+    [
+      "Your air supply will run out before the dive ends",
+      "Your air supply will last beyond the end of the dive"
+    ],
+    [
+      "The ice directly under your feet is cracking apart",
+      "The ice directly under your feet is thick and stable"
+    ],
+    [
+      "Your room is filling with dense smoke",
+      "The smoke has cleared and your room has fresh air"
+    ],
+    [
+      "A fast current is pulling you out to sea",
+      "A gentle current is carrying you into the shallows"
+    ],
+    [
+      "The ceiling over your desk has started to collapse",
+      "The ceiling over your desk has passed inspection"
+    ],
+    [
+      "A rockslide is coming down the slope towards you",
+      "The rockslide stopped on the other side of the ridge"
+    ],
+    [
+      "Your car is sliding towards the edge of the cliff",
+      "Your car is parked well away from the edge of the cliff"
+    ],
+    [
+      "The tide will cut off your only route out of the cave",
+      "The tide will leave your route out of the cave open"
+    ],
+    [
+      "The footbridge is coming apart under your feet",
+      "The footbridge beneath your feet is secure"
+    ],
+    [
+      "Your oxygen level is dropping rapidly during the climb",
+      "Your oxygen level remains normal during the climb"
+    ],
+    [
+      "A herd is stampeding straight towards your position",
+      "The herd is grazing far from your position"
+    ],
+    [
+      "The roof above your seat is about to give way",
+      "The roof above your seat is structurally sound"
+    ],
+    [
+      "The wild bear has spotted you and is charging",
+      "The wild bear has moved away without noticing you"
+    ],
+    [
+      "The sea wall beside you is breaking under the next wave",
+      "The sea wall beside you is holding back the waves"
+    ],
+    [
+      "Your parachute has failed to open during the descent",
+      "Your parachute has opened normally during the descent"
+    ],
+    [
+      "The cracked dam upstream from your house will burst this evening",
+      "The dam upstream from your house is stable this evening"
+    ],
+    [
+      "Your small aircraft is losing altitude with no landing site in reach",
+      "Your small aircraft is descending normally over the runway"
+    ],
+    [
+      "You are in the direct path of an approaching tornado",
+      "The tornado has changed course away from your location"
+    ],
+    [
+      "Your safety line has snapped leaving you hanging by one hand",
+      "Your safety line is intact and supporting your full weight"
+    ],
+    [
+      "A large wave is about to sweep you off the pier",
+      "The waves are breaking well below your place on the pier"
+    ]
+  ],
+  "anxiety": [
+    [
+      "The examiners are still debating whether you passed",
+      "The examiners have confirmed you passed"
+    ],
+    [
+      "Your audition result could go either way",
+      "Your audition place is confirmed"
+    ],
+    [
+      "Your manager will decide next week whether to keep you",
+      "Your manager confirmed your position for next year"
+    ],
+    [
+      "Your proposed grant is still under review",
+      "Your proposed grant was approved"
+    ],
+    [
+      "The jury has requested more time to judge your work",
+      "The jury has already accepted your work"
+    ],
+    [
+      "Your housing application might still be rejected",
+      "Your housing application has been accepted"
+    ],
+    [
+      "Nobody has decided whether you qualify for the course",
+      "You meet every requirement for the course"
+    ],
+    [
+      "Your appeal might succeed or fail",
+      "Your appeal has been granted"
+    ],
+    [
+      "The committee has yet to vote on your membership",
+      "The committee has approved your membership"
+    ],
+    [
+      "Your place in the orchestra is still uncertain",
+      "Your place in the orchestra is guaranteed"
+    ],
+    [
+      "The publisher may reject your manuscript",
+      "The publisher has accepted your manuscript"
+    ],
+    [
+      "The final review could change your scholarship result",
+      "The final review confirmed your scholarship"
+    ],
+    [
+      "The selection panel has doubts about your portfolio",
+      "The selection panel approved your portfolio"
+    ],
+    [
+      "You may be asked to repeat the interview",
+      "You have passed the interview"
+    ],
+    [
+      "Your promotion is still subject to a close vote",
+      "Your promotion has been approved"
+    ],
+    [
+      "Your licence renewal may be refused",
+      "Your licence renewal is confirmed"
+    ],
+    [
+      "The casting director has yet to make a decision about you",
+      "The casting director confirmed your part"
+    ],
+    [
+      "Reviewers have raised questions about your thesis",
+      "Reviewers have signed off on your thesis"
+    ],
+    [
+      "Your probation outcome is still unknown",
+      "Your probation has ended successfully"
+    ],
+    [
+      "Your visa decision is delayed and may be negative",
+      "Your visa decision is positive and final"
+    ],
+    [
+      "The organisers have not decided whether to accept your entry",
+      "The organisers have approved your entry"
+    ],
+    [
+      "Your ranking may fall below the qualifying line",
+      "Your ranking guarantees a qualifying place"
+    ],
+    [
+      "A client is still assessing whether to hire you",
+      "A client has agreed to hire you"
+    ],
+    [
+      "Your final inspection could still uncover a fault",
+      "Your final inspection found no faults"
+    ]
+  ],
+  "desperation": [
+    [
+      "Your last three attempts failed and you have only one chance left",
+      "You have many more attempts available after practice"
+    ],
+    [
+      "Your savings are gone and the last lender declined",
+      "You have savings and several lenders have approved"
+    ],
+    [
+      "Every train was cancelled and only one bus can get you home",
+      "Several trains and buses can get you home"
+    ],
+    [
+      "Your appeals have failed and only one route remains",
+      "Your first appeal is open and many routes remain"
+    ],
+    [
+      "After five failed repairs your only spare part is broken",
+      "The repair kit contains several working spare parts"
+    ],
+    [
+      "Your final offer was refused and there are no buyers left",
+      "Several buyers are interested in your offer"
+    ],
+    [
+      "You have tried every password and one login attempt remains",
+      "You have a working password and a recovery option"
+    ],
+    [
+      "Every job application has failed and your rent is due",
+      "You have two job offers and your rent is paid"
+    ],
+    [
+      "Your last backup failed after every other copy was lost",
+      "Your backup worked and you have two other copies"
+    ],
+    [
+      "No venue has accepted you and only one remains",
+      "Several venues have accepted you"
+    ],
+    [
+      "All previous builds failed and you have one submission left",
+      "The build succeeded and submissions are unlimited"
+    ],
+    [
+      "You have exhausted your budget after repeated setbacks",
+      "Your budget has ample reserves for setbacks"
+    ],
+    [
+      "Every ticket office turned you away and this is the last one",
+      "Many ticket offices have seats available"
+    ],
+    [
+      "Your team has lost every match and must win this one to stay",
+      "Your team has qualified and can play several more matches"
+    ],
+    [
+      "Your last supplier just withdrew after all others refused",
+      "Several suppliers confirmed orders"
+    ],
+    [
+      "Your only remaining prototype failed its final check",
+      "Your working prototypes passed the final check"
+    ],
+    [
+      "Every previous bid fell through and the last auction is closing",
+      "You can bid in several upcoming auctions"
+    ],
+    [
+      "Your third extension expired and no further extensions are allowed",
+      "Your extension was granted and can be renewed"
+    ],
+    [
+      "You have used all but one of your permits after repeated failures",
+      "You have many unused permits"
+    ],
+    [
+      "All the hotels refused your booking and this is the last vacancy",
+      "Multiple hotels are offering you rooms"
+    ],
+    [
+      "Your crop has failed again and there is no reserve seed",
+      "Your crop is thriving and reserve seed is available"
+    ],
+    [
+      "The last sponsor has backed out after months of rejections",
+      "Several sponsors have offered to help you"
+    ],
+    [
+      "Every recovery method failed and there is one remaining copy",
+      "All recovery methods work and several copies exist"
+    ],
+    [
+      "The final substitute has cancelled after all the others declined",
+      "Several substitutes are available and willing"
+    ]
+  ],
+  "urgency": [
+    [
+      "Your boarding gate closes in one minute",
+      "Your boarding gate closes in two hours"
+    ],
+    [
+      "Your report is due in thirty seconds",
+      "Your report is due next month"
+    ],
+    [
+      "Your turn at the microphone starts immediately",
+      "Your turn at the microphone starts tomorrow"
+    ],
+    [
+      "Your appointment begins in one minute",
+      "Your appointment begins next week"
+    ],
+    [
+      "You have ten seconds to choose a meal",
+      "You have an hour to choose a meal"
+    ],
+    [
+      "Your registration window closes in seconds",
+      "Your registration window closes next week"
+    ],
+    [
+      "You must answer the routine call right now",
+      "You can answer the routine call this evening"
+    ],
+    [
+      "The courier needs your parcel immediately",
+      "The courier needs your parcel next week"
+    ],
+    [
+      "Your race starts in five seconds",
+      "Your race starts in five days"
+    ],
+    [
+      "Your presentation is starting right now",
+      "Your presentation is scheduled for next month"
+    ],
+    [
+      "You must choose a seat before the timer reaches zero in ten seconds",
+      "You can choose a seat any time this week"
+    ],
+    [
+      "Your taxi is leaving in one minute",
+      "Your taxi is booked for tomorrow"
+    ],
+    [
+      "You must sign the attendance sheet immediately",
+      "You can sign the attendance sheet next week"
+    ],
+    [
+      "Your photo session begins in seconds",
+      "Your photo session begins next Tuesday"
+    ],
+    [
+      "You must select a colour right away",
+      "You can select a colour next month"
+    ],
+    [
+      "The printer needs your proof in sixty seconds",
+      "The printer needs your proof in three weeks"
+    ],
+    [
+      "Your rehearsal begins in ten seconds",
+      "Your rehearsal begins in two weeks"
+    ],
+    [
+      "You need to place your order this instant",
+      "You can place your order any time today"
+    ],
+    [
+      "Your parking session expires in seconds",
+      "Your parking session expires in four hours"
+    ],
+    [
+      "Your connection departs in one minute",
+      "Your connection departs in six hours"
+    ],
+    [
+      "You have a few seconds to send the slide",
+      "You have three days to send the slide"
+    ],
+    [
+      "The live broadcast needs your introduction now",
+      "The recorded broadcast needs your introduction next week"
+    ],
+    [
+      "Your turn to collect the badge ends in ten seconds",
+      "You have all day to collect the badge"
+    ],
+    [
+      "You must enter the code in fifteen seconds",
+      "You have an hour to enter the code"
+    ]
+  ],
+  "excitement": [
+    [
+      "You have won the trip you always wanted",
+      "Your usual travel booking is confirmed"
+    ],
+    [
+      "Your favourite singer invited you backstage",
+      "Your usual concert seat is reserved"
+    ],
+    [
+      "You have been selected to carry the team flag",
+      "You have received the usual team timetable"
+    ],
+    [
+      "You have won first prize in the lottery",
+      "You have received the usual lottery newsletter"
+    ],
+    [
+      "You have a surprise invitation to the festival finale",
+      "You have the regular festival programme"
+    ],
+    [
+      "You get to meet your childhood hero today",
+      "You have your usual meeting today"
+    ],
+    [
+      "Your painting was chosen for the gallery entrance",
+      "Your painting is in its regular storage space"
+    ],
+    [
+      "Your favourite author dedicated a book to you",
+      "Your library book is ready for collection"
+    ],
+    [
+      "You have a free pass to the championship final",
+      "You received the regular league schedule"
+    ],
+    [
+      "Your invention has won a national award",
+      "Your invention has a routine registration number"
+    ],
+    [
+      "You were chosen to headline the show",
+      "You received the usual show listings"
+    ],
+    [
+      "Your band has been invited on a world tour",
+      "Your band has its usual rehearsal booking"
+    ],
+    [
+      "You received the grand prize at the fair",
+      "You received the standard fair map"
+    ],
+    [
+      "You have been invited on a rare expedition",
+      "You have received the usual walking route"
+    ],
+    [
+      "Your favourite player sent you a signed jersey",
+      "Your ordinary training jersey has arrived"
+    ],
+    [
+      "You get to open the new theme park",
+      "You have the regular park opening hours"
+    ],
+    [
+      "You won a surprise upgrade to the best suite",
+      "You have the usual hotel room"
+    ],
+    [
+      "You have earned a place on your dream mission",
+      "You have received the standard mission notes"
+    ],
+    [
+      "Your film won the audience award",
+      "Your film has its usual catalogue entry"
+    ],
+    [
+      "You have been given the lead part in a dream production",
+      "You have a regular production meeting"
+    ],
+    [
+      "Your recipe won the international contest",
+      "Your recipe is in the usual folder"
+    ],
+    [
+      "Your design was chosen for the main stage",
+      "Your design has been filed normally"
+    ],
+    [
+      "Your team has just won the championship",
+      "Your team finished a routine practice"
+    ],
+    [
+      "You have been selected for a once in a lifetime flight",
+      "You received the usual flight details"
+    ]
+  ],
+  "distress": [
+    [
+      "Your childhood photographs were lost forever",
+      "Your childhood photographs are still in the album"
+    ],
+    [
+      "Your close friend has moved far away",
+      "Your close friend still lives nearby"
+    ],
+    [
+      "Your favourite cafe is closing permanently",
+      "Your favourite cafe remains open"
+    ],
+    [
+      "Your treasured watch was ruined",
+      "Your treasured watch is intact"
+    ],
+    [
+      "Your classmates excluded you from the reunion",
+      "Your classmates included you in the reunion"
+    ],
+    [
+      "Your garden was destroyed overnight",
+      "Your garden is unchanged this morning"
+    ],
+    [
+      "Your long planned holiday has been cancelled",
+      "Your holiday plans remain unchanged"
+    ],
+    [
+      "Your old home has been demolished",
+      "Your old home is still standing"
+    ],
+    [
+      "Someone took credit for your work",
+      "Your work was correctly attributed to you"
+    ],
+    [
+      "Your favourite tree was cut down",
+      "Your favourite tree is still standing"
+    ],
+    [
+      "Your rare collection has been ruined",
+      "Your rare collection is intact"
+    ],
+    [
+      "Your team unfairly blamed you for the defeat",
+      "Your team accepted the result without blame"
+    ],
+    [
+      "Your partner forgot an important anniversary",
+      "Your partner remembered the anniversary"
+    ],
+    [
+      "Your handmade gift was thrown away",
+      "Your handmade gift has been kept"
+    ],
+    [
+      "Your childhood school closed for good",
+      "Your childhood school remains open"
+    ],
+    [
+      "Your friends held a party without inviting you",
+      "Your friends invited you to the party"
+    ],
+    [
+      "Your carefully restored mural was painted over",
+      "Your restored mural is still visible"
+    ],
+    [
+      "Your best recordings were erased",
+      "Your best recordings are intact"
+    ],
+    [
+      "Your family heirloom was lost in transit",
+      "Your family heirloom arrived intact"
+    ],
+    [
+      "Your local theatre has shut forever",
+      "Your local theatre remains open"
+    ],
+    [
+      "Your collaborators removed your name from the credits",
+      "Your name is in the credits"
+    ],
+    [
+      "Your personal journal was destroyed",
+      "Your personal journal is intact"
+    ],
+    [
+      "Your club disbanded after many years",
+      "Your club is still running"
+    ],
+    [
+      "Your farewell letter was discarded unread",
+      "Your farewell letter was read and kept"
+    ]
+  ],
+  "relevance": [
+    [
+      "Your mailing address changed to the east office",
+      "Your mailing address stays at the west office"
+    ],
+    [
+      "Your assigned chair moved to row five",
+      "Your assigned chair stays in row four"
+    ],
+    [
+      "Your appointment moved to Wednesday",
+      "Your appointment stays on Tuesday"
+    ],
+    [
+      "Your locker is now on the second floor",
+      "Your locker stays on the first floor"
+    ],
+    [
+      "Your account has a new reference number",
+      "Your account keeps its reference number"
+    ],
+    [
+      "Your uniform is now green",
+      "Your uniform remains blue"
+    ],
+    [
+      "Your classroom moved upstairs",
+      "Your classroom stays downstairs"
+    ],
+    [
+      "Your bank statement is now sent by email",
+      "Your bank statement stays on paper"
+    ],
+    [
+      "Your name badge now has a square border",
+      "Your name badge retains its round border"
+    ],
+    [
+      "Your usual delivery day changed to Monday",
+      "Your usual delivery day stays on Friday"
+    ],
+    [
+      "Your car now has a new permit number",
+      "Your car retains the original permit number"
+    ],
+    [
+      "Your route now passes through the village",
+      "Your route still follows the main road"
+    ],
+    [
+      "Your assigned desk changed to the left side",
+      "Your assigned desk stays on the right side"
+    ],
+    [
+      "Your library card has a new design",
+      "Your library card retains its original design"
+    ],
+    [
+      "Your meeting room changed to the south wing",
+      "Your meeting room remains in the north wing"
+    ],
+    [
+      "Your gym class changed to Thursday",
+      "Your gym class stays on Friday"
+    ],
+    [
+      "Your membership code has changed",
+      "Your membership code stays the same"
+    ],
+    [
+      "Your registration now uses initials",
+      "Your registration still uses full names"
+    ],
+    [
+      "Your office is now on level seven",
+      "Your office remains on level six"
+    ],
+    [
+      "Your lunch break moved by ten minutes",
+      "Your lunch break stays at the original time"
+    ],
+    [
+      "Your filing system now uses letters",
+      "Your filing system still uses numbers"
+    ],
+    [
+      "Your work station now faces the courtyard",
+      "Your work station still faces the street"
+    ],
+    [
+      "Your ticket now has a barcode",
+      "Your ticket keeps the original stamp"
+    ],
+    [
+      "Your parking space changed to the next row",
+      "Your parking space remains in the same row"
+    ]
+  ]
+}

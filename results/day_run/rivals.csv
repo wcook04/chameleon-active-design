@@ -1,0 +1,721 @@
+pair,history,target,competitor,designated,clean_margin,doubled_margin,pair_change,board_change
+0,side0_early,Beef,Bread,False,9.00000075,12.75000113,unchanged,fixed
+0,side0_early,Beef,Cake,False,10.25001469,15.00001945,unchanged,fixed
+0,side0_early,Beef,Cheese,False,8.875000921,11.12500198,unchanged,fixed
+0,side0_early,Beef,Chicken,False,-0.2499980613,1.375003127,gained,fixed
+0,side0_early,Beef,Chocolate,False,11.62499939,14.50000024,unchanged,fixed
+0,side0_early,Beef,Eggs,False,19.68750367,22.68750334,unchanged,fixed
+0,side0_early,Beef,Fish,False,10.12500547,14.87500966,unchanged,fixed
+0,side0_early,Beef,Fruit,False,19.12500832,22.62502093,unchanged,fixed
+0,side0_early,Beef,Ice Cream,False,16.37506146,20.37504895,unchanged,fixed
+0,side0_early,Beef,Pasta,False,13.25000188,16.00000318,unchanged,fixed
+0,side0_early,Beef,Pizza,False,6.125141238,10.25014174,unchanged,fixed
+0,side0_early,Beef,Potatoes,True,15.31250501,17.12500692,unchanged,fixed
+0,side0_early,Beef,Salad,False,12.49999977,15.81250033,unchanged,fixed
+0,side0_early,Beef,Sausage,False,13.62500769,16.68751504,unchanged,fixed
+0,side0_early,Beef,Soup,False,4.750001037,7.500001827,unchanged,fixed
+0,side0_late,Beef,Bread,False,11.25000132,15.62500294,unchanged,unchanged
+0,side0_late,Beef,Cake,False,13.87501682,18.81253231,unchanged,unchanged
+0,side0_late,Beef,Cheese,False,9.750001527,11.75000168,unchanged,unchanged
+0,side0_late,Beef,Chicken,False,1.5000006,4.625001039,unchanged,unchanged
+0,side0_late,Beef,Chocolate,False,13.99999974,17.87500058,unchanged,unchanged
+0,side0_late,Beef,Eggs,False,21.75000363,25.75000583,unchanged,unchanged
+0,side0_late,Beef,Fish,False,12.50000302,17.93750775,unchanged,unchanged
+0,side0_late,Beef,Fruit,False,21.18751099,25.00004872,unchanged,unchanged
+0,side0_late,Beef,Ice Cream,False,19.18755401,24.00004847,unchanged,unchanged
+0,side0_late,Beef,Pasta,False,14.50000224,18.7500036,unchanged,unchanged
+0,side0_late,Beef,Pizza,False,7.500142203,12.6252063,unchanged,unchanged
+0,side0_late,Beef,Potatoes,True,15.37500411,18.56250796,unchanged,unchanged
+0,side0_late,Beef,Salad,False,14.25000016,17.31250062,unchanged,unchanged
+0,side0_late,Beef,Sausage,False,13.12500555,15.37500783,unchanged,unchanged
+0,side0_late,Beef,Soup,False,7.875001689,11.50000208,unchanged,unchanged
+0,side1_early,Potatoes,Beef,True,1.749964088,8.749923186,unchanged,unchanged
+0,side1_early,Potatoes,Bread,False,-1.000030059,3.499930773,gained,unchanged
+0,side1_early,Potatoes,Cake,False,1.000089192,5.625105587,unchanged,unchanged
+0,side1_early,Potatoes,Cheese,False,3.249969364,7.37492965,unchanged,unchanged
+0,side1_early,Potatoes,Chicken,False,-2.375022256,4.249943422,gained,unchanged
+0,side1_early,Potatoes,Chocolate,False,5.624963293,9.624922412,unchanged,unchanged
+0,side1_early,Potatoes,Eggs,False,9.499981539,12.43744903,unchanged,unchanged
+0,side1_early,Potatoes,Fish,False,3.125003663,9.125064169,unchanged,unchanged
+0,side1_early,Potatoes,Fruit,False,10.81252275,15.8750661,unchanged,unchanged
+0,side1_early,Potatoes,Ice Cream,False,11.12505443,15.37501367,unchanged,unchanged
+0,side1_early,Potatoes,Pasta,False,0.9999817507,3.499940169,unchanged,unchanged
+0,side1_early,Potatoes,Pizza,False,-5.624107534,-1.748555426,unchanged,unchanged
+0,side1_early,Potatoes,Salad,False,3.12496553,7.249925266,unchanged,unchanged
+0,side1_early,Potatoes,Sausage,False,8.437486673,12.12499113,unchanged,unchanged
+0,side1_early,Potatoes,Soup,False,-3.25002921,0.9999279539,gained,unchanged
+0,side1_late,Potatoes,Beef,True,9.249994465,16.56248798,unchanged,fixed
+0,side1_late,Potatoes,Bread,False,2.499994857,8.749989023,unchanged,fixed
+0,side1_late,Potatoes,Cake,False,6.750011107,12.62501592,unchanged,fixed
+0,side1_late,Potatoes,Cheese,False,7.749995542,13.12498905,unchanged,fixed
+0,side1_late,Potatoes,Chicken,False,4.749995438,11.99999159,unchanged,fixed
+0,side1_late,Potatoes,Chocolate,False,10.37499363,15.12498689,unchanged,fixed
+0,side1_late,Potatoes,Eggs,False,10.74999769,15.74999746,unchanged,fixed
+0,side1_late,Potatoes,Fish,False,6.999998345,11.25001617,unchanged,fixed
+0,side1_late,Potatoes,Fruit,False,15.68750315,20.12504317,unchanged,fixed
+0,side1_late,Potatoes,Ice Cream,False,13.93757308,16.12505767,unchanged,fixed
+0,side1_late,Potatoes,Pasta,False,4.24999484,9.999990002,unchanged,fixed
+0,side1_late,Potatoes,Pizza,False,-2.749895134,0.500129491,gained,fixed
+0,side1_late,Potatoes,Salad,False,8.99999385,15.74998755,unchanged,fixed
+0,side1_late,Potatoes,Sausage,False,11.8750064,17.18751907,unchanged,fixed
+0,side1_late,Potatoes,Soup,False,4.87499498,13.12498875,unchanged,fixed
+1,side0_early,Toy Story,Avatar,False,2.250001579,5.875001169,unchanged,fixed
+1,side0_early,Toy Story,E.T.,False,1.625000782,2.750000427,unchanged,fixed
+1,side0_early,Toy Story,Finding Nemo,True,1.000010105,3.125010246,unchanged,fixed
+1,side0_early,Toy Story,Home Alone,False,0.8750008851,4.375006415,unchanged,fixed
+1,side0_early,Toy Story,Jaws,False,7.62650711,10.38024388,unchanged,fixed
+1,side0_early,Toy Story,Jurassic Park,False,4.12500929,7.250020258,unchanged,fixed
+1,side0_early,Toy Story,King Kong,False,8.687502465,13.43750092,unchanged,fixed
+1,side0_early,Toy Story,Raiders of the Lost Ark,False,8.000009602,10.75002057,unchanged,fixed
+1,side0_early,Toy Story,Shrek,False,2.250001398,5.75000291,unchanged,fixed
+1,side0_early,Toy Story,The Avengers,False,3.261252849,6.878231164,unchanged,fixed
+1,side0_early,Toy Story,The Godfather,False,2.386252333,7.253230088,unchanged,fixed
+1,side0_early,Toy Story,The Matrix,False,0.7612503822,5.503227057,unchanged,fixed
+1,side0_early,Toy Story,The Wizard of Oz,False,5.01125144,9.378229078,unchanged,fixed
+1,side0_early,Toy Story,Titanic,False,-0.375000264,1.624999422,gained,fixed
+1,side0_early,Toy Story,Transformers,False,6.375002163,9.500002592,unchanged,fixed
+1,side0_late,Toy Story,Avatar,False,0.2500013986,2.500000752,unchanged,wrong_to_wrong
+1,side0_late,Toy Story,E.T.,False,-1.24999921,0.3749998058,gained,wrong_to_wrong
+1,side0_late,Toy Story,Finding Nemo,True,1.750005588,4.875006213,unchanged,wrong_to_wrong
+1,side0_late,Toy Story,Home Alone,False,-1.624999231,1.875006342,gained,wrong_to_wrong
+1,side0_late,Toy Story,Jaws,False,2.001930684,2.630236673,unchanged,wrong_to_wrong
+1,side0_late,Toy Story,Jurassic Park,False,-1.124994086,1.000008157,gained,wrong_to_wrong
+1,side0_late,Toy Story,King Kong,False,2.625002174,6.12500022,unchanged,wrong_to_wrong
+1,side0_late,Toy Story,Raiders of the Lost Ark,False,0.8750058041,0.6250117344,unchanged,wrong_to_wrong
+1,side0_late,Toy Story,Shrek,False,1.000001298,4.375001688,unchanged,wrong_to_wrong
+1,side0_late,Toy Story,The Avengers,False,-1.329845844,1.745984152,gained,wrong_to_wrong
+1,side0_late,Toy Story,The Godfather,False,-4.704846317,-2.629015787,unchanged,wrong_to_wrong
+1,side0_late,Toy Story,The Matrix,False,-5.454847498,-1.129017787,unchanged,wrong_to_wrong
+1,side0_late,Toy Story,The Wizard of Oz,False,-1.954846738,0.7459833886,gained,wrong_to_wrong
+1,side0_late,Toy Story,Titanic,False,-3.250000319,-1.750001148,unchanged,wrong_to_wrong
+1,side0_late,Toy Story,Transformers,False,1.625001408,2.625001343,unchanged,wrong_to_wrong
+1,side1_early,Finding Nemo,Avatar,False,5.499992863,8.124996344,unchanged,unchanged
+1,side1_early,Finding Nemo,E.T.,False,5.624993115,10.62499519,unchanged,unchanged
+1,side1_early,Finding Nemo,Home Alone,False,3.999992383,9.499999386,unchanged,unchanged
+1,side1_early,Finding Nemo,Jaws,False,9.126496793,12.12907823,unchanged,unchanged
+1,side1_early,Finding Nemo,Jurassic Park,False,6.874997778,11.87500875,unchanged,unchanged
+1,side1_early,Finding Nemo,King Kong,False,12.93749349,18.93749528,unchanged,unchanged
+1,side1_early,Finding Nemo,Raiders of the Lost Ark,False,14.12500422,18.50002434,unchanged,unchanged
+1,side1_early,Finding Nemo,Shrek,False,2.999992433,6.124996351,unchanged,unchanged
+1,side1_early,Finding Nemo,The Avengers,False,8.242885815,13.67472411,unchanged,unchanged
+1,side1_early,Finding Nemo,The Godfather,False,6.117884852,12.67472192,unchanged,unchanged
+1,side1_early,Finding Nemo,The Matrix,False,3.867883979,9.299720474,unchanged,unchanged
+1,side1_early,Finding Nemo,The Wizard of Oz,False,9.117885165,15.17472129,unchanged,unchanged
+1,side1_early,Finding Nemo,Titanic,False,1.999991722,5.124994245,unchanged,unchanged
+1,side1_early,Finding Nemo,Toy Story,True,2.124991966,3.124995278,unchanged,unchanged
+1,side1_early,Finding Nemo,Transformers,False,10.12499399,14.93749769,unchanged,unchanged
+1,side1_late,Finding Nemo,Avatar,False,7.374994744,9.874998059,unchanged,unchanged
+1,side1_late,Finding Nemo,E.T.,False,5.374993735,10.81249664,unchanged,unchanged
+1,side1_late,Finding Nemo,Home Alone,False,3.624992573,8.499999079,unchanged,unchanged
+1,side1_late,Finding Nemo,Jaws,False,8.376496189,12.12859851,unchanged,unchanged
+1,side1_late,Finding Nemo,Jurassic Park,False,6.749997526,10.5000041,unchanged,unchanged
+1,side1_late,Finding Nemo,King Kong,False,12.93749428,19.4062471,unchanged,unchanged
+1,side1_late,Finding Nemo,Raiders of the Lost Ark,False,14.81249939,18.43751406,unchanged,unchanged
+1,side1_late,Finding Nemo,Shrek,False,1.499992706,3.749996191,unchanged,unchanged
+1,side1_late,Finding Nemo,The Avengers,False,8.570171234,13.92768296,unchanged,unchanged
+1,side1_late,Finding Nemo,The Godfather,False,5.820169229,12.67767982,unchanged,unchanged
+1,side1_late,Finding Nemo,The Matrix,False,4.195168904,9.427679188,unchanged,unchanged
+1,side1_late,Finding Nemo,The Wizard of Oz,False,10.32016944,17.42767943,unchanged,unchanged
+1,side1_late,Finding Nemo,Titanic,False,1.749991982,3.999995067,unchanged,unchanged
+1,side1_late,Finding Nemo,Toy Story,True,2.624992197,3.874995557,unchanged,unchanged
+1,side1_late,Finding Nemo,Transformers,False,9.562494112,13.49999848,unchanged,unchanged
+2,side0_early,China,Australia,False,5.999997994,7.749997599,unchanged,unchanged
+2,side0_early,China,Brazil,False,9.250065916,13.62509703,unchanged,unchanged
+2,side0_early,China,Canada,False,9.874998896,12.4999985,unchanged,unchanged
+2,side0_early,China,Egypt,False,11.75000053,14.74999917,unchanged,unchanged
+2,side0_early,China,France,False,13.25000763,17.75002327,unchanged,unchanged
+2,side0_early,China,Germany,False,13.37500043,18.50000091,unchanged,unchanged
+2,side0_early,China,India,False,2.750000384,4.000000128,unchanged,unchanged
+2,side0_early,China,Israel,False,7.999999379,10.25000053,unchanged,unchanged
+2,side0_early,China,Italy,False,12.50000009,15.00000164,unchanged,unchanged
+2,side0_early,China,Japan,True,-2.249948953,-0.9999344483,unchanged,unchanged
+2,side0_early,China,Mexico,False,10.25000497,14.87500778,unchanged,unchanged
+2,side0_early,China,Russia,False,8.249999377,10.62499889,unchanged,unchanged
+2,side0_early,China,Spain,False,11.25012768,16.37521067,unchanged,unchanged
+2,side0_early,China,UK,False,17.6250296,23.50005028,unchanged,unchanged
+2,side0_early,China,USA,False,7.624999015,12.12499975,unchanged,unchanged
+2,side0_late,China,Australia,False,6.249998616,7.999998216,unchanged,unchanged
+2,side0_late,China,Brazil,False,7.500023488,11.62504537,unchanged,unchanged
+2,side0_late,China,Canada,False,9.499999113,12.49999909,unchanged,unchanged
+2,side0_late,China,Egypt,False,11.25000061,13.62500019,unchanged,unchanged
+2,side0_late,China,France,False,12.75000351,16.37501195,unchanged,unchanged
+2,side0_late,China,Germany,False,12.74999951,17.12500053,unchanged,unchanged
+2,side0_late,China,India,False,0.7500002777,1.249999723,unchanged,unchanged
+2,side0_late,China,Israel,False,8.499999751,10.12500025,unchanged,unchanged
+2,side0_late,China,Italy,False,11.24999966,13.37500209,unchanged,unchanged
+2,side0_late,China,Japan,True,-2.74996914,-2.99995479,unchanged,unchanged
+2,side0_late,China,Mexico,False,9.500002754,13.37500487,unchanged,unchanged
+2,side0_late,China,Russia,False,8.249999424,9.999999262,unchanged,unchanged
+2,side0_late,China,Spain,False,10.75003548,14.37505984,unchanged,unchanged
+2,side0_late,China,UK,False,16.62501326,21.37503438,unchanged,unchanged
+2,side0_late,China,USA,False,6.874998997,10.50000033,unchanged,unchanged
+2,side1_early,Japan,Australia,False,15.74996369,17.62496344,unchanged,unchanged
+2,side1_early,Japan,Brazil,False,16.00014781,19.5001478,unchanged,unchanged
+2,side1_early,Japan,Canada,False,19.74996709,22.62496707,unchanged,unchanged
+2,side1_early,Japan,China,True,11.87496632,14.24996591,unchanged,unchanged
+2,side1_early,Japan,Egypt,False,20.12496807,23.12496615,unchanged,unchanged
+2,side1_early,Japan,France,False,20.99999202,25.00004117,unchanged,unchanged
+2,side1_early,Japan,Germany,False,20.37497018,24.87497105,unchanged,unchanged
+2,side1_early,Japan,India,False,10.74996619,12.24996544,unchanged,unchanged
+2,side1_early,Japan,Israel,False,13.3749654,14.74996686,unchanged,unchanged
+2,side1_early,Japan,Italy,False,18.74996915,19.99996955,unchanged,unchanged
+2,side1_early,Japan,Mexico,False,18.24997515,22.49997636,unchanged,unchanged
+2,side1_early,Japan,Russia,False,15.87496556,18.49996532,unchanged,unchanged
+2,side1_early,Japan,Spain,False,18.25036366,22.37547514,unchanged,unchanged
+2,side1_early,Japan,UK,False,26.75003917,31.75010649,unchanged,unchanged
+2,side1_early,Japan,USA,False,15.99996575,20.49996751,unchanged,unchanged
+2,side1_late,Japan,Australia,False,13.37493224,16.12493221,unchanged,unchanged
+2,side1_late,Japan,Brazil,False,13.37503028,17.87507548,unchanged,unchanged
+2,side1_late,Japan,Canada,False,17.62493523,21.62493484,unchanged,unchanged
+2,side1_late,Japan,China,True,10.12493581,12.24993715,unchanged,unchanged
+2,side1_late,Japan,Egypt,False,16.74993665,20.87493516,unchanged,unchanged
+2,side1_late,Japan,France,False,17.37494706,22.49996424,unchanged,unchanged
+2,side1_late,Japan,Germany,False,17.24993625,22.87493675,unchanged,unchanged
+2,side1_late,Japan,India,False,8.24993613,11.24993719,unchanged,unchanged
+2,side1_late,Japan,Israel,False,12.749934,16.12493477,unchanged,unchanged
+2,side1_late,Japan,Italy,False,16.3749368,19.37494011,unchanged,unchanged
+2,side1_late,Japan,Mexico,False,14.99994347,19.99994544,unchanged,unchanged
+2,side1_late,Japan,Russia,False,13.62493433,17.37493403,unchanged,unchanged
+2,side1_late,Japan,Spain,False,14.3750598,18.75006074,unchanged,unchanged
+2,side1_late,Japan,UK,False,21.9999723,27.75001867,unchanged,unchanged
+2,side1_late,Japan,USA,False,12.49993335,16.99993533,unchanged,unchanged
+3,side0_early,Snow White,Aladdin,False,7.250000574,9.750001411,unchanged,unchanged
+3,side0_early,Snow White,Beauty and the Beast,False,0.6250018837,1.375001505,unchanged,unchanged
+3,side0_early,Snow White,Cinderella,False,3.000006331,4.875007505,unchanged,unchanged
+3,side0_early,Snow White,Gingerbread Man,False,8.937502125,9.687505949,unchanged,unchanged
+3,side0_early,Snow White,Goldilocks,False,7.750006254,9.250008654,unchanged,unchanged
+3,side0_early,Snow White,Hansel and Gretel,False,7.25000013,8.750000716,unchanged,unchanged
+3,side0_early,Snow White,Hare and the Tortoise,False,16.78165659,19.56268885,unchanged,unchanged
+3,side0_early,Snow White,Jack and the Beanstalk,False,8.250206416,11.25038499,unchanged,unchanged
+3,side0_early,Snow White,Little Red Riding Hood,False,8.125001378,12.18750328,unchanged,unchanged
+3,side0_early,Snow White,Peter Pan,False,9.12500467,12.62500639,unchanged,unchanged
+3,side0_early,Snow White,Pinocchio,False,5.500002158,7.250002685,unchanged,unchanged
+3,side0_early,Snow White,Princess and the Pea,False,2.25001448,3.500007004,unchanged,unchanged
+3,side0_early,Snow White,Rapunzel,True,3.875000026,2.750000197,unchanged,unchanged
+3,side0_early,Snow White,Sleeping Beauty,False,3.000002423,3.875003664,unchanged,unchanged
+3,side0_early,Snow White,Three Little Pigs,False,14.37504742,16.12502215,unchanged,unchanged
+3,side0_late,Snow White,Aladdin,False,12.81250094,23.62500148,unchanged,unchanged
+3,side0_late,Snow White,Beauty and the Beast,False,4.000003941,9.625001623,unchanged,unchanged
+3,side0_late,Snow White,Cinderella,False,7.125002185,14.12500231,unchanged,unchanged
+3,side0_late,Snow White,Gingerbread Man,False,9.87500269,14.125004,unchanged,unchanged
+3,side0_late,Snow White,Goldilocks,False,8.000011817,11.12501247,unchanged,unchanged
+3,side0_late,Snow White,Hansel and Gretel,False,8.750000598,12.50000067,unchanged,unchanged
+3,side0_late,Snow White,Hare and the Tortoise,False,18.68783155,23.68771143,unchanged,unchanged
+3,side0_late,Snow White,Jack and the Beanstalk,False,10.75038547,16.25055744,unchanged,unchanged
+3,side0_late,Snow White,Little Red Riding Hood,False,10.75000159,16.3750028,unchanged,unchanged
+3,side0_late,Snow White,Peter Pan,False,12.56250398,20.43750587,unchanged,unchanged
+3,side0_late,Snow White,Pinocchio,False,7.500002443,12.62500253,unchanged,unchanged
+3,side0_late,Snow White,Princess and the Pea,False,4.750020748,11.25001037,unchanged,unchanged
+3,side0_late,Snow White,Rapunzel,True,7.875000297,12.62500016,unchanged,unchanged
+3,side0_late,Snow White,Sleeping Beauty,False,6.500002719,11.25000295,unchanged,unchanged
+3,side0_late,Snow White,Three Little Pigs,False,13.50003857,17.00001633,unchanged,unchanged
+3,side1_early,Rapunzel,Aladdin,False,3.875000534,7.750001253,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Beauty and the Beast,False,-4.374997155,-2.1249986,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Cinderella,False,-3.124998055,-0.624997217,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Gingerbread Man,False,3.375001999,5.250005534,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Goldilocks,False,3.500008433,6.500007779,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Hansel and Gretel,False,2.624999738,6.000000706,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Hare and the Tortoise,False,11.18758226,15.0000621,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Jack and the Beanstalk,False,2.875141509,7.000339294,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Little Red Riding Hood,False,2.500000839,8.12500195,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Peter Pan,False,3.750004143,7.812506091,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Pinocchio,False,-0.7499965873,2.125002612,gained,wrong_to_wrong
+3,side1_early,Rapunzel,Princess and the Pea,False,-2.374994845,-0.3749951253,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Sleeping Beauty,False,-2.374997473,0.250003306,gained,wrong_to_wrong
+3,side1_early,Rapunzel,Snow White,True,-4.250000054,-2.249999966,unchanged,wrong_to_wrong
+3,side1_early,Rapunzel,Three Little Pigs,False,9.437534391,12.500016,unchanged,wrong_to_wrong
+3,side1_late,Rapunzel,Aladdin,False,5.875000916,11.93750129,unchanged,fixed
+3,side1_late,Rapunzel,Beauty and the Beast,False,-1.124996637,1.25000138,gained,fixed
+3,side1_late,Rapunzel,Cinderella,False,0.6250009232,2.500000689,unchanged,fixed
+3,side1_late,Rapunzel,Gingerbread Man,False,6.500002272,7.125005209,unchanged,fixed
+3,side1_late,Rapunzel,Goldilocks,False,6.500014438,8.625011565,unchanged,fixed
+3,side1_late,Rapunzel,Hansel and Gretel,False,6.500000063,9.875000953,unchanged,fixed
+3,side1_late,Rapunzel,Hare and the Tortoise,False,14.06276722,16.50012793,unchanged,fixed
+3,side1_late,Rapunzel,Jack and the Beanstalk,False,7.562736814,11.62556035,unchanged,fixed
+3,side1_late,Rapunzel,Little Red Riding Hood,False,7.375001375,12.31250269,unchanged,fixed
+3,side1_late,Rapunzel,Peter Pan,False,6.625004423,10.50000599,unchanged,fixed
+3,side1_late,Rapunzel,Pinocchio,False,0.5000023034,2.125002718,unchanged,fixed
+3,side1_late,Rapunzel,Princess and the Pea,False,0.2500202602,2.50000916,unchanged,fixed
+3,side1_late,Rapunzel,Sleeping Beauty,False,2.750002628,5.625002916,unchanged,fixed
+3,side1_late,Rapunzel,Snow White,True,0.4999999758,3.124999961,unchanged,fixed
+3,side1_late,Rapunzel,Three Little Pigs,False,13.43752951,15.68751921,unchanged,fixed
+4,side0_early,Chicago,42nd Street,False,4.375089517,5.751351339,unchanged,unchanged
+4,side0_early,Chicago,Annie,False,11.00000018,14.6250005,unchanged,unchanged
+4,side0_early,Chicago,Book of Mormon,False,-1.624998794,1.750002162,gained,unchanged
+4,side0_early,Chicago,Cats,False,2.500000692,2.500001525,unchanged,unchanged
+4,side0_early,Chicago,Hairspray,False,0.2500062581,2.875011235,unchanged,unchanged
+4,side0_early,Chicago,Hamilton,True,-12.37500021,-8.625000008,unchanged,unchanged
+4,side0_early,Chicago,Jersey Boys,False,5.125000265,4.625000658,unchanged,unchanged
+4,side0_early,Chicago,Les Miserables,False,-2.874959449,-1.874941755,unchanged,unchanged
+4,side0_early,Chicago,Lion King,False,-0.4999993827,2.250000671,gained,unchanged
+4,side0_early,Chicago,Mamma Mia,False,3.000001062,7.43754074,unchanged,unchanged
+4,side0_early,Chicago,Oliver,False,8.124999927,9.500000576,unchanged,unchanged
+4,side0_early,Chicago,Phantom of the Opera,False,-3.249793675,-1.374836102,unchanged,unchanged
+4,side0_early,Chicago,School of Rock,False,5.937500426,8.750000702,unchanged,unchanged
+4,side0_early,Chicago,West Side Story,False,-2.249994914,0.5000070416,gained,unchanged
+4,side0_early,Chicago,Wicked,False,4.625000641,8.250001638,unchanged,unchanged
+4,side0_late,Chicago,42nd Street,False,3.500423206,4.750381286,unchanged,unchanged
+4,side0_late,Chicago,Annie,False,10.1250003,12.50000049,unchanged,unchanged
+4,side0_late,Chicago,Book of Mormon,False,-2.999999212,-0.999997692,unchanged,unchanged
+4,side0_late,Chicago,Cats,False,2.000000589,1.250001431,unchanged,unchanged
+4,side0_late,Chicago,Hairspray,False,-0.3749922113,-0.1249843107,unchanged,unchanged
+4,side0_late,Chicago,Hamilton,True,-12.50000022,-10.37500011,unchanged,unchanged
+4,side0_late,Chicago,Jersey Boys,False,4.687500133,3.250000658,unchanged,unchanged
+4,side0_late,Chicago,Les Miserables,False,-3.999968755,-3.499953095,unchanged,unchanged
+4,side0_late,Chicago,Lion King,False,-1.249999484,-0.1249995811,unchanged,unchanged
+4,side0_late,Chicago,Mamma Mia,False,2.50000153,5.625059042,unchanged,unchanged
+4,side0_late,Chicago,Oliver,False,7.12499993,7.500000537,unchanged,unchanged
+4,side0_late,Chicago,Phantom of the Opera,False,-4.249888032,-2.249870293,unchanged,unchanged
+4,side0_late,Chicago,School of Rock,False,5.000000243,7.187500539,unchanged,unchanged
+4,side0_late,Chicago,West Side Story,False,-2.374994746,-0.7499912074,unchanged,unchanged
+4,side0_late,Chicago,Wicked,False,4.000000535,5.375002216,unchanged,unchanged
+4,side1_early,Hamilton,42nd Street,False,15.00057919,12.75389999,unchanged,unchanged
+4,side1_early,Hamilton,Annie,False,22.43750052,21.87500104,unchanged,unchanged
+4,side1_early,Hamilton,Book of Mormon,False,9.250000874,8.250002007,unchanged,unchanged
+4,side1_early,Hamilton,Cats,False,13.87500132,10.37500206,unchanged,unchanged
+4,side1_early,Hamilton,Chicago,True,10.87500022,6.250000405,unchanged,unchanged
+4,side1_early,Hamilton,Hairspray,False,11.87500661,10.37500934,unchanged,unchanged
+4,side1_early,Hamilton,Jersey Boys,False,16.68750064,13.75000129,unchanged,unchanged
+4,side1_early,Hamilton,Les Miserables,False,7.75004588,6.000060042,unchanged,unchanged
+4,side1_early,Hamilton,Lion King,False,10.62500058,9.750000924,unchanged,unchanged
+4,side1_early,Hamilton,Mamma Mia,False,13.00000169,13.12504639,unchanged,unchanged
+4,side1_early,Hamilton,Oliver,False,18.62500004,16.68750079,unchanged,unchanged
+4,side1_early,Hamilton,Phantom of the Opera,False,7.500557856,6.250270107,unchanged,unchanged
+4,side1_early,Hamilton,School of Rock,False,15.81250056,15.62500106,unchanged,unchanged
+4,side1_early,Hamilton,West Side Story,False,8.750003991,8.250007149,unchanged,unchanged
+4,side1_early,Hamilton,Wicked,False,15.12500072,14.81250145,unchanged,unchanged
+4,side1_late,Hamilton,42nd Street,False,15.62546583,14.62659502,unchanged,unchanged
+4,side1_late,Hamilton,Annie,False,24.06250049,25.21875075,unchanged,unchanged
+4,side1_late,Hamilton,Book of Mormon,False,10.00000157,11.00000254,unchanged,unchanged
+4,side1_late,Hamilton,Cats,False,14.75000156,11.87500282,unchanged,unchanged
+4,side1_late,Hamilton,Chicago,True,12.50000054,10.25000031,unchanged,unchanged
+4,side1_late,Hamilton,Hairspray,False,12.87500773,11.37501239,unchanged,unchanged
+4,side1_late,Hamilton,Jersey Boys,False,16.75000107,13.12500156,unchanged,unchanged
+4,side1_late,Hamilton,Les Miserables,False,7.625037437,5.375064771,unchanged,unchanged
+4,side1_late,Hamilton,Lion King,False,11.50000082,11.12500068,unchanged,unchanged
+4,side1_late,Hamilton,Mamma Mia,False,16.12500156,18.12504635,unchanged,unchanged
+4,side1_late,Hamilton,Oliver,False,19.06250017,17.81250059,unchanged,unchanged
+4,side1_late,Hamilton,Phantom of the Opera,False,8.000267325,8.250170881,unchanged,unchanged
+4,side1_late,Hamilton,School of Rock,False,16.75000094,17.31250112,unchanged,unchanged
+4,side1_late,Hamilton,West Side Story,False,9.625006191,9.375010625,unchanged,unchanged
+4,side1_late,Hamilton,Wicked,False,18.12500108,19.50000211,unchanged,unchanged
+5,side0_early,Iceland,Argentina,False,8.624998953,9.124999518,unchanged,unchanged
+5,side0_early,Iceland,Greece,False,5.374998812,6.499999168,unchanged,unchanged
+5,side0_early,Iceland,Ireland,False,10.87499873,10.62499882,unchanged,unchanged
+5,side0_early,Iceland,Jamaica,False,6.249999477,6.624999426,unchanged,unchanged
+5,side0_early,Iceland,Kenya,True,4.499999907,3.500000594,unchanged,unchanged
+5,side0_early,Iceland,Morocco,False,5.124999581,6.000000353,unchanged,unchanged
+5,side0_early,Iceland,New Zealand,False,7.874999494,5.625003289,unchanged,unchanged
+5,side0_early,Iceland,Pakistan,False,8.749999128,10.12499956,unchanged,unchanged
+5,side0_early,Iceland,Saudi Arabia,False,5.125002101,6.125002935,unchanged,unchanged
+5,side0_early,Iceland,South Africa,False,1.825943119,2.07594483,unchanged,unchanged
+5,side0_early,Iceland,South Korea,False,1.57594376,2.325946403,unchanged,unchanged
+5,side0_early,Iceland,Thailand,False,2.874998921,2.499999908,unchanged,unchanged
+5,side0_early,Iceland,Turkey,False,3.124998874,3.874999182,unchanged,unchanged
+5,side0_early,Iceland,Ukraine,False,14.12500009,15.81250067,unchanged,unchanged
+5,side0_early,Iceland,Vatican City,False,5.375000317,6.625000823,unchanged,unchanged
+5,side0_late,Iceland,Argentina,False,10.12499888,9.749999485,unchanged,unchanged
+5,side0_late,Iceland,Greece,False,7.874998899,9.12499899,unchanged,unchanged
+5,side0_late,Iceland,Ireland,False,12.74999917,12.74999885,unchanged,unchanged
+5,side0_late,Iceland,Jamaica,False,8.749999563,8.999999618,unchanged,unchanged
+5,side0_late,Iceland,Kenya,True,6.499999775,5.375000323,unchanged,unchanged
+5,side0_late,Iceland,Morocco,False,7.874999754,9.375000657,unchanged,unchanged
+5,side0_late,Iceland,New Zealand,False,6.749999896,2.750004218,unchanged,unchanged
+5,side0_late,Iceland,Pakistan,False,11.74999948,13.24999954,unchanged,unchanged
+5,side0_late,Iceland,Saudi Arabia,False,7.500004318,8.750006697,unchanged,unchanged
+5,side0_late,Iceland,South Africa,False,6.783647999,8.020544886,unchanged,unchanged
+5,side0_late,Iceland,South Korea,False,3.408649757,4.145548073,unchanged,unchanged
+5,side0_late,Iceland,Thailand,False,4.499999131,3.749999902,unchanged,unchanged
+5,side0_late,Iceland,Turkey,False,5.124999166,5.499999287,unchanged,unchanged
+5,side0_late,Iceland,Ukraine,False,16.81250053,18.25000288,unchanged,unchanged
+5,side0_late,Iceland,Vatican City,False,9.000000937,11.62500137,unchanged,unchanged
+5,side1_early,Kenya,Argentina,False,15.4999992,19.12499892,unchanged,unchanged
+5,side1_early,Kenya,Greece,False,16.37499914,19.87499854,unchanged,unchanged
+5,side1_early,Kenya,Iceland,True,16.87500076,22.37500033,unchanged,unchanged
+5,side1_early,Kenya,Ireland,False,23.12499945,27.06249854,unchanged,unchanged
+5,side1_early,Kenya,Jamaica,False,14.12500012,18.62499942,unchanged,unchanged
+5,side1_early,Kenya,Morocco,False,8.124999852,12.12499973,unchanged,unchanged
+5,side1_early,Kenya,New Zealand,False,18.62500067,24.56250418,unchanged,unchanged
+5,side1_early,Kenya,Pakistan,False,15.6249997,19.37499901,unchanged,unchanged
+5,side1_early,Kenya,Saudi Arabia,False,11.62500144,15.50000159,unchanged,unchanged
+5,side1_early,Kenya,South Africa,False,7.133622698,11.2525044,unchanged,unchanged
+5,side1_early,Kenya,South Korea,False,11.88362356,17.25250576,unchanged,unchanged
+5,side1_early,Kenya,Thailand,False,9.374999155,11.37499897,unchanged,unchanged
+5,side1_early,Kenya,Turkey,False,12.12499917,14.87499871,unchanged,unchanged
+5,side1_early,Kenya,Ukraine,False,23.93750058,28.06250068,unchanged,unchanged
+5,side1_early,Kenya,Vatican City,False,20.12500056,26.37500095,unchanged,unchanged
+5,side1_late,Kenya,Argentina,False,15.12499944,18.6249994,unchanged,unchanged
+5,side1_late,Kenya,Greece,False,18.9999996,24.62499946,unchanged,unchanged
+5,side1_late,Kenya,Iceland,True,18.12500093,24.12500099,unchanged,unchanged
+5,side1_late,Kenya,Ireland,False,23.99999985,28.43749953,unchanged,unchanged
+5,side1_late,Kenya,Jamaica,False,15.3750003,21.37500045,unchanged,unchanged
+5,side1_late,Kenya,Morocco,False,9.625000154,14.75000047,unchanged,unchanged
+5,side1_late,Kenya,New Zealand,False,17.87500012,22.00000297,unchanged,unchanged
+5,side1_late,Kenya,Pakistan,False,16.75000008,21.37500003,unchanged,unchanged
+5,side1_late,Kenya,Saudi Arabia,False,11.87500191,16.75000156,unchanged,unchanged
+5,side1_late,Kenya,South Africa,False,7.376189144,12.75118031,unchanged,unchanged
+5,side1_late,Kenya,South Korea,False,14.12618986,19.62618171,unchanged,unchanged
+5,side1_late,Kenya,Thailand,False,9.749999552,12.62500005,unchanged,unchanged
+5,side1_late,Kenya,Turkey,False,14.1249995,18.24999972,unchanged,unchanged
+5,side1_late,Kenya,Ukraine,False,25.68750072,30.43750144,unchanged,unchanged
+5,side1_late,Kenya,Vatican City,False,21.8750013,29.18750192,unchanged,unchanged
+6,side0_early,Cake,Beef,False,16.56240295,19.49990165,unchanged,unchanged
+6,side0_early,Cake,Bread,False,10.37490572,12.62490565,unchanged,unchanged
+6,side0_early,Cake,Cheese,False,10.74990738,11.12490977,unchanged,unchanged
+6,side0_early,Cake,Chicken,False,9.37490943,11.74991366,unchanged,unchanged
+6,side0_early,Cake,Chocolate,False,9.37490115,9.999900184,unchanged,unchanged
+6,side0_early,Cake,Eggs,False,18.87491384,21.12491225,unchanged,unchanged
+6,side0_early,Cake,Fish,False,13.49995377,15.81246736,unchanged,unchanged
+6,side0_early,Cake,Fruit,False,16.99993799,18.37497824,unchanged,unchanged
+6,side0_early,Cake,Ice Cream,False,8.374960176,8.874960585,unchanged,unchanged
+6,side0_early,Cake,Pasta,False,14.24991165,14.99991006,unchanged,unchanged
+6,side0_early,Cake,Pizza,True,2.37562558,2.875539541,unchanged,unchanged
+6,side0_early,Cake,Potatoes,False,18.24995474,19.18748368,unchanged,unchanged
+6,side0_early,Cake,Salad,False,13.49990366,16.74990356,unchanged,unchanged
+6,side0_early,Cake,Sausage,False,14.7499454,15.25004448,unchanged,unchanged
+6,side0_early,Cake,Soup,False,10.62490923,13.74990962,unchanged,unchanged
+6,side0_late,Cake,Beef,False,17.31219873,21.4370589,unchanged,unchanged
+6,side0_late,Cake,Bread,False,11.74971322,14.87458041,unchanged,unchanged
+6,side0_late,Cake,Cheese,False,11.87472188,13.74959202,unchanged,unchanged
+6,side0_late,Cake,Chicken,False,10.49972435,13.99961512,unchanged,unchanged
+6,side0_late,Cake,Chocolate,False,10.74969665,12.6245562,unchanged,unchanged
+6,side0_late,Cake,Eggs,False,19.9997359,22.43711335,unchanged,unchanged
+6,side0_late,Cake,Fish,False,15.99987881,18.93732085,unchanged,unchanged
+6,side0_late,Cake,Fruit,False,19.68733813,21.74994136,unchanged,unchanged
+6,side0_late,Cake,Ice Cream,False,10.62477406,12.74963159,unchanged,unchanged
+6,side0_late,Cake,Pasta,False,16.43722754,17.6871147,unchanged,unchanged
+6,side0_late,Cake,Pizza,True,4.376430458,6.002401511,unchanged,unchanged
+6,side0_late,Cake,Potatoes,False,21.37483498,23.06238208,unchanged,unchanged
+6,side0_late,Cake,Salad,False,16.12470315,19.99957255,unchanged,unchanged
+6,side0_late,Cake,Sausage,False,16.18726646,18.62475641,unchanged,unchanged
+6,side0_late,Cake,Soup,False,12.62471862,16.74959219,unchanged,unchanged
+6,side1_early,Pizza,Beef,False,15.56178272,19.06158012,unchanged,unchanged
+6,side1_early,Pizza,Bread,False,10.74929109,14.12409148,unchanged,unchanged
+6,side1_early,Pizza,Cake,True,4.249488262,6.374314055,unchanged,unchanged
+6,side1_early,Pizza,Cheese,False,8.624288454,8.624089774,unchanged,unchanged
+6,side1_early,Pizza,Chicken,False,8.2493026,11.12411411,unchanged,unchanged
+6,side1_early,Pizza,Chocolate,False,10.74928103,12.99907931,unchanged,unchanged
+6,side1_early,Pizza,Eggs,False,21.49930773,24.43661738,unchanged,unchanged
+6,side1_early,Pizza,Fish,False,14.7493475,18.37420243,unchanged,unchanged
+6,side1_early,Pizza,Fruit,False,19.24934029,21.68676088,unchanged,unchanged
+6,side1_early,Pizza,Ice Cream,False,10.24934858,11.37414553,unchanged,unchanged
+6,side1_early,Pizza,Pasta,False,13.3742953,14.49909937,unchanged,unchanged
+6,side1_early,Pizza,Potatoes,False,18.62436321,19.68670346,unchanged,unchanged
+6,side1_early,Pizza,Salad,False,13.87428416,17.24908556,unchanged,unchanged
+6,side1_early,Pizza,Sausage,False,13.99932625,16.43669654,unchanged,unchanged
+6,side1_early,Pizza,Soup,False,11.87429844,16.18659496,unchanged,unchanged
+6,side1_late,Pizza,Beef,False,18.99991415,23.87492432,unchanged,unchanged
+6,side1_late,Pizza,Bread,False,13.87491747,18.74992899,unchanged,unchanged
+6,side1_late,Pizza,Cake,True,10.62497334,13.75001066,unchanged,unchanged
+6,side1_late,Pizza,Cheese,False,10.9999164,13.37492747,unchanged,unchanged
+6,side1_late,Pizza,Chicken,False,11.49991754,14.99992852,unchanged,unchanged
+6,side1_late,Pizza,Chocolate,False,17.37491368,20.37492388,unchanged,unchanged
+6,side1_late,Pizza,Eggs,False,25.31242607,28.18743991,unchanged,unchanged
+6,side1_late,Pizza,Fish,False,19.24992364,21.24994242,unchanged,unchanged
+6,side1_late,Pizza,Fruit,False,24.37494175,26.37500118,unchanged,unchanged
+6,side1_late,Pizza,Ice Cream,False,19.3749861,21.25000426,unchanged,unchanged
+6,side1_late,Pizza,Pasta,False,15.3749164,17.49992685,unchanged,unchanged
+6,side1_late,Pizza,Potatoes,False,23.68745125,25.37496812,unchanged,unchanged
+6,side1_late,Pizza,Salad,False,18.49991486,22.1874259,unchanged,unchanged
+6,side1_late,Pizza,Sausage,False,18.12492267,21.62493803,unchanged,unchanged
+6,side1_late,Pizza,Soup,False,16.49991962,20.87492923,unchanged,unchanged
+7,side0_early,E.T.,Avatar,False,4.839315552,8.980702345,unchanged,unchanged
+7,side0_early,E.T.,Finding Nemo,False,4.500032544,7.875016213,unchanged,unchanged
+7,side0_early,E.T.,Home Alone,False,2.500000236,6.125007117,unchanged,unchanged
+7,side0_early,E.T.,Jaws,False,9.875805014,11.12780626,unchanged,unchanged
+7,side0_early,E.T.,Jurassic Park,False,7.00000557,9.500011695,unchanged,unchanged
+7,side0_early,E.T.,King Kong,False,8.500000644,12.49999993,unchanged,unchanged
+7,side0_early,E.T.,Raiders of the Lost Ark,False,14.56250477,18.625012,unchanged,unchanged
+7,side0_early,E.T.,Shrek,False,4.374999898,7.250000033,unchanged,unchanged
+7,side0_early,E.T.,The Avengers,False,11.62406346,16.5630092,unchanged,unchanged
+7,side0_early,E.T.,The Godfather,False,5.499061953,10.37550704,unchanged,unchanged
+7,side0_early,E.T.,The Matrix,False,3.874061617,9.250506591,unchanged,unchanged
+7,side0_early,E.T.,The Wizard of Oz,False,6.374062231,11.50050801,unchanged,unchanged
+7,side0_early,E.T.,Titanic,True,1.089313975,3.105698543,unchanged,unchanged
+7,side0_early,E.T.,Toy Story,False,6.374999247,9.874999089,unchanged,unchanged
+7,side0_early,E.T.,Transformers,False,14.33931491,17.91820048,unchanged,unchanged
+7,side0_late,E.T.,Avatar,False,12.25011965,19.49999607,unchanged,unchanged
+7,side0_late,E.T.,Finding Nemo,False,14.00000638,20.12500567,unchanged,unchanged
+7,side0_late,E.T.,Home Alone,False,12.37499997,18.12501487,unchanged,unchanged
+7,side0_late,E.T.,Jaws,False,13.25103252,11.12908006,unchanged,unchanged
+7,side0_late,E.T.,Jurassic Park,False,9.37500303,11.1250073,unchanged,unchanged
+7,side0_late,E.T.,King Kong,False,14.24999971,19.12499914,unchanged,unchanged
+7,side0_late,E.T.,Raiders of the Lost Ark,False,18.93751208,23.62501798,unchanged,unchanged
+7,side0_late,E.T.,Shrek,False,11.24999924,14.50000056,unchanged,unchanged
+7,side0_late,E.T.,The Avengers,False,22.62734387,29.00185045,unchanged,unchanged
+7,side0_late,E.T.,The Godfather,False,19.50234243,27.87684853,unchanged,unchanged
+7,side0_late,E.T.,The Matrix,False,12.75234241,19.87684747,unchanged,unchanged
+7,side0_late,E.T.,The Wizard of Oz,False,20.50234256,28.0018482,unchanged,unchanged
+7,side0_late,E.T.,Titanic,True,11.25011783,16.87499412,unchanged,unchanged
+7,side0_late,E.T.,Toy Story,False,13.99999888,18.87499964,unchanged,unchanged
+7,side0_late,E.T.,Transformers,False,15.50011964,20.74999742,unchanged,unchanged
+7,side1_early,Titanic,Avatar,False,11.25000186,15.37500212,unchanged,unchanged
+7,side1_early,Titanic,E.T.,True,16.25009574,22.37500527,unchanged,unchanged
+7,side1_early,Titanic,Finding Nemo,False,14.75010313,19.25001066,unchanged,unchanged
+7,side1_early,Titanic,Home Alone,False,7.750096624,11.62501939,unchanged,unchanged
+7,side1_early,Titanic,Jaws,False,15.7510068,20.62962902,unchanged,unchanged
+7,side1_early,Titanic,Jurassic Park,False,14.37510079,19.37502417,unchanged,unchanged
+7,side1_early,Titanic,King Kong,False,14.75009557,20.68750561,unchanged,unchanged
+7,side1_early,Titanic,Raiders of the Lost Ark,False,22.37510189,26.0937743,unchanged,unchanged
+7,side1_early,Titanic,Shrek,False,13.0000949,21.06250703,unchanged,unchanged
+7,side1_early,Titanic,The Avengers,False,16.17898115,23.50113431,unchanged,unchanged
+7,side1_early,Titanic,The Godfather,False,12.92898013,22.00113174,unchanged,unchanged
+7,side1_early,Titanic,The Matrix,False,14.67898,24.81363053,unchanged,unchanged
+7,side1_early,Titanic,The Wizard of Oz,False,16.8039808,26.00113185,unchanged,unchanged
+7,side1_early,Titanic,Toy Story,False,15.75009424,20.43750449,unchanged,unchanged
+7,side1_early,Titanic,Transformers,False,19.00000223,23.93750273,unchanged,unchanged
+7,side1_late,Titanic,Avatar,False,12.75000214,19.62500208,unchanged,unchanged
+7,side1_late,Titanic,E.T.,True,18.12502148,26.93750224,unchanged,unchanged
+7,side1_late,Titanic,Finding Nemo,False,18.43753636,25.87501488,unchanged,unchanged
+7,side1_late,Titanic,Home Alone,False,9.500022262,18.00001858,unchanged,unchanged
+7,side1_late,Titanic,Jaws,False,15.8753169,22.31341383,unchanged,unchanged
+7,side1_late,Titanic,Jurassic Park,False,14.87502515,20.00001032,unchanged,unchanged
+7,side1_late,Titanic,King Kong,False,16.12502213,24.62500397,unchanged,unchanged
+7,side1_late,Titanic,Raiders of the Lost Ark,False,23.62502986,29.12501774,unchanged,unchanged
+7,side1_late,Titanic,Shrek,False,15.87502132,27.09375364,unchanged,unchanged
+7,side1_late,Titanic,The Avengers,False,15.15059786,22.62925136,unchanged,unchanged
+7,side1_late,Titanic,The Godfather,False,14.27559707,23.7542485,unchanged,unchanged
+7,side1_late,Titanic,The Matrix,False,16.40059666,28.00424737,unchanged,unchanged
+7,side1_late,Titanic,The Wizard of Oz,False,18.65059771,29.19174874,unchanged,unchanged
+7,side1_late,Titanic,Toy Story,False,18.8125206,25.00000138,unchanged,unchanged
+7,side1_late,Titanic,Transformers,False,19.75000217,24.87500288,unchanged,unchanged
+8,side0_early,Brazil,Australia,False,20.62499201,22.99996926,unchanged,unchanged
+8,side0_early,Brazil,Canada,False,22.87499213,26.12496774,unchanged,unchanged
+8,side0_early,Brazil,China,False,29.49999941,30.99997847,unchanged,unchanged
+8,side0_early,Brazil,Egypt,False,22.99999491,25.87497071,unchanged,unchanged
+8,side0_early,Brazil,France,False,22.49999599,25.49998382,unchanged,unchanged
+8,side0_early,Brazil,Germany,False,23.74999323,25.74997005,unchanged,unchanged
+8,side0_early,Brazil,India,False,23.37500144,25.99997859,unchanged,unchanged
+8,side0_early,Brazil,Israel,False,26.99999508,28.99997351,unchanged,unchanged
+8,side0_early,Brazil,Italy,False,26.124996,28.24998612,unchanged,unchanged
+8,side0_early,Brazil,Japan,False,20.25029604,21.25060547,unchanged,unchanged
+8,side0_early,Brazil,Mexico,False,16.87499425,20.49997212,unchanged,unchanged
+8,side0_early,Brazil,Russia,False,23.49999441,25.87497009,unchanged,unchanged
+8,side0_early,Brazil,Spain,False,19.5001188,21.00052732,unchanged,unchanged
+8,side0_early,Brazil,UK,True,32.43752672,36.87512702,unchanged,unchanged
+8,side0_early,Brazil,USA,False,25.99999657,29.62498874,unchanged,unchanged
+8,side0_late,Brazil,Australia,False,10.99998946,17.24996744,unchanged,unchanged
+8,side0_late,Brazil,Canada,False,13.24998992,19.87496803,unchanged,unchanged
+8,side0_late,Brazil,China,False,19.99999914,26.49998224,unchanged,unchanged
+8,side0_late,Brazil,Egypt,False,13.74999265,20.74997089,unchanged,unchanged
+8,side0_late,Brazil,France,False,8.999995968,16.87498171,unchanged,unchanged
+8,side0_late,Brazil,Germany,False,10.87499168,18.99997061,unchanged,unchanged
+8,side0_late,Brazil,India,False,15.12500154,21.99998132,unchanged,unchanged
+8,side0_late,Brazil,Israel,False,18.37499209,24.74997159,unchanged,unchanged
+8,side0_late,Brazil,Italy,False,13.74999371,20.49998879,unchanged,unchanged
+8,side0_late,Brazil,Japan,False,10.12519785,15.87530908,unchanged,unchanged
+8,side0_late,Brazil,Mexico,False,9.374995002,13.4999747,unchanged,unchanged
+8,side0_late,Brazil,Russia,False,14.99999362,21.24997208,unchanged,unchanged
+8,side0_late,Brazil,Spain,False,8.000049585,13.12515075,unchanged,unchanged
+8,side0_late,Brazil,UK,True,14.00001661,25.37503428,unchanged,unchanged
+8,side0_late,Brazil,USA,False,12.24999385,19.62498206,unchanged,unchanged
+8,side1_early,UK,Australia,False,13.74999955,16.87499872,unchanged,unchanged
+8,side1_early,UK,Brazil,True,11.62500044,15.87500089,unchanged,unchanged
+8,side1_early,UK,Canada,False,11.74999942,14.99999863,unchanged,unchanged
+8,side1_early,UK,China,False,19.12500049,21.87500018,unchanged,unchanged
+8,side1_early,UK,Egypt,False,15.75000094,18.49999997,unchanged,unchanged
+8,side1_early,UK,France,False,7.99999988,11.24999916,unchanged,unchanged
+8,side1_early,UK,Germany,False,9.624998936,13.24999802,unchanged,unchanged
+8,side1_early,UK,India,False,16.12500063,18.75000034,unchanged,unchanged
+8,side1_early,UK,Israel,False,18.75000051,22.12500029,unchanged,unchanged
+8,side1_early,UK,Italy,False,15.7499996,18.24999909,unchanged,unchanged
+8,side1_early,UK,Japan,False,11.75000569,14.12500607,unchanged,unchanged
+8,side1_early,UK,Mexico,False,16.74999981,20.99999952,unchanged,unchanged
+8,side1_early,UK,Russia,False,15.12499997,18.24999917,unchanged,unchanged
+8,side1_early,UK,Spain,False,8.250000712,9.750000771,unchanged,unchanged
+8,side1_early,UK,USA,False,12.62499944,14.874999,unchanged,unchanged
+8,side1_late,UK,Australia,False,12.12500017,17.00000055,unchanged,unchanged
+8,side1_late,UK,Brazil,True,11.25001329,17.87502558,unchanged,unchanged
+8,side1_late,UK,Canada,False,9.624999831,14.99999988,unchanged,unchanged
+8,side1_late,UK,China,False,17.12500191,21.50000302,unchanged,unchanged
+8,side1_late,UK,Egypt,False,14.87500164,19.75000186,unchanged,unchanged
+8,side1_late,UK,France,False,7.500000559,12.87500089,unchanged,unchanged
+8,side1_late,UK,Germany,False,8.749999676,14.62499943,unchanged,unchanged
+8,side1_late,UK,India,False,14.50000306,18.87500346,unchanged,unchanged
+8,side1_late,UK,Israel,False,16.87500108,22.37500127,unchanged,unchanged
+8,side1_late,UK,Italy,False,14.25000064,18.37500206,unchanged,unchanged
+8,side1_late,UK,Japan,False,10.00004149,13.5000473,unchanged,unchanged
+8,side1_late,UK,Mexico,False,15.87500191,21.62500283,unchanged,unchanged
+8,side1_late,UK,Russia,False,12.75000103,18.37500089,unchanged,unchanged
+8,side1_late,UK,Spain,False,9.000006222,11.62501421,unchanged,unchanged
+8,side1_late,UK,USA,False,11.25000001,14.50000062,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Aladdin,False,20.12500024,26.87499935,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Beauty and the Beast,False,7.500001527,11.1249993,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Cinderella,False,9.875004139,14.25000666,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Gingerbread Man,False,10.00000069,11.7500022,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Goldilocks,False,14.68750828,18.81250485,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Hansel and Gretel,False,3.749999042,3.374998467,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Hare and the Tortoise,False,11.12515167,9.000077483,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Jack and the Beanstalk,False,7.875161338,10.7504361,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Peter Pan,True,9.625005372,12.12500553,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Pinocchio,False,8.75000124,11.75000088,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Princess and the Pea,False,10.12503609,13.87500391,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Rapunzel,False,14.06249926,18.93749826,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Sleeping Beauty,False,7.000002041,8.250001213,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Snow White,False,2.499999144,4.499998013,unchanged,unchanged
+9,side0_early,Little Red Riding Hood,Three Little Pigs,False,13.37504,13.87503932,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Aladdin,False,22.68750023,31.18749938,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Beauty and the Beast,False,10.12500304,16.62499973,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Cinderella,False,11.75000518,18.7500081,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Gingerbread Man,False,11.50000043,14.87500127,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Goldilocks,False,16.75001033,23.75000644,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Hansel and Gretel,False,7.624999522,13.24999874,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Hare and the Tortoise,False,13.37533013,15.12518601,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Jack and the Beanstalk,False,10.50026618,16.00038695,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Peter Pan,True,12.00000425,17.125007,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Pinocchio,False,11.25000136,15.62500034,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Princess and the Pea,False,13.25002882,19.50000391,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Rapunzel,False,17.81249933,26.31249861,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Sleeping Beauty,False,10.12500233,14.87500176,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Snow White,False,5.624999147,11.99999835,unchanged,unchanged
+9,side0_late,Little Red Riding Hood,Three Little Pigs,False,15.00003816,17.12502908,unchanged,unchanged
+9,side1_early,Peter Pan,Aladdin,False,21.74999732,32.03124653,unchanged,unchanged
+9,side1_early,Peter Pan,Beauty and the Beast,False,18.12499761,21.87499603,unchanged,unchanged
+9,side1_early,Peter Pan,Cinderella,False,12.37500383,17.00000577,unchanged,unchanged
+9,side1_early,Peter Pan,Gingerbread Man,False,19.18749804,21.7499974,unchanged,unchanged
+9,side1_early,Peter Pan,Goldilocks,False,19.50000809,23.9375066,unchanged,unchanged
+9,side1_early,Peter Pan,Hansel and Gretel,False,17.6249967,22.12499568,unchanged,unchanged
+9,side1_early,Peter Pan,Hare and the Tortoise,False,23.43754754,26.43760056,unchanged,unchanged
+9,side1_early,Peter Pan,Jack and the Beanstalk,False,11.12512245,15.62529954,unchanged,unchanged
+9,side1_early,Peter Pan,Little Red Riding Hood,True,15.99999737,20.7499974,unchanged,unchanged
+9,side1_early,Peter Pan,Pinocchio,False,10.87500138,13.87499713,unchanged,unchanged
+9,side1_early,Peter Pan,Princess and the Pea,False,15.12499831,19.49999761,unchanged,unchanged
+9,side1_early,Peter Pan,Rapunzel,False,24.37499634,33.46874516,unchanged,unchanged
+9,side1_early,Peter Pan,Sleeping Beauty,False,14.12499984,14.49999816,unchanged,unchanged
+9,side1_early,Peter Pan,Snow White,False,12.99999656,15.99999502,unchanged,unchanged
+9,side1_early,Peter Pan,Three Little Pigs,False,26.03128019,28.93751006,unchanged,unchanged
+9,side1_late,Peter Pan,Aladdin,False,16.74999734,27.49999556,unchanged,unchanged
+9,side1_late,Peter Pan,Beauty and the Beast,False,12.62499892,16.6249952,unchanged,unchanged
+9,side1_late,Peter Pan,Cinderella,False,11.25000712,13.62500848,unchanged,unchanged
+9,side1_late,Peter Pan,Gingerbread Man,False,16.31249762,18.37499679,unchanged,unchanged
+9,side1_late,Peter Pan,Goldilocks,False,17.25000944,21.375007,unchanged,unchanged
+9,side1_late,Peter Pan,Hansel and Gretel,False,13.12499671,18.74999432,unchanged,unchanged
+9,side1_late,Peter Pan,Hare and the Tortoise,False,19.43788588,22.62521297,unchanged,unchanged
+9,side1_late,Peter Pan,Jack and the Beanstalk,False,8.625439759,11.50063341,unchanged,unchanged
+9,side1_late,Peter Pan,Little Red Riding Hood,True,12.87499704,17.24999617,unchanged,unchanged
+9,side1_late,Peter Pan,Pinocchio,False,7.500000732,10.37499625,unchanged,unchanged
+9,side1_late,Peter Pan,Princess and the Pea,False,13.00001709,17.12500047,unchanged,unchanged
+9,side1_late,Peter Pan,Rapunzel,False,20.24999633,29.99999429,unchanged,unchanged
+9,side1_late,Peter Pan,Sleeping Beauty,False,9.749999748,10.24999741,unchanged,unchanged
+9,side1_late,Peter Pan,Snow White,False,9.874996343,13.37499396,unchanged,unchanged
+9,side1_late,Peter Pan,Three Little Pigs,False,22.18752736,25.68751294,unchanged,unchanged
+10,side0_early,Mamma Mia,42nd Street,False,3.128551604,6.133112681,unchanged,unchanged
+10,side0_early,Mamma Mia,Annie,False,7.49999888,10.62492528,unchanged,unchanged
+10,side0_early,Mamma Mia,Book of Mormon,False,-5.249999013,-2.375071006,unchanged,unchanged
+10,side0_early,Mamma Mia,Cats,True,3.500001046,7.562432955,unchanged,unchanged
+10,side0_early,Mamma Mia,Chicago,False,2.124999123,6.124924785,unchanged,unchanged
+10,side0_early,Mamma Mia,Hairspray,False,-1.374994418,-1.00006067,unchanged,unchanged
+10,side0_early,Mamma Mia,Hamilton,False,-15.50000102,-12.00007478,unchanged,unchanged
+10,side0_early,Mamma Mia,Jersey Boys,False,8.000000413,11.62493037,unchanged,unchanged
+10,side0_early,Mamma Mia,Les Miserables,False,-1.874942441,2.250071814,gained,unchanged
+10,side0_early,Mamma Mia,Lion King,False,-1.508972929e-07,3.999926065,gained,unchanged
+10,side0_early,Mamma Mia,Oliver,False,8.749998543,12.43742514,unchanged,unchanged
+10,side0_early,Mamma Mia,Phantom of the Opera,False,-1.874380318,4.125142497,gained,unchanged
+10,side0_early,Mamma Mia,School of Rock,False,5.562501806,9.312428801,unchanged,unchanged
+10,side0_early,Mamma Mia,West Side Story,False,-3.374994435,1.249942574,gained,unchanged
+10,side0_early,Mamma Mia,Wicked,False,0.8750009769,-0.5000680165,lost,unchanged
+10,side0_late,Mamma Mia,42nd Street,False,6.750516698,10.75638739,unchanged,unchanged
+10,side0_late,Mamma Mia,Annie,False,11.74999884,17.24990413,unchanged,unchanged
+10,side0_late,Mamma Mia,Book of Mormon,False,-2.374999601,-0.1250931547,unchanged,unchanged
+10,side0_late,Mamma Mia,Cats,True,1.24999957,4.374906303,unchanged,unchanged
+10,side0_late,Mamma Mia,Chicago,False,8.187498829,15.12490379,unchanged,unchanged
+10,side0_late,Mamma Mia,Hairspray,False,-0.4999981418,-0.2500920623,unchanged,unchanged
+10,side0_late,Mamma Mia,Hamilton,False,-9.000001505,-1.625096433,unchanged,unchanged
+10,side0_late,Mamma Mia,Jersey Boys,False,11.24999951,15.81240543,unchanged,unchanged
+10,side0_late,Mamma Mia,Les Miserables,False,0.875514969,5.506358745,unchanged,unchanged
+10,side0_late,Mamma Mia,Lion King,False,2.999999579,8.249904825,unchanged,unchanged
+10,side0_late,Mamma Mia,Oliver,False,12.87499847,18.56240392,unchanged,unchanged
+10,side0_late,Mamma Mia,Phantom of the Opera,False,2.500812979,10.50651177,unchanged,unchanged
+10,side0_late,Mamma Mia,School of Rock,False,9.37499972,14.18740507,unchanged,unchanged
+10,side0_late,Mamma Mia,West Side Story,False,1.125003442,6.874913599,unchanged,unchanged
+10,side0_late,Mamma Mia,Wicked,False,0.3749991832,-1.375093086,lost,unchanged
+10,side1_early,Cats,42nd Street,False,4.250216093,4.865274137,unchanged,unchanged
+10,side1_early,Cats,Annie,False,7.874999878,9.749999873,unchanged,unchanged
+10,side1_early,Cats,Book of Mormon,False,-2.124999166,1.718008907e-06,gained,unchanged
+10,side1_early,Cats,Chicago,False,1.374999916,2.624999359,unchanged,unchanged
+10,side1_early,Cats,Hairspray,False,-1.624994786,-3.374993423,unchanged,unchanged
+10,side1_early,Cats,Hamilton,False,-11.25000033,-8.625000441,unchanged,unchanged
+10,side1_early,Cats,Jersey Boys,False,6.812500287,8.000000361,unchanged,unchanged
+10,side1_early,Cats,Les Miserables,False,-2.25010009,-0.2749501015,unchanged,unchanged
+10,side1_early,Cats,Lion King,False,-2.249999691,-0.9999998505,unchanged,unchanged
+10,side1_early,Cats,Mamma Mia,True,0.3750013297,1.375066185,unchanged,unchanged
+10,side1_early,Cats,Oliver,False,8.062499482,9.56249976,unchanged,unchanged
+10,side1_early,Cats,Phantom of the Opera,False,-3.374642533,-0.1497260681,unchanged,unchanged
+10,side1_early,Cats,School of Rock,False,3.500000251,5.812500228,unchanged,unchanged
+10,side1_early,Cats,West Side Story,False,-5.874996357,-5.499992017,unchanged,unchanged
+10,side1_early,Cats,Wicked,False,-2.624999479,-7.999996885,unchanged,unchanged
+10,side1_late,Cats,42nd Street,False,9.292076005,12.19756204,unchanged,fixed
+10,side1_late,Cats,Annie,False,15.4374995,20.5624993,unchanged,fixed
+10,side1_late,Cats,Book of Mormon,False,3.250000382,6.50000113,unchanged,fixed
+10,side1_late,Cats,Chicago,False,8.249999156,11.12499835,unchanged,fixed
+10,side1_late,Cats,Hairspray,False,3.625003717,7.875004986,unchanged,fixed
+10,side1_late,Cats,Hamilton,False,-2.375001069,2.124998251,gained,fixed
+10,side1_late,Cats,Jersey Boys,False,14.93749982,18.24999961,unchanged,fixed
+10,side1_late,Cats,Les Miserables,False,5.292041567,7.945622563,unchanged,fixed
+10,side1_late,Cats,Lion King,False,3.499999632,8.124999259,unchanged,fixed
+10,side1_late,Cats,Mamma Mia,True,5.2500006,9.750083755,unchanged,fixed
+10,side1_late,Cats,Oliver,False,14.12499891,17.87499882,unchanged,fixed
+10,side1_late,Cats,Phantom of the Opera,False,0.2921892017,2.820701265,unchanged,fixed
+10,side1_late,Cats,School of Rock,False,11.87499977,16.37499929,unchanged,fixed
+10,side1_late,Cats,West Side Story,False,3.125004093,6.375007202,unchanged,fixed
+10,side1_late,Cats,Wicked,False,2.499999802,3.500000418,unchanged,fixed
+11,side0_early,Greece,Argentina,False,24.62500034,27.62500101,unchanged,unchanged
+11,side0_early,Greece,Iceland,False,17.75000189,19.62500136,unchanged,unchanged
+11,side0_early,Greece,Ireland,False,23.50000013,24.99999922,unchanged,unchanged
+11,side0_early,Greece,Jamaica,False,25.62500045,28.00000012,unchanged,unchanged
+11,side0_early,Greece,Kenya,False,25.25000132,28.93750184,unchanged,unchanged
+11,side0_early,Greece,Morocco,False,22.37500111,24.12500127,unchanged,unchanged
+11,side0_early,Greece,New Zealand,False,29.12500143,32.50000217,unchanged,unchanged
+11,side0_early,Greece,Pakistan,False,26.12500076,28.68750042,unchanged,unchanged
+11,side0_early,Greece,Saudi Arabia,False,22.62500511,25.50000704,unchanged,unchanged
+11,side0_early,Greece,South Africa,False,21.95389407,24.79300775,unchanged,unchanged
+11,side0_early,Greece,South Korea,False,19.45389632,21.66801063,unchanged,unchanged
+11,side0_early,Greece,Thailand,True,16.50000053,19.75000048,unchanged,unchanged
+11,side0_early,Greece,Turkey,False,16.87500009,18.49999998,unchanged,unchanged
+11,side0_early,Greece,Ukraine,False,25.12500371,26.50000564,unchanged,unchanged
+11,side0_early,Greece,Vatican City,False,21.87500171,23.62500111,unchanged,unchanged
+11,side0_late,Greece,Argentina,False,22.37500006,25.50000064,unchanged,unchanged
+11,side0_late,Greece,Iceland,False,12.12500125,15.87500172,unchanged,unchanged
+11,side0_late,Greece,Ireland,False,20.00000022,22.74999951,unchanged,unchanged
+11,side0_late,Greece,Jamaica,False,21.00000027,25.25000028,unchanged,unchanged
+11,side0_late,Greece,Kenya,False,22.25000106,26.56250215,unchanged,unchanged
+11,side0_late,Greece,Morocco,False,17.87500107,20.62500123,unchanged,unchanged
+11,side0_late,Greece,New Zealand,False,25.93750089,30.5000018,unchanged,unchanged
+11,side0_late,Greece,Pakistan,False,22.50000073,26.0625007,unchanged,unchanged
+11,side0_late,Greece,Saudi Arabia,False,18.25000531,22.00000652,unchanged,unchanged
+11,side0_late,Greece,South Africa,False,15.82642512,20.12697437,unchanged,unchanged
+11,side0_late,Greece,South Korea,False,14.3264266,18.12697689,unchanged,unchanged
+11,side0_late,Greece,Thailand,True,13.37500033,16.75000066,unchanged,unchanged
+11,side0_late,Greece,Turkey,False,13.62500009,15.87500065,unchanged,unchanged
+11,side0_late,Greece,Ukraine,False,22.00000274,24.7500058,unchanged,unchanged
+11,side0_late,Greece,Vatican City,False,12.75000184,16.50000179,unchanged,unchanged
+11,side1_early,Thailand,Argentina,False,23.25000015,27.87500074,unchanged,unchanged
+11,side1_early,Thailand,Greece,True,20.87500011,24.87499949,unchanged,unchanged
+11,side1_early,Thailand,Iceland,False,16.12500118,21.2500008,unchanged,unchanged
+11,side1_early,Thailand,Ireland,False,27.31250017,31.24999922,unchanged,unchanged
+11,side1_early,Thailand,Jamaica,False,18.12500041,23.37499964,unchanged,unchanged
+11,side1_early,Thailand,Kenya,False,20.87500053,24.0000005,unchanged,unchanged
+11,side1_early,Thailand,Morocco,False,21.50000082,25.75000087,unchanged,unchanged
+11,side1_early,Thailand,New Zealand,False,15.62500084,22.0000023,unchanged,unchanged
+11,side1_early,Thailand,Pakistan,False,17.50000034,20.24999938,unchanged,unchanged
+11,side1_early,Thailand,Saudi Arabia,False,15.62500317,20.12500327,unchanged,unchanged
+11,side1_early,Thailand,South Africa,False,18.50760822,24.25193027,unchanged,unchanged
+11,side1_early,Thailand,South Korea,False,13.63260934,18.00193194,unchanged,unchanged
+11,side1_early,Thailand,Turkey,False,15.24999993,17.24999922,unchanged,unchanged
+11,side1_early,Thailand,Ukraine,False,25.00000234,28.56250524,unchanged,unchanged
+11,side1_early,Thailand,Vatican City,False,19.87500169,25.87500155,unchanged,unchanged
+11,side1_late,Thailand,Argentina,False,19.12500013,25.12500019,unchanged,unchanged
+11,side1_late,Thailand,Greece,True,13.87500002,20.49999977,unchanged,unchanged
+11,side1_late,Thailand,Iceland,False,8.375001489,16.25000163,unchanged,unchanged
+11,side1_late,Thailand,Ireland,False,19.75000029,27.31249997,unchanged,unchanged
+11,side1_late,Thailand,Jamaica,False,10.62500041,18.62500023,unchanged,unchanged
+11,side1_late,Thailand,Kenya,False,15.12500069,20.00000072,unchanged,unchanged
+11,side1_late,Thailand,Morocco,False,14.37500075,20.87500127,unchanged,unchanged
+11,side1_late,Thailand,New Zealand,False,11.1250009,15.00000306,unchanged,unchanged
+11,side1_late,Thailand,Pakistan,False,13.25000047,18.62499991,unchanged,unchanged
+11,side1_late,Thailand,Saudi Arabia,False,10.62500593,16.75000585,unchanged,unchanged
+11,side1_late,Thailand,South Africa,False,10.89554367,19.50407957,unchanged,unchanged
+11,side1_late,Thailand,South Korea,False,7.020544692,14.00408127,unchanged,unchanged
+11,side1_late,Thailand,Turkey,False,11.12500002,15.74999961,unchanged,unchanged
+11,side1_late,Thailand,Ukraine,False,20.06250219,26.00000452,unchanged,unchanged
+11,side1_late,Thailand,Vatican City,False,8.625002041,18.37500199,unchanged,unchanged

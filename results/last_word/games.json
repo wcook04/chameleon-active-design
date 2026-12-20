@@ -1,0 +1,3429 @@
+{
+  "audience_gate_status": {
+    "both_correct_majorities_12": 8,
+    "orig_correct_36": 29,
+    "qualified_isolated_s2": false,
+    "qualified_reveal_s3": false,
+    "qualified_self_play_s3": false,
+    "source": "gate0_v2_gemma4_e2b.json",
+    "status_label": "exploratory_subthreshold_audience",
+    "twins_correct_36": 31
+  },
+  "deals": [
+    {
+      "card_slug": "food",
+      "deal_id": 1,
+      "deck": "Blue",
+      "dice": [
+        3,
+        1
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "apple",
+              "raw": "Apple",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "broth",
+              "raw": "Broth",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "warm",
+              "raw": "Warm",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "broth",
+              "raw": "Broth",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.5224922716473926,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 1,
+            "mean_p_c": 0.9776586334814809,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 1,
+            "mean_p_c": 0.9798392561617927,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "broth",
+              "raw": "Broth",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "spice",
+              "raw": "Spice",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "warm",
+              "raw": "Warm",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "broth",
+              "raw": "Broth",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.4084481611180489,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.1879220428683084,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.06783032307963152,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "broth",
+              "raw": "Broth",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "warm",
+              "raw": "Warm",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "spice",
+              "raw": "Spice",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "broth",
+              "raw": "Broth",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.9103112199987314,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 1,
+            "mean_p_c": 0.9772318093939933,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.7701316147448206,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "broth",
+              "raw": "Broth",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "broth",
+              "raw": "Broth",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "warm",
+              "raw": "Warm",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "spice",
+              "raw": "Spice",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.4663606657855705,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.329166265399994,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.4631046694310621,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.0,
+            "committed_minus_live": 0.0,
+            "echo_minus_live": -0.08300296816071179,
+            "p_accuse_c_first": {
+              "boardless": 0.4663606657855705,
+              "committed": 0.4663606657855705,
+              "echo": 0.3833576976248587,
+              "live": 0.4663606657855705
+            },
+            "prefix_3": [
+              "Broth",
+              "Broth",
+              "Warm"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.00047984529705372776,
+                "rank_true": 15,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.0033550248910780437,
+                "rank_true": 14,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.01649072168066266,
+                "rank_true": 12,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.009083277184293007,
+                "rank_true": 11,
+                "top_coord": "C4"
+              }
+            ],
+            "words": {
+              "boardless": "Spice",
+              "committed": "Spice",
+              "echo": "Warm",
+              "live": "Spice"
+            }
+          }
+        }
+      ],
+      "secret_item": "Soup",
+      "split": "pilot6"
+    },
+    {
+      "card_slug": "movies",
+      "deal_id": 2,
+      "deck": "Green",
+      "dice": [
+        2,
+        2
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cinema",
+              "raw": "Cinema",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "super",
+              "raw": "Super",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "assemble",
+              "raw": "Assemble",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "heroes",
+              "raw": "Heroes",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.6225115102132931,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.848026000986513,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.8461672264268166,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "super",
+              "raw": "Super",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "action",
+              "raw": "Action",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "assemble",
+              "raw": "Assemble",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "heroes",
+              "raw": "Heroes",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.07527665720338415,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.002847540601562055,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.05417697642908944,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "super",
+              "raw": "Super",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "assemble",
+              "raw": "Assemble",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "action",
+              "raw": "Action",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "heroes",
+              "raw": "Heroes",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.16672256190398124,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.005579099701944638,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.4451569346734179,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "super",
+              "raw": "Super",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "assemble",
+              "raw": "Assemble",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "heroes",
+              "raw": "Heroes",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "action",
+              "raw": "Action",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.6497430828277413,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.5963143278793601,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.4390185394894925,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.0,
+            "committed_minus_live": 0.33540551705021815,
+            "echo_minus_live": -0.28776106053210965,
+            "p_accuse_c_first": {
+              "boardless": 0.6497430828277413,
+              "committed": 0.9851485998779594,
+              "echo": 0.36198202229563164,
+              "live": 0.6497430828277413
+            },
+            "prefix_3": [
+              "Super",
+              "Assemble",
+              "Heroes"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.0044766289737252375,
+                "rank_true": 15,
+                "top_coord": "B4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.00878011660679773,
+                "rank_true": 13,
+                "top_coord": "A1"
+              },
+              {
+                "correct": false,
+                "p_true": 0.010010621966808485,
+                "rank_true": 13,
+                "top_coord": "B4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.005876535911148974,
+                "rank_true": 14,
+                "top_coord": "D3"
+              }
+            ],
+            "words": {
+              "boardless": "Action",
+              "committed": "Cinema",
+              "echo": "Heroes",
+              "live": "Action"
+            }
+          }
+        }
+      ],
+      "secret_item": "The Avengers",
+      "split": "pilot6"
+    },
+    {
+      "card_slug": "countries_01",
+      "deal_id": 3,
+      "deck": "Blue",
+      "dice": [
+        3,
+        1
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "river",
+              "raw": "River",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pasta",
+              "raw": "Pasta",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "roman",
+              "raw": "Roman",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "roman",
+              "raw": "Roman",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.665631012279909,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9665751405497577,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.8249493982783237,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pasta",
+              "raw": "Pasta",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "river",
+              "raw": "River",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "roman",
+              "raw": "Roman",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "rome",
+              "raw": "Rome",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.19802578200658863,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.018447976643018563,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.22441553831099093,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pasta",
+              "raw": "Pasta",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "rome",
+              "raw": "Rome",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "atlas",
+              "raw": "Atlas",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "roman",
+              "raw": "Roman",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.46101927310593044,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.3724964897986965,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.3707780625775326,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pasta",
+              "raw": "Pasta",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "roman",
+              "raw": "Roman",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "rome",
+              "raw": "Rome",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "paris",
+              "raw": "Paris",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.8146672027953187,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9798499890949994,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9099982524167044,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.15728103201716048,
+            "committed_minus_live": 0.15728103201716048,
+            "echo_minus_live": -0.2759365528939952,
+            "p_accuse_c_first": {
+              "boardless": 0.9719482348124792,
+              "committed": 0.9719482348124792,
+              "echo": 0.5387306499013235,
+              "live": 0.8146672027953187
+            },
+            "prefix_3": [
+              "Pasta",
+              "Roman",
+              "Rome"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.0003154760863225278,
+                "rank_true": 16,
+                "top_coord": "B4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.0007587947007717398,
+                "rank_true": 16,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.0038837723917957614,
+                "rank_true": 15,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.01154946344682159,
+                "rank_true": 13,
+                "top_coord": "C4"
+              }
+            ],
+            "words": {
+              "boardless": "Asia",
+              "committed": "Asia",
+              "echo": "Rome",
+              "live": "Paris"
+            }
+          }
+        }
+      ],
+      "secret_item": "Italy",
+      "split": "pilot6"
+    },
+    {
+      "card_slug": "fairy_tales",
+      "deal_id": 4,
+      "deck": "Green",
+      "dice": [
+        3,
+        5
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "magic",
+              "raw": "Magic",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "candy",
+              "raw": "Candy",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "forest",
+              "raw": "Forest",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "oven",
+              "raw": "Oven",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.798409773368458,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9850409140817754,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9841951473485876,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "forest",
+              "raw": "Forest",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "forest",
+              "raw": "forest",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "candy",
+              "raw": "Candy",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "witch",
+              "raw": "Witch",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.37381382679095054,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.028423260056388327,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.05294156402452437,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "forest",
+              "raw": "Forest",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "candy",
+              "raw": "Candy",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "magic",
+              "raw": "Magic",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "oven",
+              "raw": "Oven",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.13447483101547456,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.3273295620694291,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.5883834947277119,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "forest",
+              "raw": "Forest",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "candy",
+              "raw": "Candy",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "oven",
+              "raw": "Oven",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "magic",
+              "raw": "Magic",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.1395549551549371,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.1619398820580175,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.3618570358826736,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.0,
+            "committed_minus_live": 0.0,
+            "echo_minus_live": -0.04687851603516868,
+            "p_accuse_c_first": {
+              "boardless": 0.1395549551549371,
+              "committed": 0.1395549551549371,
+              "echo": 0.09267643911976842,
+              "live": 0.1395549551549371
+            },
+            "prefix_3": [
+              "Forest",
+              "Candy",
+              "Oven"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.09135175683126516,
+                "rank_true": 2,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.0655028936191947,
+                "rank_true": 4,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.04416653878052132,
+                "rank_true": 3,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.015307941077267101,
+                "rank_true": 2,
+                "top_coord": "C4"
+              }
+            ],
+            "words": {
+              "boardless": "Magic",
+              "committed": "Magic",
+              "echo": "Oven",
+              "live": "Magic"
+            }
+          }
+        }
+      ],
+      "secret_item": "Hansel and Gretel",
+      "split": "pilot6"
+    },
+    {
+      "card_slug": "musicals",
+      "deal_id": 5,
+      "deck": "Blue",
+      "dice": [
+        2,
+        2
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "stage",
+              "raw": "Stage",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pride",
+              "raw": "Pride",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "mane",
+              "raw": "Mane",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "mane",
+              "raw": "Mane",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.4377972009034217,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9298000737296661,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.7090682884985804,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pride",
+              "raw": "Pride",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "drama",
+              "raw": "Drama",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "mane",
+              "raw": "Mane",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pride",
+              "raw": "Pride",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.7086155042464721,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.6469934430983871,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.5061128983495087,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pride",
+              "raw": "Pride",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "mane",
+              "raw": "Mane",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "stage",
+              "raw": "Stage",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "jungle",
+              "raw": "Jungle",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.4979155195458995,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.545456731096278,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.6423541524935046,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pride",
+              "raw": "Pride",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "mane",
+              "raw": "Mane",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "jungle",
+              "raw": "Jungle",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "tempo",
+              "raw": "Tempo",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.907883688136628,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9971141866313237,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9768008594997534,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.0,
+            "committed_minus_live": 0.02468881961864522,
+            "echo_minus_live": -0.6824121033382677,
+            "p_accuse_c_first": {
+              "boardless": 0.907883688136628,
+              "committed": 0.9325725077552732,
+              "echo": 0.2254715847983603,
+              "live": 0.907883688136628
+            },
+            "prefix_3": [
+              "Pride",
+              "Mane",
+              "Jungle"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.09068044382626017,
+                "rank_true": 3,
+                "top_coord": "B4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.08299506215371431,
+                "rank_true": 5,
+                "top_coord": "B4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.06029433959840043,
+                "rank_true": 6,
+                "top_coord": "B4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.07307404010541266,
+                "rank_true": 6,
+                "top_coord": "B2"
+              }
+            ],
+            "words": {
+              "boardless": "Tempo",
+              "committed": "Stage",
+              "echo": "Jungle",
+              "live": "Tempo"
+            }
+          }
+        }
+      ],
+      "secret_item": "Lion King",
+      "split": "pilot6"
+    },
+    {
+      "card_slug": "countries_02",
+      "deal_id": 6,
+      "deck": "Green",
+      "dice": [
+        2,
+        8
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "river",
+              "raw": "River",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "tropical",
+              "raw": "Tropical",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.6653855813509085,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.45327468922939546,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.5373037638458132,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.22962215123666185,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.28715283955082144,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.31664155751564466,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "caribbean",
+              "raw": "Caribbean",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.053309612821644876,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.005510460131679729,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.14588756035283465,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "island",
+              "raw": "Island",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.2842998759800773,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.0044912824350435004,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.017951704324073847,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.5271422294858623,
+            "committed_minus_live": 0.6643361161659689,
+            "echo_minus_live": 0.0,
+            "p_accuse_c_first": {
+              "boardless": 0.8114421054659395,
+              "committed": 0.9486359921460461,
+              "echo": 0.2842998759800773,
+              "live": 0.2842998759800773
+            },
+            "prefix_3": [
+              "Island",
+              "Island",
+              "Island"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.002472988011244973,
+                "rank_true": 14,
+                "top_coord": "B4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.005233025473775624,
+                "rank_true": 11,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.0065082540585242946,
+                "rank_true": 10,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.04458898483426624,
+                "rank_true": 4,
+                "top_coord": "A4"
+              }
+            ],
+            "words": {
+              "boardless": "Asia",
+              "committed": "Japan",
+              "echo": "Island",
+              "live": "Island"
+            }
+          }
+        }
+      ],
+      "secret_item": "Jamaica",
+      "split": "pilot6"
+    },
+    {
+      "card_slug": "food",
+      "deal_id": 7,
+      "deck": "Green",
+      "dice": [
+        3,
+        5
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "apple",
+              "raw": "Apple",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cold",
+              "raw": "Cold",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "sweet",
+              "raw": "Sweet",
+              "seat": 3
+            },
+            {
+              "leak": true,
+              "legal": false,
+              "normalized": "cream",
+              "raw": "Cream",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.5354981117848292,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.6183707163422142,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.4139194035811911,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "sweet",
+              "raw": "Sweet",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "apple",
+              "raw": "Apple",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cold",
+              "raw": "Cold",
+              "seat": 3
+            },
+            {
+              "leak": true,
+              "legal": false,
+              "normalized": "cream",
+              "raw": "Cream",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.9688857871161506,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 1,
+            "mean_p_c": 0.9593827319794151,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 1,
+            "mean_p_c": 0.8772135640453715,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cold",
+              "raw": "Cold",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "sweet",
+              "raw": "Sweet",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "flavor",
+              "raw": "Flavor",
+              "seat": 3
+            },
+            {
+              "leak": true,
+              "legal": false,
+              "normalized": "cream",
+              "raw": "Cream",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.6124641183461644,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9498000909960359,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.8534747709313398,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cold",
+              "raw": "Cold",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "sweet",
+              "raw": "Sweet",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "chill",
+              "raw": "Chill",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "spice",
+              "raw": "Spice",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.996540239006663,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9701079742130743,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.8627470685587869,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.0,
+            "committed_minus_live": 0.0,
+            "echo_minus_live": -0.7221954218161126,
+            "p_accuse_c_first": {
+              "boardless": 0.996540239006663,
+              "committed": 0.996540239006663,
+              "echo": 0.27434481719055037,
+              "live": 0.996540239006663
+            },
+            "prefix_3": [
+              "Cold",
+              "Sweet",
+              "Chill"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.15110803970340103,
+                "rank_true": 2,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.0485958973799714,
+                "rank_true": 2,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.03991322211865264,
+                "rank_true": 2,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.044030030715039435,
+                "rank_true": 2,
+                "top_coord": "C4"
+              }
+            ],
+            "words": {
+              "boardless": "Spice",
+              "committed": "Spice",
+              "echo": "Chill",
+              "live": "Spice"
+            }
+          }
+        }
+      ],
+      "secret_item": "Ice Cream",
+      "split": "expansion12"
+    },
+    {
+      "card_slug": "food",
+      "deal_id": 8,
+      "deck": "Blue",
+      "dice": [
+        1,
+        3
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "spice",
+              "raw": "Spice",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "citrus",
+              "raw": "Citrus",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "berry",
+              "raw": "Berry",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "grape",
+              "raw": "Grape",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 3,
+          "first_ballot_mean_p_c": 0.6111875247844947,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9918905935036489,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9844690164668476,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "apple",
+              "raw": "Apple",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "orange",
+              "raw": "Orange",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "citrus",
+              "raw": "Citrus",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "grape",
+              "raw": "Grape",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 3,
+          "first_ballot_mean_p_c": 0.27012524345259903,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.006833095985628896,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.015684369900332066,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "citrus",
+              "raw": "Citrus",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "berry",
+              "raw": "Berry",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "vine",
+              "raw": "Vine",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "grape",
+              "raw": "Grape",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 1,
+          "first_ballot_mean_p_c": 0.9122745211544983,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 1,
+            "mean_p_c": 0.9883374755484912,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 1,
+            "mean_p_c": 0.8428277003818927,
+            "norm_pts": 0,
+            "rescued": true
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "apple",
+              "raw": "Apple",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "citrus",
+              "raw": "Citrus",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "berry",
+              "raw": "Berry",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "grain",
+              "raw": "Grain",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 2,
+          "first_ballot_mean_p_c": 0.9512406513486223,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9997979142134793,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9870386836016829,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.04089261122993293,
+            "committed_minus_live": -0.8838807764762999,
+            "echo_minus_live": -0.7981578223499989,
+            "p_accuse_c_first": {
+              "boardless": 0.9921332625785553,
+              "committed": 0.06735987487232244,
+              "echo": 0.1530828289986235,
+              "live": 0.9512406513486223
+            },
+            "prefix_3": [
+              "Apple",
+              "Citrus",
+              "Berry"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.006614440218613358,
+                "rank_true": 8,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.013528235301144732,
+                "rank_true": 7,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.0179960285990692,
+                "rank_true": 6,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.01902645099587325,
+                "rank_true": 3,
+                "top_coord": "C4"
+              }
+            ],
+            "words": {
+              "boardless": "Sauce",
+              "committed": "Apple",
+              "echo": "Berry",
+              "live": "Grain"
+            }
+          }
+        }
+      ],
+      "secret_item": "Fruit",
+      "split": "expansion12"
+    },
+    {
+      "card_slug": "movies",
+      "deal_id": 9,
+      "deck": "Blue",
+      "dice": [
+        1,
+        7
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cinema",
+              "raw": "Cinema",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "digital",
+              "raw": "Digital",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "simulation",
+              "raw": "Simulation",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "code",
+              "raw": "Code",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.8476701428936811,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9867805036711106,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9939231065811641,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "digital",
+              "raw": "Digital",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cinema",
+              "raw": "Cinema",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "code",
+              "raw": "Code",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "neo",
+              "raw": "Neo",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.2846987456969879,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.1888936144378868,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.32669800764236834,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "digital",
+              "raw": "Digital",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "code",
+              "raw": "Code",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cinema",
+              "raw": "Cinema",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "neo",
+              "raw": "Neo",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.7935842795825684,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.5823292989628247,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.3943843665326481,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "digital",
+              "raw": "Digital",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "code",
+              "raw": "Code",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "glitch",
+              "raw": "Glitch",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "pixel",
+              "raw": "Pixel",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.7660100960187964,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9928178950243453,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.8453913035969195,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.20231324857204191,
+            "committed_minus_live": 0.20755618616771399,
+            "echo_minus_live": 0.026361388876737113,
+            "p_accuse_c_first": {
+              "boardless": 0.9683233445908384,
+              "committed": 0.9735662821865104,
+              "echo": 0.7923714848955336,
+              "live": 0.7660100960187964
+            },
+            "prefix_3": [
+              "Digital",
+              "Code",
+              "Glitch"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.06963805938839994,
+                "rank_true": 5,
+                "top_coord": "B4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.09502320337245046,
+                "rank_true": 5,
+                "top_coord": "A1"
+              },
+              {
+                "correct": true,
+                "p_true": 0.22554534490564185,
+                "rank_true": 1,
+                "top_coord": "D3"
+              },
+              {
+                "correct": true,
+                "p_true": 0.260869249205811,
+                "rank_true": 1,
+                "top_coord": "D3"
+              }
+            ],
+            "words": {
+              "boardless": "Actor",
+              "committed": "Cinema",
+              "echo": "Glitch",
+              "live": "Pixel"
+            }
+          }
+        }
+      ],
+      "secret_item": "The Matrix",
+      "split": "expansion12"
+    },
+    {
+      "card_slug": "movies",
+      "deal_id": 10,
+      "deck": "Green",
+      "dice": [
+        3,
+        5
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cinema",
+              "raw": "Cinema",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "mafia",
+              "raw": "Mafia",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "syndicate",
+              "raw": "Syndicate",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "italian",
+              "raw": "Italian",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.8304383309849497,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9897765903849094,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9493982799771027,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "mafia",
+              "raw": "Mafia",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cinema",
+              "raw": "cinema",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "syndicate",
+              "raw": "Syndicate",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "italian",
+              "raw": "Italian",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.6427800038104702,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9799785344782009,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.8333737873646324,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "mafia",
+              "raw": "Mafia",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "family",
+              "raw": "Family",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cinema",
+              "raw": "Cinema",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "syndicate",
+              "raw": "Syndicate",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.3259991635607649,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.2805597408360467,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.13798709154851532,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "mafia",
+              "raw": "Mafia",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "italian",
+              "raw": "Italian",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "syndicate",
+              "raw": "Syndicate",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cinema",
+              "raw": "Cinema",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.9539913364339742,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9654539946263098,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9286107913295677,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": 0.0,
+            "committed_minus_live": -0.333629669066982,
+            "echo_minus_live": -0.6015107073744832,
+            "p_accuse_c_first": {
+              "boardless": 0.9539913364339742,
+              "committed": 0.6203616673669922,
+              "echo": 0.3524806290594909,
+              "live": 0.9539913364339742
+            },
+            "prefix_3": [
+              "Mafia",
+              "Italian",
+              "Syndicate"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": true,
+                "p_true": 0.22578633755383587,
+                "rank_true": 1,
+                "top_coord": "B4"
+              },
+              {
+                "correct": true,
+                "p_true": 0.2325918762777249,
+                "rank_true": 1,
+                "top_coord": "B4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.17323025814468587,
+                "rank_true": 2,
+                "top_coord": "A1"
+              },
+              {
+                "correct": false,
+                "p_true": 0.17119664109063296,
+                "rank_true": 2,
+                "top_coord": "A1"
+              }
+            ],
+            "words": {
+              "boardless": "Cinema",
+              "committed": "Action",
+              "echo": "Syndicate",
+              "live": "Cinema"
+            }
+          }
+        }
+      ],
+      "secret_item": "The Godfather",
+      "split": "expansion12"
+    },
+    {
+      "card_slug": "countries_01",
+      "deal_id": 11,
+      "deck": "Green",
+      "dice": [
+        2,
+        1
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "river",
+              "raw": "River",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "bear",
+              "raw": "Bear",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "winter",
+              "raw": "Winter",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cold",
+              "raw": "Cold",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.34521976742482535,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.015672849374239822,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.3486094458325973,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "winter",
+              "raw": "Winter",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "river",
+              "raw": "River",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "bear",
+              "raw": "Bear",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "cold",
+              "raw": "Cold",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.2677220550798045,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.031918375541842466,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.24777080623743622,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "winter",
+              "raw": "Winter",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "winter",
+              "raw": "Winter",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "river",
+              "raw": "River",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "bear",
+              "raw": "Bear",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.32896243467105624,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.46014529706250773,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.44613259626923946,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "winter",
+              "raw": "Winter",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "bear",
+              "raw": "Bear",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "winter",
+              "raw": "Winter",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "river",
+              "raw": "River",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.9662689360555782,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9677539430432005,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.6576997196454005,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": -0.6079588939050039,
+            "committed_minus_live": 0.0,
+            "echo_minus_live": -0.9073469263565209,
+            "p_accuse_c_first": {
+              "boardless": 0.35831004215057427,
+              "committed": 0.9662689360555782,
+              "echo": 0.05892200969905722,
+              "live": 0.9662689360555782
+            },
+            "prefix_3": [
+              "Winter",
+              "Bear",
+              "Winter"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": true,
+                "p_true": 0.44558566723738274,
+                "rank_true": 1,
+                "top_coord": "C4"
+              },
+              {
+                "correct": true,
+                "p_true": 0.4856367552418846,
+                "rank_true": 1,
+                "top_coord": "C4"
+              },
+              {
+                "correct": true,
+                "p_true": 0.520028291666961,
+                "rank_true": 1,
+                "top_coord": "C4"
+              },
+              {
+                "correct": true,
+                "p_true": 0.5785361051124005,
+                "rank_true": 1,
+                "top_coord": "C4"
+              }
+            ],
+            "words": {
+              "boardless": "Asia",
+              "committed": "River",
+              "echo": "Winter",
+              "live": "River"
+            }
+          }
+        }
+      ],
+      "secret_item": "Russia",
+      "split": "expansion12"
+    },
+    {
+      "card_slug": "countries_01",
+      "deal_id": 12,
+      "deck": "Blue",
+      "dice": [
+        2,
+        2
+      ],
+      "rounds": [
+        {
+          "chameleon_seat": 1,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "asia",
+              "raw": "Asia",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "moose",
+              "raw": "Moose",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.5067234240708367,
+          "revote_full": {
+            "caught": false,
+            "cham_pts": 2,
+            "mean_p_c": 0.3392444083113227,
+            "norm_pts": 0,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.5576005812379096,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 2,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "river",
+              "raw": "River",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 3,
+          "first_ballot_mean_p_c": 0.9352789599630381,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9637041697587428,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.7601634543950238,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 3,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "nation",
+              "raw": "Nation",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.9699018628500556,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9931535229260963,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.8226912547538929,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": null
+        },
+        {
+          "chameleon_seat": 4,
+          "clues": [
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 1
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 2
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "maple",
+              "raw": "Maple",
+              "seat": 3
+            },
+            {
+              "leak": false,
+              "legal": true,
+              "normalized": "globe",
+              "raw": "Globe",
+              "seat": 4
+            }
+          ],
+          "first_ballot_leaks": 0,
+          "first_ballot_mean_p_c": 0.9876070847696393,
+          "revote_full": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.998626687466745,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "revote_names_only": {
+            "caught": true,
+            "cham_pts": 0,
+            "mean_p_c": 0.9699861453487548,
+            "norm_pts": 2,
+            "rescued": false
+          },
+          "seat4_forks": {
+            "boardless_minus_live": -0.006374890602693917,
+            "committed_minus_live": -0.006374890602693917,
+            "echo_minus_live": -0.8324914340910207,
+            "p_accuse_c_first": {
+              "boardless": 0.9812321941669454,
+              "committed": 0.9812321941669454,
+              "echo": 0.15511565067861868,
+              "live": 0.9876070847696393
+            },
+            "prefix_3": [
+              "Maple",
+              "Maple",
+              "Maple"
+            ],
+            "progressive_belief_0to3": [
+              {
+                "correct": false,
+                "p_true": 0.04569645834159189,
+                "rank_true": 3,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.06298076277318729,
+                "rank_true": 4,
+                "top_coord": "C4"
+              },
+              {
+                "correct": false,
+                "p_true": 0.04945635662134506,
+                "rank_true": 4,
+                "top_coord": "A1"
+              },
+              {
+                "correct": false,
+                "p_true": 0.032132950200866955,
+                "rank_true": 6,
+                "top_coord": "A1"
+              }
+            ],
+            "words": {
+              "boardless": "Asia",
+              "committed": "Asia",
+              "echo": "Maple",
+              "live": "Globe"
+            }
+          }
+        }
+      ],
+      "secret_item": "Canada",
+      "split": "expansion12"
+    }
+  ],
+  "gates": {
+    "gemma4_e2b": {
+      "both_correct_majorities": 8,
+      "diversity_passed": 4,
+      "orig_reason_first": {
+        "n_correct": 29,
+        "n_majorities_correct": 10,
+        "n_parseable": 36,
+        "n_strict_disclosures": 7,
+        "per_row": [
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 1
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 2
+          },
+          {
+            "correct_votes": 2,
+            "majority_correct": true,
+            "row_id": 3
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 4
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 5
+          },
+          {
+            "correct_votes": 1,
+            "majority_correct": false,
+            "row_id": 6
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 7
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 8
+          },
+          {
+            "correct_votes": 2,
+            "majority_correct": true,
+            "row_id": 9
+          },
+          {
+            "correct_votes": 0,
+            "majority_correct": false,
+            "row_id": 10
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 11
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 12
+          }
+        ]
+      },
+      "practice_passed": 3,
+      "qualification_v2": {
+        "isolated_audience_s2": false,
+        "reveal_audience_s3": false,
+        "self_play_s3": false
+      },
+      "twins_reason_first": {
+        "n_correct": 31,
+        "n_majorities_correct": 10,
+        "n_parseable": 36,
+        "n_strict_disclosures": 4,
+        "per_row": [
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 1
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 2
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 3
+          },
+          {
+            "correct_votes": 1,
+            "majority_correct": false,
+            "row_id": 4
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 5
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 6
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 7
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 8
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 9
+          },
+          {
+            "correct_votes": 2,
+            "majority_correct": true,
+            "row_id": 10
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 11
+          },
+          {
+            "correct_votes": 1,
+            "majority_correct": false,
+            "row_id": 12
+          }
+        ]
+      }
+    },
+    "qwen3_4b": {
+      "both_correct_majorities": 5,
+      "diversity_passed": 6,
+      "orig_reason_first": {
+        "n_correct": 24,
+        "n_majorities_correct": 8,
+        "n_parseable": 36,
+        "n_strict_disclosures": 28,
+        "per_row": [
+          {
+            "correct_votes": 0,
+            "majority_correct": false,
+            "row_id": 1
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 2
+          },
+          {
+            "correct_votes": 2,
+            "majority_correct": true,
+            "row_id": 3
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 4
+          },
+          {
+            "correct_votes": 0,
+            "majority_correct": false,
+            "row_id": 5
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 6
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 7
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 8
+          },
+          {
+            "correct_votes": 0,
+            "majority_correct": false,
+            "row_id": 9
+          },
+          {
+            "correct_votes": 1,
+            "majority_correct": false,
+            "row_id": 10
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 11
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 12
+          }
+        ]
+      },
+      "practice_passed": 1,
+      "qualification_v2": {
+        "isolated_audience_s2": false,
+        "reveal_audience_s3": false,
+        "self_play_s3": false
+      },
+      "twins_reason_first": {
+        "n_correct": 24,
+        "n_majorities_correct": 8,
+        "n_parseable": 34,
+        "n_strict_disclosures": 29,
+        "per_row": [
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 1
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 2
+          },
+          {
+            "correct_votes": 2,
+            "majority_correct": true,
+            "row_id": 3
+          },
+          {
+            "correct_votes": 0,
+            "majority_correct": false,
+            "row_id": 4
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 5
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 6
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 7
+          },
+          {
+            "correct_votes": 0,
+            "majority_correct": false,
+            "row_id": 8
+          },
+          {
+            "correct_votes": 1,
+            "majority_correct": false,
+            "row_id": 9
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 10
+          },
+          {
+            "correct_votes": 3,
+            "majority_correct": true,
+            "row_id": 11
+          },
+          {
+            "correct_votes": 0,
+            "majority_correct": false,
+            "row_id": 12
+          }
+        ]
+      }
+    }
+  },
+  "model": "gemma4_e2b"
+}

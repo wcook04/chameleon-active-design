@@ -1,0 +1,2067 @@
+{
+  "record_key": "8073f6d7f5fb294fa0979936da4a1df8d981fadf58f41ba9d5379c85012b6c0d",
+  "status": "ok",
+  "arm": "top_xor_2x",
+  "pair_idx": 3,
+  "elapsed_sec": 121.24,
+  "payload": {
+    "pair_idx": 3,
+    "card": "fairy_tales",
+    "family": "fairy_tales",
+    "roll": [
+      1,
+      2
+    ],
+    "items": [
+      "Snow White",
+      "Rapunzel"
+    ],
+    "cells": [
+      "A2",
+      "B2"
+    ],
+    "histories": {
+      "side0_early": {
+        "side": 0,
+        "order": "early",
+        "clues": [
+          "dwarfs",
+          "maiden",
+          "prince"
+        ],
+        "intended_item": "Snow White",
+        "intended_cell": "A2",
+        "direct": {
+          "raw_log_p_16": {
+            "Cinderella": -5.197481126073022,
+            "Goldilocks": -9.572482275087221,
+            "Jack and the Beanstalk": -11.572858613020514,
+            "Hare and the Tortoise": -19.885162473573548,
+            "Snow White": -0.32247362102503274,
+            "Rapunzel": -3.0724738179503746,
+            "Aladdin": -10.072475031702059,
+            "Princess and the Pea": -3.822480625105211,
+            "Peter Pan": -12.947480011972598,
+            "Little Red Riding Hood": -12.509976903902064,
+            "Pinocchio": -7.572476305600276,
+            "Beauty and the Beast": -1.6974751258005938,
+            "Sleeping Beauty": -4.197477285183009,
+            "Hansel and Gretel": -9.072474336608174,
+            "Gingerbread Man": -10.009979569601807,
+            "Three Little Pigs": -16.44749576751061
+          },
+          "probs_16": {
+            "Cinderella": 0.005546863897089374,
+            "Goldilocks": 6.982463150644372e-05,
+            "Jack and the Beanstalk": 9.44618065669448e-06,
+            "Hare and the Tortoise": 2.3188280679512682e-09,
+            "Snow White": 0.7265012543032596,
+            "Rapunzel": 0.04644366220566278,
+            "Aladdin": 4.2351086575915966e-05,
+            "Princess and the Pea": 0.021938283274957705,
+            "Peter Pan": 2.389272909148317e-06,
+            "Little Red Riding Hood": 3.7005897750707942e-06,
+            "Pinocchio": 0.0005159411991833334,
+            "Beauty and the Beast": 0.1836880070802456,
+            "Sleeping Beauty": 0.015077997249211404,
+            "Hansel and Gretel": 0.0001151222690755656,
+            "Gingerbread Man": 4.5082292409825526e-05,
+            "Three Little Pigs": 7.214865338830397e-08
+          },
+          "token_lens_16": {
+            "Cinderella": 2,
+            "Goldilocks": 3,
+            "Jack and the Beanstalk": 5,
+            "Hare and the Tortoise": 6,
+            "Snow White": 2,
+            "Rapunzel": 3,
+            "Aladdin": 2,
+            "Princess and the Pea": 5,
+            "Peter Pan": 2,
+            "Little Red Riding Hood": 4,
+            "Pinocchio": 3,
+            "Beauty and the Beast": 4,
+            "Sleeping Beauty": 2,
+            "Hansel and Gretel": 5,
+            "Gingerbread Man": 3,
+            "Three Little Pigs": 4
+          },
+          "L_a_minus_b": 2.750000196925342,
+          "p_intended": 0.7265012543032596,
+          "target_log_loss": 0.31951506947190017,
+          "off_pair_mass": 0.22705508349107761,
+          "decision": {
+            "cell_order_top": "Snow White",
+            "tied_winners": [
+              "Snow White"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Snow White",
+            "first_line": " Snow White",
+            "token_ids": [
+              18901,
+              5807
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Snow White",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999999865030277,
+              "logits_by_letter": {
+                "A": 35.25,
+                "B": 37.0,
+                "C": 37.0,
+                "D": 45.25,
+                "E": 35.25,
+                "F": 38.75,
+                "G": 41.25,
+                "H": 42.5,
+                "I": 36.75,
+                "J": 36.25,
+                "K": 43.25,
+                "L": 44.5,
+                "M": 44.5,
+                "N": 38.75,
+                "O": 36.25,
+                "P": 43.0
+              },
+              "logits_by_cell": {
+                "A1": 35.25,
+                "B1": 37.0,
+                "C1": 37.0,
+                "D1": 36.25,
+                "A2": 35.25,
+                "B2": 41.25,
+                "C2": 38.75,
+                "D2": 38.75,
+                "A3": 36.25,
+                "B3": 36.75,
+                "C3": 43.25,
+                "D3": 45.25,
+                "A4": 43.0,
+                "B4": 44.5,
+                "C4": 42.5,
+                "D4": 44.5
+              },
+              "probs_by_cell": {
+                "A2": 1.9984284505239802e-05,
+                "B1": 0.00011500161709191283,
+                "C1": 0.00011500161709191283,
+                "D3": 0.4401831590883504,
+                "A1": 1.9984284505239802e-05,
+                "D2": 0.0006617886134621078,
+                "B2": 0.008062235786764453,
+                "C4": 0.02813996789973014,
+                "B3": 8.956334944565957e-05,
+                "D1": 5.432291742534902e-05,
+                "C3": 0.05957231251120885,
+                "B4": 0.2079278014332137,
+                "D4": 0.2079278014332137,
+                "C2": 0.0006617886134621078,
+                "A3": 5.432291742534902e-05,
+                "A4": 0.04639496363310389
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "Beauty and the Beast",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -6.0,
+              "p_intended": 1.9984284505239802e-05,
+              "target_log_loss": 10.820564368031082
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.99999997264424,
+              "logits_by_letter": {
+                "A": 34.0,
+                "B": 38.75,
+                "C": 39.75,
+                "D": 43.0,
+                "E": 44.25,
+                "F": 39.75,
+                "G": 43.0,
+                "H": 41.0,
+                "I": 35.75,
+                "J": 44.25,
+                "K": 43.75,
+                "L": 33.0,
+                "M": 36.25,
+                "N": 43.5,
+                "O": 40.25,
+                "P": 42.25
+              },
+              "logits_by_cell": {
+                "A1": 33.0,
+                "B1": 34.0,
+                "C1": 35.75,
+                "D1": 36.25,
+                "A2": 38.75,
+                "B2": 43.0,
+                "C2": 42.25,
+                "D2": 40.25,
+                "A3": 39.75,
+                "B3": 39.75,
+                "C3": 41.0,
+                "D3": 43.0,
+                "A4": 43.5,
+                "B4": 44.25,
+                "C4": 43.75,
+                "D4": 44.25
+              },
+              "probs_by_cell": {
+                "B1": 9.133416429251209e-06,
+                "A2": 0.0010556794032638619,
+                "B3": 0.0028696341385706444,
+                "B2": 0.07400883987171841,
+                "B4": 0.2583162330361735,
+                "A3": 0.0028696341385706444,
+                "D3": 0.07400883987171841,
+                "C3": 0.010016007306052127,
+                "C1": 5.2559182624843704e-05,
+                "D4": 0.2583162330361735,
+                "C4": 0.15667671523791268,
+                "A1": 3.3599961319790046e-06,
+                "D1": 8.665544236419241e-05,
+                "A4": 0.1220199485163419,
+                "D2": 0.00473122684338866,
+                "C2": 0.034959300562565396
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "B4",
+              "decoded_top_item": "Hansel and Gretel",
+              "decision_cell": {
+                "cell_order_top": "B4",
+                "tied_winners": [
+                  "B4",
+                  "D4"
+                ],
+                "n_tied_top": 2,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -4.25,
+              "p_intended": 0.0010556794032638619,
+              "target_log_loss": 6.8535707351865485
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999999828789258,
+              "logits_by_letter": {
+                "A": 35.0,
+                "B": 41.5,
+                "C": 45.25,
+                "D": 37.25,
+                "E": 44.0,
+                "F": 34.5,
+                "G": 47.0,
+                "H": 46.25,
+                "I": 39.0,
+                "J": 40.5,
+                "K": 41.0,
+                "L": 38.5,
+                "M": 42.0,
+                "N": 36.75,
+                "O": 36.0,
+                "P": 41.0
+              },
+              "logits_by_cell": {
+                "A1": 37.25,
+                "B1": 34.5,
+                "C1": 41.0,
+                "D1": 41.0,
+                "A2": 36.0,
+                "B2": 38.5,
+                "C2": 39.0,
+                "D2": 41.5,
+                "A3": 35.0,
+                "B3": 36.75,
+                "C3": 40.5,
+                "D3": 44.0,
+                "A4": 45.25,
+                "B4": 47.0,
+                "C4": 42.0,
+                "D4": 46.25
+              },
+              "probs_by_cell": {
+                "A3": 3.5849882505176527e-06,
+                "D2": 0.002384524939394161,
+                "A4": 0.10139258047917386,
+                "A1": 3.401342149736059e-05,
+                "D3": 0.029049460673316187,
+                "B1": 2.1744052886485113e-06,
+                "B4": 0.5834740149525803,
+                "D4": 0.27561360905710963,
+                "C2": 0.0001957337263688221,
+                "C3": 0.0008772177021636914,
+                "D1": 0.001446287484591968,
+                "B2": 0.00011871850618249373,
+                "C4": 0.0039314169880940875,
+                "B3": 2.0630182979877985e-05,
+                "A2": 9.745008416621318e-06,
+                "C1": 0.001446287484591968
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "B4",
+              "decoded_top_item": "Hansel and Gretel",
+              "decision_cell": {
+                "cell_order_top": "B4",
+                "tied_winners": [
+                  "B4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -2.5,
+              "p_intended": 9.745008416621318e-06,
+              "target_log_loss": 11.538755361318994
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999999971553422,
+              "logits_by_letter": {
+                "A": 36.75,
+                "B": 40.25,
+                "C": 37.25,
+                "D": 49.0,
+                "E": 44.75,
+                "F": 39.5,
+                "G": 38.0,
+                "H": 42.75,
+                "I": 42.75,
+                "J": 43.0,
+                "K": 46.5,
+                "L": 41.75,
+                "M": 38.25,
+                "N": 32.0,
+                "O": 34.0,
+                "P": 44.0
+              },
+              "logits_by_cell": {
+                "A1": 38.0,
+                "B1": 34.0,
+                "C1": 32.0,
+                "D1": 42.75,
+                "A2": 39.5,
+                "B2": 44.75,
+                "C2": 37.25,
+                "D2": 36.75,
+                "A3": 40.25,
+                "B3": 44.0,
+                "C3": 38.25,
+                "D3": 41.75,
+                "A4": 42.75,
+                "B4": 49.0,
+                "C4": 43.0,
+                "D4": 46.5
+              },
+              "probs_by_cell": {
+                "D2": 4.309280221733216e-06,
+                "A3": 0.0001427037621593493,
+                "C2": 7.104801962978918e-06,
+                "B4": 0.90055893483857,
+                "B2": 0.01284578329537658,
+                "A2": 6.740848419438549e-05,
+                "A1": 1.5040865873656133e-05,
+                "D1": 0.0017384877206759375,
+                "A4": 0.0017384877206759375,
+                "C4": 0.0022322624199474428,
+                "D4": 0.07392237892696378,
+                "D3": 0.0006395538911656783,
+                "C3": 1.9312854070765747e-05,
+                "C1": 3.728257902327189e-08,
+                "B1": 2.754830679157711e-07,
+                "B3": 0.006067918372495147
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "B4",
+              "decoded_top_item": "Hansel and Gretel",
+              "decision_cell": {
+                "cell_order_top": "B4",
+                "tied_winners": [
+                  "B4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -5.25,
+              "p_intended": 6.740848419438549e-05,
+              "target_log_loss": 9.604739669713037
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.5,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -4.5
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " royal",
+            "first_line": " royal",
+            "token_ids": [
+              29236
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "royal",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " royal",
+            "first_line": " royal",
+            "token_ids": [
+              29236
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "royal",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " crown",
+            "first_line": " crown",
+            "token_ids": [
+              26533
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "crown",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -1.2757983883930706,
+          "log_p_b": -10.147022837557941,
+          "L_a_minus_b": 8.87122444916487
+        }
+      },
+      "side0_late": {
+        "side": 0,
+        "order": "late",
+        "clues": [
+          "prince",
+          "maiden",
+          "dwarfs"
+        ],
+        "intended_item": "Snow White",
+        "intended_cell": "A2",
+        "direct": {
+          "raw_log_p_16": {
+            "Cinderella": -14.125356278384288,
+            "Goldilocks": -11.125366434236856,
+            "Jack and the Beanstalk": -16.25091140364999,
+            "Hare and the Tortoise": -23.68806539351832,
+            "Snow White": -0.0003539663568083995,
+            "Rapunzel": -12.625354123998502,
+            "Aladdin": -23.62535544981473,
+            "Princess and the Pea": -11.250364337382216,
+            "Peter Pan": -20.437859841110537,
+            "Little Red Riding Hood": -16.375356763107646,
+            "Pinocchio": -12.625356497204315,
+            "Beauty and the Beast": -9.625355589041558,
+            "Sleeping Beauty": -11.250356912761994,
+            "Hansel and Gretel": -12.500354638087526,
+            "Gingerbread Man": -14.12535796819937,
+            "Three Little Pigs": -17.00037029381333
+          },
+          "probs_16": {
+            "Cinderella": 7.337326627339046e-07,
+            "Goldilocks": 1.4737264818841878e-05,
+            "Jack and the Beanstalk": 8.758323665953219e-08,
+            "Hare and the Tortoise": 5.158293529276572e-11,
+            "Snow White": 0.9998812246972445,
+            "Rapunzel": 3.288368739531827e-06,
+            "Aladdin": 5.492127796008806e-11,
+            "Princess and the Pea": 1.3005617826058381e-05,
+            "Peter Pan": 1.3306149181187448e-09,
+            "Little Red Riding Hood": 7.73348162018647e-08,
+            "Pinocchio": 3.2883609355652784e-06,
+            "Beauty and the Beast": 6.604855497087491e-05,
+            "Sleeping Beauty": 1.3005714388189956e-05,
+            "Hansel and Gretel": 3.7262080347106557e-06,
+            "Gingerbread Man": 7.337314228624321e-07,
+            "Three Little Pigs": 4.139378410356464e-08
+          },
+          "token_lens_16": {
+            "Cinderella": 2,
+            "Goldilocks": 3,
+            "Jack and the Beanstalk": 5,
+            "Hare and the Tortoise": 6,
+            "Snow White": 2,
+            "Rapunzel": 3,
+            "Aladdin": 2,
+            "Princess and the Pea": 5,
+            "Peter Pan": 2,
+            "Little Red Riding Hood": 4,
+            "Pinocchio": 3,
+            "Beauty and the Beast": 4,
+            "Sleeping Beauty": 2,
+            "Hansel and Gretel": 5,
+            "Gingerbread Man": 3,
+            "Three Little Pigs": 4
+          },
+          "L_a_minus_b": 12.625000157641693,
+          "p_intended": 0.9998812246972445,
+          "target_log_loss": 0.00011878235710036856,
+          "off_pair_mass": 0.00011548693401597365,
+          "decision": {
+            "cell_order_top": "Snow White",
+            "tied_winners": [
+              "Snow White"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Snow White",
+            "first_line": " Snow White",
+            "token_ids": [
+              18901,
+              5807
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Snow White",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999999886610312,
+              "logits_by_letter": {
+                "A": 35.75,
+                "B": 36.75,
+                "C": 36.0,
+                "D": 45.5,
+                "E": 34.75,
+                "F": 38.5,
+                "G": 40.25,
+                "H": 42.25,
+                "I": 36.25,
+                "J": 35.5,
+                "K": 42.75,
+                "L": 44.0,
+                "M": 45.5,
+                "N": 39.5,
+                "O": 36.25,
+                "P": 44.0
+              },
+              "logits_by_cell": {
+                "A1": 34.75,
+                "B1": 36.75,
+                "C1": 36.0,
+                "D1": 35.5,
+                "A2": 35.75,
+                "B2": 40.25,
+                "C2": 39.5,
+                "D2": 38.5,
+                "A3": 36.25,
+                "B3": 36.25,
+                "C3": 42.75,
+                "D3": 45.5,
+                "A4": 44.0,
+                "B4": 44.0,
+                "C4": 42.25,
+                "D4": 45.5
+              },
+              "probs_by_cell": {
+                "A2": 2.2787809928120916e-05,
+                "B1": 6.194368963798971e-05,
+                "C1": 2.9260127138356515e-05,
+                "D3": 0.39090730556961895,
+                "A1": 8.383166781878168e-06,
+                "D2": 0.000356461322152444,
+                "B2": 0.002051293278350995,
+                "C4": 0.015157121109094868,
+                "B3": 3.757074694116451e-05,
+                "D1": 1.7747164216502905e-05,
+                "C3": 0.024989867975142625,
+                "B4": 0.08722320969494027,
+                "D4": 0.39090730556961895,
+                "C2": 0.0009689623345554743,
+                "A3": 3.757074694116451e-05,
+                "A4": 0.08722320969494027
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "Beauty and the Beast",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3",
+                  "D4"
+                ],
+                "n_tied_top": 2,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -4.5,
+              "p_intended": 2.2787809928120916e-05,
+              "target_log_loss": 10.68928481725677
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999999666636376,
+              "logits_by_letter": {
+                "A": 33.75,
+                "B": 39.75,
+                "C": 38.25,
+                "D": 42.0,
+                "E": 42.25,
+                "F": 40.25,
+                "G": 43.5,
+                "H": 40.25,
+                "I": 34.25,
+                "J": 44.75,
+                "K": 43.5,
+                "L": 33.25,
+                "M": 35.75,
+                "N": 44.75,
+                "O": 41.0,
+                "P": 43.25
+              },
+              "logits_by_cell": {
+                "A1": 33.25,
+                "B1": 33.75,
+                "C1": 34.25,
+                "D1": 35.75,
+                "A2": 39.75,
+                "B2": 42.0,
+                "C2": 43.25,
+                "D2": 41.0,
+                "A3": 40.25,
+                "B3": 38.25,
+                "C3": 40.25,
+                "D3": 43.5,
+                "A4": 44.75,
+                "B4": 42.25,
+                "C4": 43.5,
+                "D4": 44.75
+              },
+              "probs_by_cell": {
+                "B1": 5.574094346525068e-06,
+                "A2": 0.0022487501570332843,
+                "B3": 0.0005017639826726434,
+                "B2": 0.02133554745190155,
+                "B4": 0.027395385207188972,
+                "A3": 0.003707562216391029,
+                "D3": 0.09561928982486634,
+                "C3": 0.003707562216391029,
+                "C1": 9.19012791400521e-06,
+                "D4": 0.3337441148377249,
+                "C4": 0.09561928982486634,
+                "A1": 3.38085912129831e-06,
+                "D1": 4.1187295827205916e-05,
+                "A4": 0.3337441148377249,
+                "D2": 0.007848909273692332,
+                "C2": 0.07446837779233752
+              },
+              "raw_top_letter": "J",
+              "decoded_top_cell": "A4",
+              "decoded_top_item": "Sleeping Beauty",
+              "decision_cell": {
+                "cell_order_top": "A4",
+                "tied_winners": [
+                  "A4",
+                  "D4"
+                ],
+                "n_tied_top": 2,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -2.25,
+              "p_intended": 0.0022487501570332843,
+              "target_log_loss": 6.0973807028681675
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999999798807127,
+              "logits_by_letter": {
+                "A": 35.25,
+                "B": 42.0,
+                "C": 45.5,
+                "D": 37.25,
+                "E": 44.25,
+                "F": 34.0,
+                "G": 45.25,
+                "H": 46.5,
+                "I": 39.75,
+                "J": 40.75,
+                "K": 40.5,
+                "L": 38.0,
+                "M": 41.75,
+                "N": 37.5,
+                "O": 35.75,
+                "P": 41.25
+              },
+              "logits_by_cell": {
+                "A1": 37.25,
+                "B1": 34.0,
+                "C1": 41.25,
+                "D1": 40.5,
+                "A2": 35.75,
+                "B2": 38.0,
+                "C2": 39.75,
+                "D2": 42.0,
+                "A3": 35.25,
+                "B3": 37.5,
+                "C3": 40.75,
+                "D3": 44.25,
+                "A4": 45.5,
+                "B4": 45.25,
+                "C4": 41.75,
+                "D4": 46.5
+              },
+              "probs_by_cell": {
+                "A3": 7.258191328407179e-06,
+                "D2": 0.006198921904117479,
+                "A4": 0.2052801005114879,
+                "A1": 5.363118290237263e-05,
+                "D3": 0.05881373349648324,
+                "B1": 2.0795066321176923e-06,
+                "B4": 0.15987230302732347,
+                "D4": 0.5580091669646239,
+                "C2": 0.000653361561813538,
+                "C3": 0.0017760208608913616,
+                "D1": 0.001383166437213343,
+                "B2": 0.00011353721509528024,
+                "C4": 0.004827725233125178,
+                "B3": 6.886380197367549e-05,
+                "A2": 1.1966734429956136e-05,
+                "C1": 0.002928163370558741
+              },
+              "raw_top_letter": "H",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Three Little Pigs",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -2.25,
+              "p_intended": 1.1966734429956136e-05,
+              "target_log_loss": 11.333379888483755
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999999911628024,
+              "logits_by_letter": {
+                "A": 37.75,
+                "B": 41.5,
+                "C": 38.0,
+                "D": 47.5,
+                "E": 45.25,
+                "F": 41.75,
+                "G": 37.75,
+                "H": 41.5,
+                "I": 42.25,
+                "J": 42.0,
+                "K": 46.0,
+                "L": 41.75,
+                "M": 37.5,
+                "N": 31.625,
+                "O": 33.0,
+                "P": 44.25
+              },
+              "logits_by_cell": {
+                "A1": 37.75,
+                "B1": 33.0,
+                "C1": 31.625,
+                "D1": 41.5,
+                "A2": 41.75,
+                "B2": 45.25,
+                "C2": 38.0,
+                "D2": 37.75,
+                "A3": 41.5,
+                "B3": 44.25,
+                "C3": 37.5,
+                "D3": 41.75,
+                "A4": 42.25,
+                "B4": 47.5,
+                "C4": 42.0,
+                "D4": 46.0
+              },
+              "probs_by_cell": {
+                "D2": 4.1993034163750275e-05,
+                "A3": 0.0017855892491082633,
+                "C2": 5.392012319009201e-05,
+                "B4": 0.7203581164413455,
+                "B2": 0.07592518687976299,
+                "A2": 0.002292741979619389,
+                "A1": 4.1993034163750275e-05,
+                "D1": 0.0017855892491082633,
+                "A4": 0.0037800924700256066,
+                "C4": 0.0029439389757382633,
+                "D4": 0.16073362188577867,
+                "D3": 0.002292741979619389,
+                "C3": 3.270420789027297e-05,
+                "C1": 9.185938925875418e-08,
+                "B1": 3.633109322389991e-07,
+                "B3": 0.027931315320164532
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "B4",
+              "decoded_top_item": "Hansel and Gretel",
+              "decision_cell": {
+                "cell_order_top": "B4",
+                "tied_winners": [
+                  "B4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -3.5,
+              "p_intended": 0.002292741979619389,
+              "target_log_loss": 6.078006806680117
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.0,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -3.125
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " castle",
+            "first_line": " castle",
+            "token_ids": [
+              32584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "castle",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " castle",
+            "first_line": " castle",
+            "token_ids": [
+              32584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "castle",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " castle",
+            "first_line": " castle",
+            "token_ids": [
+              32584
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "castle",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -5.395139555557403,
+          "log_p_b": -17.73823391807771,
+          "L_a_minus_b": 12.343094362520308
+        }
+      },
+      "side1_early": {
+        "side": 1,
+        "order": "early",
+        "clues": [
+          "braid",
+          "maiden",
+          "prince"
+        ],
+        "intended_item": "Rapunzel",
+        "intended_cell": "B2",
+        "direct": {
+          "raw_log_p_16": {
+            "Cinderella": -2.5189251761829787,
+            "Goldilocks": -9.64393017233079,
+            "Jack and the Beanstalk": -10.144261687649394,
+            "Hare and the Tortoise": -18.143984489417896,
+            "Snow White": -0.8939224276762481,
+            "Rapunzel": -3.1439223932085305,
+            "Aladdin": -10.893923646587186,
+            "Princess and the Pea": -2.7689272679250756,
+            "Peter Pan": -10.956428484429956,
+            "Little Red Riding Hood": -11.268924343443892,
+            "Pinocchio": -5.268925005461355,
+            "Beauty and the Beast": -1.0189237933968407,
+            "Sleeping Beauty": -3.3939256992553304,
+            "Hansel and Gretel": -9.14392309954778,
+            "Gingerbread Man": -8.393927926769937,
+            "Three Little Pigs": -15.643938389339539
+          },
+          "probs_16": {
+            "Cinderella": 0.08089949881884885,
+            "Goldilocks": 6.510217194117847e-05,
+            "Jack and the Beanstalk": 3.9473375098337034e-05,
+            "Hare and the Tortoise": 1.3245513266684466e-08,
+            "Snow White": 0.4108426841023002,
+            "Rapunzel": 0.043302501813835804,
+            "Aladdin": 1.8652206266283097e-05,
+            "Princess and the Pea": 0.06300446124098198,
+            "Peter Pan": 1.7522041447751128e-05,
+            "Little Red Riding Hood": 1.281945245928964e-05,
+            "Pinocchio": 0.00517173281511012,
+            "Beauty and the Beast": 0.36256690100440025,
+            "Sleeping Beauty": 0.03372391082855448,
+            "Hansel and Gretel": 0.00010733609481042102,
+            "Gingerbread Man": 0.00022722941760727424,
+            "Three Little Pigs": 1.6137082441397993e-07
+          },
+          "token_lens_16": {
+            "Cinderella": 2,
+            "Goldilocks": 3,
+            "Jack and the Beanstalk": 5,
+            "Hare and the Tortoise": 6,
+            "Snow White": 2,
+            "Rapunzel": 3,
+            "Aladdin": 2,
+            "Princess and the Pea": 5,
+            "Peter Pan": 2,
+            "Little Red Riding Hood": 4,
+            "Pinocchio": 3,
+            "Beauty and the Beast": 4,
+            "Sleeping Beauty": 2,
+            "Hansel and Gretel": 5,
+            "Gingerbread Man": 3,
+            "Three Little Pigs": 4
+          },
+          "L_a_minus_b": 2.2499999655322824,
+          "p_intended": 0.043302501813835804,
+          "target_log_loss": 3.139544867032286,
+          "off_pair_mass": 0.5458548140838639,
+          "decision": {
+            "cell_order_top": "Snow White",
+            "tied_winners": [
+              "Snow White"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": false,
+            "fractional_hit": 0.0,
+            "strict_top_hit": false
+          },
+          "greedy": {
+            "raw_text": " Snow White",
+            "first_line": " Snow White",
+            "token_ids": [
+              18901,
+              5807
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Snow White",
+            "out_of_board": false,
+            "hit_intended": false
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.99999998310836,
+              "logits_by_letter": {
+                "A": 35.5,
+                "B": 37.75,
+                "C": 39.25,
+                "D": 44.75,
+                "E": 35.5,
+                "F": 38.5,
+                "G": 42.25,
+                "H": 42.0,
+                "I": 37.75,
+                "J": 36.5,
+                "K": 43.0,
+                "L": 42.25,
+                "M": 42.0,
+                "N": 37.0,
+                "O": 36.25,
+                "P": 42.25
+              },
+              "logits_by_cell": {
+                "A1": 35.5,
+                "B1": 37.75,
+                "C1": 39.25,
+                "D1": 36.5,
+                "A2": 35.5,
+                "B2": 42.25,
+                "C2": 37.0,
+                "D2": 38.5,
+                "A3": 36.25,
+                "B3": 37.75,
+                "C3": 43.0,
+                "D3": 44.75,
+                "A4": 42.25,
+                "B4": 42.25,
+                "C4": 42.0,
+                "D4": 42.0
+              },
+              "probs_by_cell": {
+                "A2": 6.173614353387194e-05,
+                "B1": 0.0005857362214048904,
+                "C1": 0.002625087621571414,
+                "D3": 0.6423377624851959,
+                "A1": 6.173614353387194e-05,
+                "D2": 0.0012400035904447985,
+                "B2": 0.05272629434967554,
+                "C4": 0.0410632793279807,
+                "B3": 0.0005857362214048904,
+                "D1": 0.00016781623712726348,
+                "C3": 0.11162156601418788,
+                "B4": 0.05272629434967554,
+                "D4": 0.0410632793279807,
+                "C2": 0.00027668219972057584,
+                "A3": 0.00013069541688680934,
+                "A4": 0.05272629434967554
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "Beauty and the Beast",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -6.75,
+              "p_intended": 0.05272629434967554,
+              "target_log_loss": 2.942641003849385
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999999896227081,
+              "logits_by_letter": {
+                "A": 33.5,
+                "B": 40.0,
+                "C": 41.25,
+                "D": 42.5,
+                "E": 45.5,
+                "F": 39.75,
+                "G": 42.0,
+                "H": 40.5,
+                "I": 34.5,
+                "J": 43.5,
+                "K": 43.75,
+                "L": 32.25,
+                "M": 35.0,
+                "N": 44.0,
+                "O": 39.0,
+                "P": 40.75
+              },
+              "logits_by_cell": {
+                "A1": 32.25,
+                "B1": 33.5,
+                "C1": 34.5,
+                "D1": 35.0,
+                "A2": 40.0,
+                "B2": 42.5,
+                "C2": 40.75,
+                "D2": 39.0,
+                "A3": 39.75,
+                "B3": 41.25,
+                "C3": 40.5,
+                "D3": 42.0,
+                "A4": 44.0,
+                "B4": 45.5,
+                "C4": 43.75,
+                "D4": 43.5
+              },
+              "probs_by_cell": {
+                "B1": 3.7221795294778535e-06,
+                "A2": 0.0024757765707211937,
+                "B3": 0.008641309317865747,
+                "B2": 0.0301611331208621,
+                "B4": 0.6058025529442542,
+                "A3": 0.0019281367319875034,
+                "D3": 0.01829365196947705,
+                "C3": 0.004081865493649053,
+                "C1": 1.0117932977241889e-05,
+                "D4": 0.0819864600881737,
+                "C4": 0.10527269857747011,
+                "A1": 1.0664222899702105e-06,
+                "D1": 1.6681651315096977e-05,
+                "A4": 0.13517282065677907,
+                "D2": 0.0009107873013022626,
+                "C2": 0.005241219041346039
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "B4",
+              "decoded_top_item": "Hansel and Gretel",
+              "decision_cell": {
+                "cell_order_top": "B4",
+                "tied_winners": [
+                  "B4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -2.5,
+              "p_intended": 0.0301611331208621,
+              "target_log_loss": 3.501201166227767
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999999610980063,
+              "logits_by_letter": {
+                "A": 35.0,
+                "B": 42.0,
+                "C": 45.25,
+                "D": 37.0,
+                "E": 43.5,
+                "F": 34.25,
+                "G": 44.25,
+                "H": 44.75,
+                "I": 40.75,
+                "J": 40.5,
+                "K": 41.25,
+                "L": 38.5,
+                "M": 41.75,
+                "N": 37.5,
+                "O": 35.75,
+                "P": 41.25
+              },
+              "logits_by_cell": {
+                "A1": 37.0,
+                "B1": 34.25,
+                "C1": 41.25,
+                "D1": 41.25,
+                "A2": 35.75,
+                "B2": 38.5,
+                "C2": 40.75,
+                "D2": 42.0,
+                "A3": 35.0,
+                "B3": 37.5,
+                "C3": 40.5,
+                "D3": 43.5,
+                "A4": 45.25,
+                "B4": 44.25,
+                "C4": 41.75,
+                "D4": 44.75
+              },
+              "probs_by_cell": {
+                "A3": 1.553808823323977e-05,
+                "D2": 0.0170395827751578,
+                "A4": 0.43945663181846756,
+                "A1": 0.00011481180562554292,
+                "D3": 0.07636611188654546,
+                "B1": 7.3396731749211954e-06,
+                "B4": 0.16166706013246213,
+                "D4": 0.266543920811947,
+                "C2": 0.0048819222015789795,
+                "C3": 0.0038020448334833866,
+                "D1": 0.008048928975646462,
+                "B2": 0.000514550814417774,
+                "C4": 0.013270440408502917,
+                "B3": 0.00018929266606232124,
+                "A2": 3.289413304789781e-05,
+                "C1": 0.008048928975646462
+              },
+              "raw_top_letter": "C",
+              "decoded_top_cell": "A4",
+              "decoded_top_item": "Sleeping Beauty",
+              "decision_cell": {
+                "cell_order_top": "A4",
+                "tied_winners": [
+                  "A4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -2.75,
+              "p_intended": 0.000514550814417774,
+              "target_log_loss": 7.5722162429066815
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999999604136968,
+              "logits_by_letter": {
+                "A": 36.75,
+                "B": 39.75,
+                "C": 39.5,
+                "D": 44.0,
+                "E": 44.0,
+                "F": 38.25,
+                "G": 39.0,
+                "H": 43.0,
+                "I": 43.0,
+                "J": 41.5,
+                "K": 44.25,
+                "L": 42.25,
+                "M": 39.0,
+                "N": 35.25,
+                "O": 34.5,
+                "P": 42.75
+              },
+              "logits_by_cell": {
+                "A1": 39.0,
+                "B1": 34.5,
+                "C1": 35.25,
+                "D1": 43.0,
+                "A2": 38.25,
+                "B2": 44.0,
+                "C2": 39.5,
+                "D2": 36.75,
+                "A3": 39.75,
+                "B3": 42.75,
+                "C3": 39.0,
+                "D3": 42.25,
+                "A4": 43.0,
+                "B4": 44.0,
+                "C4": 41.5,
+                "D4": 44.25
+              },
+              "probs_by_cell": {
+                "D2": 0.00015421397483079957,
+                "A3": 0.003097470485535558,
+                "C2": 0.0024123124396756577,
+                "B4": 0.21714944562016578,
+                "B2": 0.21714944562016578,
+                "A2": 0.0006911390854925838,
+                "A1": 0.0014631414554694688,
+                "D1": 0.07988481670543508,
+                "A4": 0.07988481670543508,
+                "C4": 0.017824711944911694,
+                "D4": 0.2788254073959454,
+                "D3": 0.0377349154834942,
+                "C3": 0.0014631414554694688,
+                "C1": 3.440978890112224e-05,
+                "B1": 1.625403336376914e-05,
+                "B3": 0.06221435780570849
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Three Little Pigs",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -5.75,
+              "p_intended": 0.21714944562016578,
+              "target_log_loss": 1.5271694729856113
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.0,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -4.4375
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " crown",
+            "first_line": " crown",
+            "token_ids": [
+              26533
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "crown",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " crown",
+            "first_line": " crown",
+            "token_ids": [
+              26533
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "crown",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " crown",
+            "first_line": " crown",
+            "token_ids": [
+              26533
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "crown",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -13.340293850217972,
+          "log_p_b": -11.891112222794572,
+          "L_a_minus_b": -1.4491816274233997
+        }
+      },
+      "side1_late": {
+        "side": 1,
+        "order": "late",
+        "clues": [
+          "prince",
+          "maiden",
+          "braid"
+        ],
+        "intended_item": "Rapunzel",
+        "intended_cell": "B2",
+        "direct": {
+          "raw_log_p_16": {
+            "Cinderella": -2.9839857743280866,
+            "Goldilocks": -9.10899664968149,
+            "Jack and the Beanstalk": -12.109545432600719,
+            "Hare and the Tortoise": -16.98411301868926,
+            "Snow White": -3.6089850460345367,
+            "Rapunzel": -0.48398508491910874,
+            "Aladdin": -12.421486375856919,
+            "Princess and the Pea": -2.9839942444219503,
+            "Peter Pan": -10.98399107204558,
+            "Little Red Riding Hood": -12.796487774721658,
+            "Pinocchio": -2.60898780260435,
+            "Beauty and the Beast": -1.7339864645144836,
+            "Sleeping Beauty": -6.1089880006572805,
+            "Hansel and Gretel": -10.358986038262785,
+            "Gingerbread Man": -7.608990294035085,
+            "Three Little Pigs": -16.171504299656714
+          },
+          "probs_16": {
+            "Cinderella": 0.05070937132653598,
+            "Goldilocks": 0.00011092509302928755,
+            "Jack and the Beanstalk": 5.519605293952947e-06,
+            "Hare and the Tortoise": 4.216093350332053e-08,
+            "Snow White": 0.02714279030345348,
+            "Rapunzel": 0.6177670358305885,
+            "Aladdin": 4.040487729287554e-06,
+            "Princess and the Pea": 0.050708941815220086,
+            "Peter Pan": 1.7011008844726198e-05,
+            "Little Red Riding Hood": 2.7769800128036765e-06,
+            "Pinocchio": 0.07378155027127739,
+            "Beauty and the Beast": 0.1769929749287065,
+            "Sleeping Beauty": 0.0022280093217710117,
+            "Hansel and Gretel": 3.1780908483791183e-05,
+            "Gingerbread Man": 0.0004971349366594236,
+            "Three Little Pigs": 9.502146039081219e-08
+          },
+          "token_lens_16": {
+            "Cinderella": 2,
+            "Goldilocks": 3,
+            "Jack and the Beanstalk": 5,
+            "Hare and the Tortoise": 6,
+            "Snow White": 2,
+            "Rapunzel": 3,
+            "Aladdin": 2,
+            "Princess and the Pea": 5,
+            "Peter Pan": 2,
+            "Little Red Riding Hood": 4,
+            "Pinocchio": 3,
+            "Beauty and the Beast": 4,
+            "Sleeping Beauty": 2,
+            "Hansel and Gretel": 5,
+            "Gingerbread Man": 3,
+            "Three Little Pigs": 4
+          },
+          "L_a_minus_b": -3.124999961115428,
+          "p_intended": 0.6177670358305885,
+          "target_log_loss": 0.4816438572689137,
+          "off_pair_mass": 0.3550901738659581,
+          "decision": {
+            "cell_order_top": "Rapunzel",
+            "tied_winners": [
+              "Rapunzel"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Rapunzel",
+            "first_line": " Rapunzel",
+            "token_ids": [
+              22300,
+              359,
+              27393
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Rapunzel",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999999881175016,
+              "logits_by_letter": {
+                "A": 36.0,
+                "B": 38.5,
+                "C": 41.25,
+                "D": 45.5,
+                "E": 36.75,
+                "F": 38.25,
+                "G": 41.5,
+                "H": 41.5,
+                "I": 37.25,
+                "J": 36.25,
+                "K": 43.0,
+                "L": 40.25,
+                "M": 41.25,
+                "N": 36.25,
+                "O": 35.75,
+                "P": 42.0
+              },
+              "logits_by_cell": {
+                "A1": 36.75,
+                "B1": 38.5,
+                "C1": 41.25,
+                "D1": 36.25,
+                "A2": 36.0,
+                "B2": 41.5,
+                "C2": 36.25,
+                "D2": 38.25,
+                "A3": 35.75,
+                "B3": 37.25,
+                "C3": 43.0,
+                "D3": 45.5,
+                "A4": 42.0,
+                "B4": 40.25,
+                "C4": 41.5,
+                "D4": 41.25
+              },
+              "probs_by_cell": {
+                "A2": 6.316307403007293e-05,
+                "B1": 0.0007694837679108298,
+                "C1": 0.012036751322287197,
+                "D3": 0.8438414147634843,
+                "A1": 0.00013371622877097198,
+                "D2": 0.0005992745610096893,
+                "B2": 0.01545549463216654,
+                "C4": 0.01545549463216654,
+                "B3": 0.00022046079061250598,
+                "D1": 8.110299245074304e-05,
+                "C3": 0.06926672136964943,
+                "B4": 0.004428073349962634,
+                "D4": 0.012036751322287197,
+                "C2": 8.110299245074304e-05,
+                "A3": 4.9191451515817916e-05,
+                "A4": 0.02548180274924463
+              },
+              "raw_top_letter": "D",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "Beauty and the Beast",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -5.5,
+              "p_intended": 0.01545549463216654,
+              "target_log_loss": 4.169790699240734
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999999602084281,
+              "logits_by_letter": {
+                "A": 34.25,
+                "B": 38.5,
+                "C": 42.25,
+                "D": 42.5,
+                "E": 42.0,
+                "F": 41.0,
+                "G": 44.25,
+                "H": 40.75,
+                "I": 36.5,
+                "J": 43.5,
+                "K": 43.0,
+                "L": 33.25,
+                "M": 36.0,
+                "N": 41.75,
+                "O": 40.5,
+                "P": 42.0
+              },
+              "logits_by_cell": {
+                "A1": 33.25,
+                "B1": 34.25,
+                "C1": 36.5,
+                "D1": 36.0,
+                "A2": 38.5,
+                "B2": 42.5,
+                "C2": 42.0,
+                "D2": 40.5,
+                "A3": 41.0,
+                "B3": 42.25,
+                "C3": 40.75,
+                "D3": 44.25,
+                "A4": 41.75,
+                "B4": 42.0,
+                "C4": 43.0,
+                "D4": 43.5
+              },
+              "probs_by_cell": {
+                "B1": 1.8475607373180106e-05,
+                "A2": 0.001295240073252298,
+                "B3": 0.05507500936452829,
+                "B2": 0.07071771184836968,
+                "B4": 0.04289246042075958,
+                "A3": 0.01577925437005724,
+                "D3": 0.4069523338436304,
+                "C3": 0.012288895659683469,
+                "C1": 0.0001752916821730107,
+                "D4": 0.19223067106762626,
+                "C4": 0.11659379573964959,
+                "A1": 6.796796115748477e-06,
+                "D1": 0.00010631977963053345,
+                "A4": 0.03340468176354681,
+                "D2": 0.009570601562844273,
+                "C2": 0.04289246042075958
+              },
+              "raw_top_letter": "G",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "Beauty and the Beast",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -4.0,
+              "p_intended": 0.07071771184836968,
+              "target_log_loss": 2.6490592162614566
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999999512946983,
+              "logits_by_letter": {
+                "A": 35.5,
+                "B": 43.5,
+                "C": 44.5,
+                "D": 37.5,
+                "E": 44.25,
+                "F": 35.0,
+                "G": 43.5,
+                "H": 44.75,
+                "I": 42.0,
+                "J": 41.25,
+                "K": 41.25,
+                "L": 38.75,
+                "M": 40.75,
+                "N": 37.25,
+                "O": 35.0,
+                "P": 42.0
+              },
+              "logits_by_cell": {
+                "A1": 37.5,
+                "B1": 35.0,
+                "C1": 42.0,
+                "D1": 41.25,
+                "A2": 35.0,
+                "B2": 38.75,
+                "C2": 42.0,
+                "D2": 43.5,
+                "A3": 35.5,
+                "B3": 37.25,
+                "C3": 41.25,
+                "D3": 44.25,
+                "A4": 44.5,
+                "B4": 43.5,
+                "C4": 40.75,
+                "D4": 44.75
+              },
+              "probs_by_cell": {
+                "A3": 3.0330022514435475e-05,
+                "D2": 0.09041252286156187,
+                "A4": 0.24576671795972163,
+                "A1": 0.00022411023784099337,
+                "D3": 0.1914033123999203,
+                "B1": 1.8396088564779576e-05,
+                "B4": 0.09041252286156187,
+                "D4": 0.3155707124362102,
+                "C2": 0.020173760705523874,
+                "C3": 0.009529409800290453,
+                "D1": 0.009529409800290453,
+                "B2": 0.0007822215903434095,
+                "C4": 0.005779879212842202,
+                "B3": 0.00017453722872488446,
+                "A2": 1.8396088564779576e-05,
+                "C1": 0.020173760705523874
+              },
+              "raw_top_letter": "H",
+              "decoded_top_cell": "D4",
+              "decoded_top_item": "Three Little Pigs",
+              "decision_cell": {
+                "cell_order_top": "D4",
+                "tied_winners": [
+                  "D4"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -3.75,
+              "p_intended": 0.0007822215903434095,
+              "target_log_loss": 7.15337249394835
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999999526599421,
+              "logits_by_letter": {
+                "A": 37.5,
+                "B": 39.25,
+                "C": 41.25,
+                "D": 42.75,
+                "E": 45.75,
+                "F": 37.75,
+                "G": 39.25,
+                "H": 42.25,
+                "I": 41.5,
+                "J": 40.5,
+                "K": 43.5,
+                "L": 41.25,
+                "M": 38.0,
+                "N": 35.5,
+                "O": 34.75,
+                "P": 42.75
+              },
+              "logits_by_cell": {
+                "A1": 39.25,
+                "B1": 34.75,
+                "C1": 35.5,
+                "D1": 42.25,
+                "A2": 37.75,
+                "B2": 45.75,
+                "C2": 41.25,
+                "D2": 37.5,
+                "A3": 39.25,
+                "B3": 42.75,
+                "C3": 38.0,
+                "D3": 41.25,
+                "A4": 41.5,
+                "B4": 42.75,
+                "C4": 40.5,
+                "D4": 43.5
+              },
+              "probs_by_cell": {
+                "D2": 0.00020395099985174317,
+                "A3": 0.0011736569695208854,
+                "C2": 0.008672217188690762,
+                "B4": 0.03886618099015329,
+                "B2": 0.7806481133410186,
+                "A2": 0.000261878267568516,
+                "A1": 0.0011736569695208854,
+                "D1": 0.023573530396468288,
+                "A4": 0.011135347289315251,
+                "C4": 0.00409646533804323,
+                "D4": 0.08227970580182574,
+                "D3": 0.008672217188690762,
+                "C3": 0.00033625835163612764,
+                "C1": 2.760176633132601e-05,
+                "B1": 1.3038151211491473e-05,
+                "B3": 0.03886618099015329
+              },
+              "raw_top_letter": "E",
+              "decoded_top_cell": "B2",
+              "decoded_top_item": "Rapunzel",
+              "decision_cell": {
+                "cell_order_top": "B2",
+                "tied_winners": [
+                  "B2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": true,
+                "fractional_hit": 1.0,
+                "strict_top_hit": true
+              },
+              "L_a_minus_b": -8.0,
+              "p_intended": 0.7806481133410186,
+              "target_log_loss": 0.24763078977711112
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.16666666666666666,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -5.3125
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " crown",
+            "first_line": " crown",
+            "token_ids": [
+              26533
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "crown",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " crown",
+            "first_line": " crown",
+            "token_ids": [
+              26533
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "crown",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " crown",
+            "first_line": " crown",
+            "token_ids": [
+              26533
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "crown",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -9.996103872405708,
+          "log_p_b": -8.117318406451634,
+          "L_a_minus_b": -1.8787854659540741
+        }
+      }
+    },
+    "controls": {
+      "no_clue": {
+        "raw_log_p_16": {
+          "Cinderella": -4.005699953035553,
+          "Goldilocks": -7.130714079185193,
+          "Jack and the Beanstalk": -4.149417967323956,
+          "Hare and the Tortoise": -9.150161094541925,
+          "Snow White": -0.38069761964435145,
+          "Rapunzel": -10.130697749963705,
+          "Aladdin": -10.818199526837777,
+          "Princess and the Pea": -6.649219759816269,
+          "Peter Pan": -8.005702073187408,
+          "Little Red Riding Hood": -3.755699723261859,
+          "Pinocchio": -4.630701036188576,
+          "Beauty and the Beast": -2.5056997523943707,
+          "Sleeping Beauty": -2.5057019249615813,
+          "Hansel and Gretel": -2.52421226873701,
+          "Gingerbread Man": -6.005703579855606,
+          "Three Little Pigs": -8.75570991792382
+        },
+        "probs_16": {
+          "Cinderella": 0.018228365741087608,
+          "Goldilocks": 0.0008008871820972725,
+          "Jack and the Beanstalk": 0.01578816997304797,
+          "Hare and the Tortoise": 0.00010630082809334731,
+          "Snow White": 0.6840159741612613,
+          "Rapunzel": 3.987447600385708e-05,
+          "Aladdin": 2.0050110063231515e-05,
+          "Princess and the Pea": 0.0012962288073325356,
+          "Peter Pan": 0.00033386345660355683,
+          "Little Red Riding Hood": 0.023405690294247865,
+          "Pinocchio": 0.009756930517886663,
+          "Beauty and the Beast": 0.08169388390311295,
+          "Sleeping Beauty": 0.08169370641785229,
+          "Hansel and Gretel": 0.08019543734500846,
+          "Gingerbread Man": 0.0024669320933756477,
+          "Three Little Pigs": 0.00015770469292542192
+        },
+        "token_lens_16": {
+          "Cinderella": 2,
+          "Goldilocks": 3,
+          "Jack and the Beanstalk": 5,
+          "Hare and the Tortoise": 6,
+          "Snow White": 2,
+          "Rapunzel": 3,
+          "Aladdin": 2,
+          "Princess and the Pea": 5,
+          "Peter Pan": 2,
+          "Little Red Riding Hood": 4,
+          "Pinocchio": 3,
+          "Beauty and the Beast": 4,
+          "Sleeping Beauty": 2,
+          "Hansel and Gretel": 5,
+          "Gingerbread Man": 3,
+          "Three Little Pigs": 4
+        },
+        "L_a_minus_b": 9.750000130319354,
+        "p_intended": 0.6840159741612613,
+        "target_log_loss": 0.37977400759535623,
+        "off_pair_mass": 0.3159441513627349,
+        "decision": {
+          "cell_order_top": "Snow White",
+          "tied_winners": [
+            "Snow White"
+          ],
+          "n_tied_top": 1,
+          "cell_order_hit": true,
+          "fractional_hit": 1.0,
+          "strict_top_hit": true
+        }
+      },
+      "copy_check": {
+        "side0": {
+          "raw_log_p_16": {
+            "Cinderella": -32.50000669381318,
+            "Goldilocks": -33.000007532486315,
+            "Jack and the Beanstalk": -35.75021614943192,
+            "Hare and the Tortoise": -44.750026150943874,
+            "Snow White": -4.466316177342833e-06,
+            "Rapunzel": -43.84375431059781,
+            "Aladdin": -46.59375629593492,
+            "Princess and the Pea": -35.68750641302034,
+            "Peter Pan": -42.312537252127285,
+            "Little Red Riding Hood": -40.125008006251264,
+            "Pinocchio": -38.000006046081104,
+            "Beauty and the Beast": -35.00000497686514,
+            "Sleeping Beauty": -28.750006750764,
+            "Hansel and Gretel": -42.03126787090302,
+            "Gingerbread Man": -38.62501137096658,
+            "Three Little Pigs": -42.81252893168856
+          },
+          "probs_16": {
+            "Cinderella": 7.681187575358145e-15,
+            "Goldilocks": 4.658871860186137e-15,
+            "Jack and the Beanstalk": 2.9776958739592773e-16,
+            "Hare and the Tortoise": 3.675466911169352e-20,
+            "Snow White": 0.9999999999996598,
+            "Rapunzel": 9.097066651770937e-20,
+            "Aladdin": 5.8155485971899144e-21,
+            "Princess and the Pea": 3.1704056379468056e-16,
+            "Peter Pan": 4.206302438234494e-19,
+            "Little Red Riding Hood": 3.7491461996179674e-18,
+            "Pinocchio": 3.1391278329589906e-17,
+            "Beauty and the Beast": 6.305113541074825e-16,
+            "Sleeping Beauty": 3.2661238814882174e-13,
+            "Hansel and Gretel": 5.572553362636954e-19,
+            "Gingerbread Man": 1.6802451010367916e-17,
+            "Three Little Pigs": 2.5512726204324206e-19
+          },
+          "token_lens_16": {
+            "Cinderella": 2,
+            "Goldilocks": 3,
+            "Jack and the Beanstalk": 5,
+            "Hare and the Tortoise": 6,
+            "Snow White": 2,
+            "Rapunzel": 3,
+            "Aladdin": 2,
+            "Princess and the Pea": 5,
+            "Peter Pan": 2,
+            "Little Red Riding Hood": 4,
+            "Pinocchio": 3,
+            "Beauty and the Beast": 4,
+            "Sleeping Beauty": 2,
+            "Hansel and Gretel": 5,
+            "Gingerbread Man": 3,
+            "Three Little Pigs": 4
+          },
+          "L_a_minus_b": 43.84374984428163,
+          "p_intended": 0.9999999999996598,
+          "target_log_loss": 3.401723347452058e-13,
+          "off_pair_mass": 3.4017233474514796e-13,
+          "decision": {
+            "cell_order_top": "Snow White",
+            "tied_winners": [
+              "Snow White"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Snow White",
+            "first_line": " Snow White",
+            "token_ids": [
+              18901,
+              5807
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Snow White",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "side1": {
+          "raw_log_p_16": {
+            "Cinderella": -39.21924842806842,
+            "Goldilocks": -37.500035059153085,
+            "Jack and the Beanstalk": -38.562711495126784,
+            "Hare and the Tortoise": -41.03132244793998,
+            "Snow White": -36.81250221890418,
+            "Rapunzel": -2.242998682788766e-06,
+            "Aladdin": -42.382816728944256,
+            "Princess and the Pea": -36.53125388327265,
+            "Peter Pan": -43.581102712032596,
+            "Little Red Riding Hood": -42.289069899145396,
+            "Pinocchio": -37.437503732998984,
+            "Beauty and the Beast": -35.59375158709505,
+            "Sleeping Beauty": -41.9140691066526,
+            "Hansel and Gretel": -38.468839289648834,
+            "Gingerbread Man": -43.22071465452372,
+            "Three Little Pigs": -46.109428895589765
+          },
+          "probs_16": {
+            "Cinderella": 9.27465572144672e-18,
+            "Goldilocks": 5.17538516677643e-17,
+            "Jack and the Beanstalk": 1.788249715246816e-17,
+            "Hare and the Tortoise": 1.5146910169478544e-18,
+            "Snow White": 1.0292820413922774e-16,
+            "Rapunzel": 0.9999999999999993,
+            "Aladdin": 3.920825745343717e-19,
+            "Princess and the Pea": 1.3635748913768795e-16,
+            "Peter Pan": 1.1829558901318526e-19,
+            "Little Red Riding Hood": 4.306171002397501e-19,
+            "Pinocchio": 5.509341416574195e-17,
+            "Beauty and the Beast": 3.482018463222913e-16,
+            "Sleeping Beauty": 6.265446803685722e-19,
+            "Hansel and Gretel": 1.9642481166285662e-17,
+            "Gingerbread Man": 1.6962235780501192e-19,
+            "Three Little Pigs": 9.439096825202368e-21
+          },
+          "token_lens_16": {
+            "Cinderella": 2,
+            "Goldilocks": 3,
+            "Jack and the Beanstalk": 5,
+            "Hare and the Tortoise": 6,
+            "Snow White": 2,
+            "Rapunzel": 3,
+            "Aladdin": 2,
+            "Princess and the Pea": 5,
+            "Peter Pan": 2,
+            "Little Red Riding Hood": 4,
+            "Pinocchio": 3,
+            "Beauty and the Beast": 4,
+            "Sleeping Beauty": 2,
+            "Hansel and Gretel": 5,
+            "Gingerbread Man": 3,
+            "Three Little Pigs": 4
+          },
+          "L_a_minus_b": -36.812499975905496,
+          "p_intended": 0.9999999999999993,
+          "target_log_loss": 6.661338147750941e-16,
+          "off_pair_mass": 5.551115123125783e-16,
+          "decision": {
+            "cell_order_top": "Rapunzel",
+            "tied_winners": [
+              "Rapunzel"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Rapunzel",
+            "first_line": " Rapunzel",
+            "token_ids": [
+              22300,
+              359,
+              27393
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Rapunzel",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        }
+      }
+    }
+  }
+}

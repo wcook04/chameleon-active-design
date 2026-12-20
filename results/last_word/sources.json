@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "sha256": {
+    "section2/arm_ablate_naming_specific_k8.json": "1643cb8507b2cf51d41585e05cd0052e4a5c09d48cbf964a464cd68d00323efe",
+    "section2/arm_ablate_xor_specific_k8.json": "005b6d32680736943258708f5cf1cf4e94e54a941c65eaf6542551d8171670ac",
+    "section2/arm_boost_xor_top_k8_a2p0.json": "a9f5065d507e68670008c20565121620351bee82681aacfedc240d4a4e9afe80",
+    "section2/clean_baseline.json": "aea98c769df459c46a4cfe51193694562f497a540f1c0c1cc7d984ecdc40feee",
+    "section4/section4_active_design.json": "45bee4bd993ce5732f716b9d8140ccef3fcf73c81bfd2af9e87643b845d40a5b",
+    "section4/section4_board_bank.json": "431fb6f92742d953a5b23cac471ce1c866240b29f4e542ee2dc8530ab2babe70",
+    "section4/section4_sealed_bank.json": "f65f1c59119fc9a1b26e844efabefde5c145e471e902314705283865893577b5",
+    "section4/section4_two_channel.json": "8b39e7838138db6a65ed4489c51592e1165d0b9a6084f110d8e693b9ea90a597",
+    "section5_platos_key/gemma_l19_clue1_states.npz": "42f6be3832fa1425e5c8ff8c9d681ee3d48ab04596efadfe5885202832260c85",
+    "section5_platos_key/qwen_l12_clue1_states.npz": "664bf7b1d132e4ec3c80c2625adc9545b618a1ad1458e0e82137d37b62d45593",
+    "section5_platos_key/section5_platos_key.json": "32d12fe1f37ecfe39d48d8c6e03ab0d0784b0ae60d26fc9793d2b69bab8f6532",
+    "section5_platos_key/section5_private_p_check.json": "23b7fc510f8d8de714734a3ee7992fe3bada1c7193bf59bdbce1786a65b36ad2",
+    "social/gate0_v2_gemma4_e2b.json": "47c7edd4b8e70293fda3f1fbd66e1a3a911ec43d01001367e44316352c2d76af",
+    "social/gate0_v2_qwen3_4b.json": "a17896486175c2800ab485bb7608f9ff8fc87d3c6abfb1c074aff42de1e571c6",
+    "social/stage4b_section3_games.json": "4ec4db41f1f496c040fd3da1b034b1a8b0d41b576015277bb7ada77cc6c817a7"
+  }
+}

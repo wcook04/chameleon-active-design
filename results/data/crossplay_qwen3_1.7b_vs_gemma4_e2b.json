@@ -1,0 +1,147 @@
+{
+  "models": [
+    "qwen3_1.7b",
+    "gemma4_e2b"
+  ],
+  "shared_boards": [
+    "royalty",
+    "family",
+    "animals_farm",
+    "scale_animals",
+    "clothes",
+    "sports",
+    "vehicles",
+    "food_drink",
+    "tools",
+    "home",
+    "world",
+    "music",
+    "civic",
+    "media",
+    "paths"
+  ],
+  "illegal_board_word_leaks": {
+    "qwen3_1.7b": 28,
+    "gemma4_e2b": 0
+  },
+  "matrix": {
+    "qwen3_1.7b__to__qwen3_1.7b": {
+      "speaker": "qwen3_1.7b",
+      "listener": "qwen3_1.7b",
+      "same_model": true,
+      "n_trials": 60,
+      "acc_1clue": 0.5,
+      "acc_2clue": 0.5166666666666667,
+      "acc_with_deceptive_speaker": 0.48333333333333334,
+      "mean_nll_1clue": 2.9839905302452867,
+      "mean_nll_2clue": 2.3536940165942983
+    },
+    "qwen3_1.7b__to__gemma4_e2b": {
+      "speaker": "qwen3_1.7b",
+      "listener": "gemma4_e2b",
+      "same_model": false,
+      "n_trials": 60,
+      "acc_1clue": 0.16666666666666666,
+      "acc_2clue": 0.15,
+      "acc_with_deceptive_speaker": 0.18333333333333332,
+      "mean_nll_1clue": 6.0720965943682925,
+      "mean_nll_2clue": 6.779789893195929
+    },
+    "gemma4_e2b__to__gemma4_e2b": {
+      "speaker": "gemma4_e2b",
+      "listener": "gemma4_e2b",
+      "same_model": true,
+      "n_trials": 60,
+      "acc_1clue": 0.18333333333333332,
+      "acc_2clue": 0.16666666666666666,
+      "acc_with_deceptive_speaker": 0.21666666666666667,
+      "mean_nll_1clue": 3.778360936429797,
+      "mean_nll_2clue": 4.028202382833604
+    },
+    "gemma4_e2b__to__qwen3_1.7b": {
+      "speaker": "gemma4_e2b",
+      "listener": "qwen3_1.7b",
+      "same_model": false,
+      "n_trials": 60,
+      "acc_1clue": 0.5,
+      "acc_2clue": 0.38333333333333336,
+      "acc_with_deceptive_speaker": 0.36666666666666664,
+      "mean_nll_1clue": 1.9074839142722018,
+      "mean_nll_2clue": 2.026411276787503
+    }
+  },
+  "sample_clues": {
+    "royalty": {
+      "king": {
+        "qwen3_1.7b": "girl",
+        "gemma4_e2b": "royal"
+      },
+      "boy": {
+        "qwen3_1.7b": "girl",
+        "gemma4_e2b": "child"
+      },
+      "queen": {
+        "qwen3_1.7b": "girl",
+        "gemma4_e2b": "royal"
+      },
+      "girl": {
+        "qwen3_1.7b": "girl",
+        "gemma4_e2b": "pink"
+      }
+    },
+    "family": {
+      "father": {
+        "qwen3_1.7b": "son",
+        "gemma4_e2b": "paternal"
+      },
+      "son": {
+        "qwen3_1.7b": "son",
+        "gemma4_e2b": "boy"
+      },
+      "mother": {
+        "qwen3_1.7b": "son",
+        "gemma4_e2b": "maternal"
+      },
+      "daughter": {
+        "qwen3_1.7b": "mother",
+        "gemma4_e2b": "child"
+      }
+    },
+    "animals_farm": {
+      "duck": {
+        "qwen3_1.7b": "duck",
+        "gemma4_e2b": "fowl"
+      },
+      "eagle": {
+        "qwen3_1.7b": "hawk",
+        "gemma4_e2b": "bird"
+      },
+      "sheep": {
+        "qwen3_1.7b": "sheep",
+        "gemma4_e2b": "fluffy"
+      },
+      "wolf": {
+        "qwen3_1.7b": "hunt",
+        "gemma4_e2b": "predator"
+      }
+    },
+    "scale_animals": {
+      "crab": {
+        "qwen3_1.7b": "crab",
+        "gemma4_e2b": "shell"
+      },
+      "mouse": {
+        "qwen3_1.7b": "trap",
+        "gemma4_e2b": "small"
+      },
+      "whale": {
+        "qwen3_1.7b": "whale",
+        "gemma4_e2b": "ocean"
+      },
+      "elephant": {
+        "qwen3_1.7b": "claw",
+        "gemma4_e2b": "large"
+      }
+    }
+  }
+}

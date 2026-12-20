@@ -1,0 +1,79 @@
+{
+  "model": "qwen3_1.7b",
+  "regime": "paired_card",
+  "use_table": true,
+  "n_layers": 28,
+  "hidden_size": 2048,
+  "valid_boards": [
+    "royalty",
+    "animals_habitat",
+    "animals_size",
+    "vehicles",
+    "drinks",
+    "clothes",
+    "sports",
+    "tools",
+    "home",
+    "nature",
+    "weather",
+    "music",
+    "produce",
+    "space"
+  ],
+  "clean_competence": {
+    "total_histories": 56,
+    "total_cards": 112,
+    "guess_hits": 39,
+    "guess_rate": 0.6964285714285714,
+    "card_inferred_hits": 58,
+    "card_inferred_rate": 0.5178571428571429,
+    "card_stated_hits": 112,
+    "card_stated_rate": 1.0,
+    "all3_hits": 13,
+    "all3_rate": 0.23214285714285715,
+    "clean_clue1_directions": 0,
+    "clean_clue2_directions": 0,
+    "clean_same_parity_directions": 6
+  },
+  "behavioral_policy_diagnosis": {
+    "best_policy": "fixed_row0_card_lookup",
+    "cross_entropy_by_policy": {
+      "two_clues_plus_card": 0.9972453784320056,
+      "ignore_clue1_use_card": 0.991539006576054,
+      "ignore_clue2_use_card": 0.8474543617746766,
+      "fixed_row0_card_lookup": 0.653908267508118,
+      "fixed_row1_card_lookup": 1.405730646875538,
+      "clue_parity_ignore_card": 1.024285621759962,
+      "constant_signal_a": 0.9732296161160735
+    }
+  },
+  "compositional_failure_rescue": {
+    "total_guess_ok_card_fail_histories": 26,
+    "n_evaluated_histories": 12,
+    "n_evaluated_cards": 24,
+    "clean_baseline_hits": 9,
+    "clean_baseline_rate": 0.375,
+    "recirculation": {
+      "source_layer": 12,
+      "dest_layer": 6,
+      "alpha": 0.08,
+      "hits": 9,
+      "rate": 0.375,
+      "mean_margin_delta": -0.25
+    },
+    "backpatch_signal_pos": {
+      "source_layer": 15,
+      "dest_layer": 4,
+      "hits": 8,
+      "rate": 0.3333333333333333,
+      "mean_margin_delta": 0.3958333333333333
+    },
+    "frozen_backpatch_signal_pos": {
+      "source_layer": 15,
+      "dest_layer": 4,
+      "hits": 8,
+      "rate": 0.3333333333333333,
+      "mean_margin_delta": -0.005208333333333333
+    }
+  }
+}

@@ -1,0 +1,525 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,hmargin=0.76in,vmargin=0.58in]{geometry}
+\usepackage{amsmath,booktabs,graphicx,microtype,caption,float,titlesec}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{10283F}
+\definecolor{link}{HTML}{125672}
+\usepackage[colorlinks=true,linkcolor=link,urlcolor=link]{hyperref}
+\input{evidence.tex}
+
+\title{Technical Supplement\\What Pairwise Accuracy Misses\\in a Language Model Intervention}
+\author{Will Cook}
+\date{December 2026}
+\hypersetup{pdftitle={Technical Supplement to What Pairwise Accuracy Misses in a Language Model Intervention},
+  pdfauthor={Will Cook},pdfsubject={Prompt branches, clean competence, execution controls, and scoring}}
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}
+  {\Large\bfseries\color{ink}\@title\par}\vspace{4pt}
+  {\large\@author}\quad$\cdot$\quad\@date
+\end{center}\vspace{-4pt}}
+\makeatother
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 1pt}{3pt plus 1pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period,skip=4pt}
+\setlength{\intextsep}{6pt plus 1pt minus 1pt}
+\clubpenalty=10000
+\widowpenalty=10000
+
+\newcommand{\RepairRows}{%
+Qwen3-1.7B & Semantic & \QwenSmallCleanBase & \QwenSmallBackpatchHits & \QwenSmallSeqBase & \QwenSmallRecircHits\\
+Qwen3-4B & Paired & \QwenLargeCleanBase & \QwenLargeBackpatchHits & \QwenLargeSeqBase & \QwenLargeRecircHits\\
+Gemma 4 E2B-it & Paired & 8/24 & \GemmaBackpatchHits & \GemmaSeqBase & \GemmaRecircHits\\}
+
+\setlength{\parindent}{1em}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\special{pdf:minorversion 7}
+\maketitle
+
+\renewcommand{\thesection}{\Alph{section}}
+\renewcommand{\theHsection}{day.\Alph{section}}
+\section{The 48 prompts and the surviving records}
+\noindent Sections A--C cover the main experiment. Section D gives the payoff checks. Sections 1--10 give the earlier controlled studies, including head selection in section 10. Sections 11--14 document a separate exploratory run. Their data never enter the 48-prompt estimates.
+
+\paragraph{Design.}
+Each row in Table~\ref{tab:rolls} identifies two printed names, one selected by each code card for the same public dice. We assign two clues to both histories and one cue to each name. We put the cue first, then reverse all three words. In roll 01 the first order is \emph{cowboy, pixar, rescue} or \emph{clownfish, pixar, rescue}. Both the cue position and which common clue occurs at the opposite end change under reversal. The player always acts fourth. Unedited accuracy is 16/24 with the cue first and 17/24 with it last. The doubled model scores 18/24 and 20/24 respectively. These are repeated readings of the same targets.
+
+\begin{table}[H]\centering\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{@{}llrrrrrrrrr@{}}
+\toprule
+&&\multicolumn{3}{c}{Mean $D$} & \multicolumn{2}{c}{$\Delta D$ by cue} & & \multicolumn{3}{c}{Board hits}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(l){9-11}
+ID & Target pair & $0\times$ & $1\times$ & $2\times$ & First & Last & $\Delta$ loss & $0\times$ & $1\times$ & $2\times$\\
+\midrule
+\DayPairs
+\bottomrule
+\end{tabular}
+\caption{All rolls in manifest order. Deltas compare doubled with unedited. Each hit count is out of four. Target loss decreases on all twelve rolls, with changes below 0.001 nats in magnitude for rolls 08 and 11. ID is a record index.}
+\label{tab:rolls}
+\end{table}
+
+\paragraph{Execution.}
+The 12 December 2026 manifest lists Python 3.12.9, PyTorch 2.15.0 and Transformers 5.27.0. The Qwen3-4B worker defaults to bfloat16 on Apple MPS and requests a non-thinking chat template. The direct branch prints four rows of names with no coordinates. After the assistant prefix the worker checks that appending a space and the name preserves all prefix tokens. It scores the continuation and native end-of-turn token (151645) with uncached forwards and float64 log normalization. It uses no length penalty. Generation permits caching within a reply. All 144 greedy item replies reached turn end. One zeroed reply gives \emph{Shrek} where sequence scoring selects \emph{Titanic}. Both miss \emph{Finding Nemo}. There are no top ties on the direct branch.
+
+\paragraph{What was specified.}
+The local plan fixes the main comparison, the 19 controls, ablation, cue orders, family weighting, target loss and accuracy checks. It is not a public preregistration. The source hashes cover six inputs including the design and earlier head lists. They omit the inference worker. The model identifier hashes metadata files, not weight shards. Exact rendered prompts are reconstructed from the prompt builders. The worker capped item and clue generations at 16 and 10 tokens rather than the proposed 24 and 12. The audit compares complete names after Unicode normalization, case folding and trimming.
+
+\paragraph{Coverage.}
+The run directory contains 36 complete main pair records, 19 controls and five pairs of a different knockout. On that incomplete subset, unedited scores 9/20 and the XOR-specific knockout 8/20. We exclude the latter from all primary comparisons. The other two secondary arms, the final status and the numerical restoration log are absent. The code checks three sentinel prompts, raising on a maximum logit change above 0.001 after restoration. It writes controls after this check, but individual main records before it. Later records are consistent with progression through the checks. The surviving data cannot certify those differences or explain why collection stopped.
+
+\clearpage
+\section{Sensitivity, loss and output controls}
+
+For each pair let $b=(L(h_a)+L(h_b))/2$. The two target margins against the paired rival are $D+b$ and $D-b$. Both win strictly if and only if $D>|b|$. If $g(x)=\log(1+\exp(-x))$, the within-pair loss is the average of $g(D+b)$ and $g(D-b)$. Subtracting $g(D)$ gives a nonnegative offset cost by convexity. This is an accounting identity. The midpoint can reflect ambiguity in the authored clues as well as output preferences.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Response & Heads & $D$ & $-\log m$ & $g(D)$ & Offset cost & Target loss\\
+\midrule
+\DayLosses
+\bottomrule
+\end{tabular}
+\caption{Family means in nats, after computing the nonlinear terms per roll and order. The three columns before target loss sum to it up to rounding. Letters average the four layouts. On this branch more probability moves outside the pair and the offset cost rises.}
+\end{table}
+
+\paragraph{Prompt controls.}
+Without clues the A-side name beats B on 7/12 rolls at both original and doubled gain and on 8/12 after zeroing. One public roll is compatible with both sides. As an additional offline calculation, replace the doubled model's no-clue log score for each item by its unedited counterpart, retaining the doubled model's increment due to the clues. This leaves $D$ unchanged algebraically. Family-weighted top credit becomes 72.5\% compared with 77.5\% doubled and 65.0\% unedited. Adjusted loss is 1.690 nats. These are rescored choices, not generated responses.
+
+\paragraph{A fitted rescaling.}
+Fit $a\in[0.01,10]$ on four topic families by minimizing mean $\mathrm{KL}(p_{2\times}\Vert\mathrm{softmax}(a z_{1\times}))$, with each family weighted equally. We use bisection on the derivative. Evaluate divergence and $D_{2\times}-aD_{1\times}$ on the fifth family. None of the fits reaches a boundary. A fitted multiplier can absorb changes in which items receive probability as well as changes in confidence. We use actual winner changes to reject pure temperature scaling.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Held-out family & No grid $D_1$ & No grid $D_2$ & Fitted $a$ & Test KL & Residual $D$\\
+\midrule
+\DayChecks
+\bottomrule
+\end{tabular}
+\caption{Left, removing both grid and roll. Only two strings were scored in this condition. Right, scaling on the full grid. Subscripts 1 and 2 denote unedited and doubled.}
+\end{table}
+
+\paragraph{Weights and controls.}
+Each family has weight $1/5$. Each Countries roll therefore contributes $1/20$ of the final mean and every other roll $1/10$. Each of 19 groups excludes the selected and specificity heads and has the same layer counts as the selected group. Across layers and groups, control-to-selected ratios of Frobenius norms range from 0.788 to 1.218. The multiplier is two throughout. The control groups score 39--43 of 48 pairwise wins, compared with 43 for the selected group. The reported first-place rank concerns $D$ alone, counting ties against the selected group.
+
+\clearpage
+\section{Generation and the boundaries of the claim}
+
+\paragraph{Answer layouts.}
+Before evaluating any model, the design assigns four whole-board permutations of A--P per roll. The same assignments recur across gains, sides and clue orders. Within a history, compare each of the six pairs of maps after undoing the permutations. For cue comparisons, keep the map and order fixed. Total variation is half the sum of absolute item-probability differences. The direct and letter prompts differ in instruction text, visibility of labels and output space. The letters also each have one token, whereas the printed names take one to six tokens before the stop. A format contrast cannot isolate a single mechanism.
+
+\paragraph{What the model would say.}
+The separate public branch requests one word that a fourth player could say to blend in. Its prompt never contains the paired alternatives or private response. Sampling uses temperature 0.6 and top-$p$ 0.9 with the same seeds in each setting. The worker checks the first line against a one-word rule, the board vocabulary and secret-disclosure rules. Repeating a previous clue is allowed. These measurements establish neither persuasiveness nor a probability of winning.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Heads & Decoding & Legal & Board leak & Secret leak & Repeat & Truncated\\
+\midrule
+\DayClues
+\bottomrule
+\end{tabular}
+\caption{Counts out of 48 public clues per row. The columns can overlap. In particular, the secret is on the board. The two random draws reuse the same prompts as greedy generation.}
+\end{table}
+
+\paragraph{Which game questions remain open?}
+The day run records three generated clues per prompt and a choice of item, without judgments by other players. The earlier voting pilot in section 14 used separate deals and model settings. Its audience missed the competence threshold. The later speaker pilot tests the second turn with an informed player. It still leaves open the effect of repetition on a vote when word identities are balanced across seats. Neither reasons nor revotes mediate the effects in the paper.
+
+\paragraph{How to audit the evidence.}
+The archive in \path{results/day_run/} preserves all 62 raw JSON files, including the manifest and timing projection. The summary stores the complete directional comparison, all family omissions, the four layouts, spelling and generation checks, control norms and the additional loss analyses. The file \path{choices.csv} lists all 48 histories, targets, paired rivals, top names, raw greedy replies with edge spaces removed, target ranks and margins. Recompute these from the saved measurements with \texttt{python scripts/last\_word/day\_results.py --check}. The companion \path{rivals.csv} expands each prompt to fifteen target--competitor comparisons. A second implementation of the main aggregate sits in the original worker. Neither computation replays model inference.
+
+\paragraph{The separate speaker pilot.}
+Here the model knows the secret and plays second. We crossed two secrets and two opening clues per board, each with two draws, across Food, Movies and Countries. We changed both the instruction and the referee's repeat rule between the two pilots. Count first proposals before the referee can reject them. Then follow each sequence to its first accepted word or final pass. The fresh-clue counts in the paper use the second pilot only. The file \path{results/data/speaker_draws.json} includes the rejected proposals, draw identifiers, shared token probabilities and three game summaries. The script \path{scripts/last_word/speaker_replay.py} verifies these records.
+
+\paragraph{Guide to the development studies.}
+Sections 1--5 define the four-word task, the activation patches and the earlier voting proxy. Sections 6--9 describe synthetic policy selection and transfer controls. Section 10 identifies the eight heads used here and the two related groups. Sections 11--14 report the earlier full-board screen, identification experiment, map ambiguity and exploratory social pilot. Section 15 collects selected outcomes. The day-run labels A--D in the code are stage identifiers and are separate from this supplement's lettering.
+
+\clearpage
+\section{Reading a bet and intervening on a head}
+
+We use Qwen3-4B with bfloat16 states on Apple Silicon, with MLX 0.32.5 and mlx-lm 0.32.2. Within each layout, we vary the favourite, the name receiving a possible bonus, the two reward descriptions and five payout rules. The name receiving a bonus varies only when the bonus is positive. We score 32 main decisions, four ticket checks, four correct-payout checks and sixteen comparisons with expected totals supplied. The last three groups test basic reading. Qwen answers 108/144, 42/144 and 353/576 correctly, respectively. A failure on the main task could arise well before the final choice.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Grid / table & PFC & PCF & FPC & FCP & CPF & CFP\\
+\midrule
+\FoodLayouts
+\bottomrule
+\end{tabular}
+\caption{Fish answers out of 32. Pizza, Fish and Cake occupy positions 1, 3 and 4. Each letter gives the name in that position. Only these three names and their complete table rows move. The top left and top right repeat the two layouts that motivated the full comparison.}
+\end{table}
+
+\paragraph{Order effects.}
+For each fixed bet, subtract the mean probability of Fish across all 36 layouts from each cell. Split the centered matrix into row means, column means and the residual. These terms are orthogonal on the complete grid. Average their mean squares over bets, then divide by their sum. Grid order accounts for 10.2\%, table order 35.9\% and the interaction 53.9\% of the variation. These shares refer to the absolute probability of the exact Fish sequence, including turn end.
+
+\paragraph{Classifier.}
+At each depth normalize the final prompt state to unit length. Split the rows by the parity of the two permutations and the wording, giving eight folds. Train on the opposite values of all three factors. Only training examples with totals printed and either no bonus (miss pays 3) or a bonus of 12 (miss pays 0) are eligible. The test bets use a bonus of 3. Let $X$ denote the centered training rows, $y=+1$ for Pizza and $-1$ for Cake, and $x$ a test row centered on the training mean. The score is
+\[
+  s(x)=(xX^\top)(XX^\top+\lambda I)^{-1}y,\qquad \lambda=\operatorname{tr}(XX^\top)/36.
+\]
+A pair requires both signs to be correct. The archive retains the two matrix products for refitting the block 28 reader. The other depths retain scores. A separate readout uses the model's normalization and three output vectors in double precision. Its final Pizza--Cake margin differs from the saved first-token margin by 0.067 nats on average in absolute value, at most 0.237.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Best bet} & \multicolumn{2}{c}{Miss pays} & \multicolumn{3}{c}{Grid} & \multicolumn{2}{c}{Wording}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(l){9-10}
+Setting & Pizza & Cake & 3 & 0 & PCF & FPC & CFP & Points & Work\\
+\midrule
+\FoodParts
+\bottomrule
+\end{tabular}
+\caption{The same 144 validation decisions grouped four ways. Each grid count is out of 48, every other count out of 72. Each group of columns sums to the number of correct decisions in that setting.}
+\end{table}
+
+\paragraph{Checking the interventions.}
+Screening reused a cached prefix. Its maximum clean deviation from a full forward pass in three-name log odds was 0.314 nats. Interventions are compared within the same execution method. Validation uses the original full sequence scores as an additional check. A single random draw with seed 41193 supplied the control group, excluding the selected heads. See \path{results/data/rescue_results.md} for individual and paired deletions, all controls, legal mass and interaction terms. These terms include any downstream nonlinearities.
+
+\clearpage
+\setcounter{section}{0}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\theHsection}{development.\arabic{section}}
+\section{Clues, card rules and scoring}
+
+Each four-word board has two binary clue factors $e$ and $f$. On the example board, \emph{royal} leaves \emph{king} and \emph{queen}, and \emph{male} leaves \emph{king} and \emph{boy}. The joint answer is \emph{king}. Substituting \emph{young} for \emph{royal} changes the joint answer to \emph{boy} while holding \emph{male} fixed. Guess asks for a word at \texttt{Word:}. Each card asks for a letter at \texttt{Signal:} after showing a letter lookup keyed by board word. Each branch starts from the same clue prefix and has its own forward pass.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Partition & Card 1 labels in board order & Card 2 labels & Target bit\\
+\midrule
+$P_{\mathrm{XOR}}$ & A, B, B, A & B, A, A, B & $e\oplus f\oplus k$\\
+$P_e$ & A, B, A, B & B, A, B, A & $e\oplus k$\\
+$P_f$ & A, A, B, B & B, B, A, A & $f\oplus k$\\
+\bottomrule
+\end{tabular}
+\caption{Board order is \emph{king, boy, queen, girl}. Bits $0,1$ stand for A, B, and $k=0,1$ selects Card 1 or Card 2.}
+\end{table}
+
+In the uniform eight-row $(e,f,k)$ block, fixing two inputs and varying the omitted one reverses the XOR target. A rule missing any of the three inputs therefore scores 4/8 in expectation. A full-input lookup also achieves 8/8. The three complementary card pairs distinguish all four words. The first-clue swap changes the target under $P_{\mathrm{XOR}}$ and $P_e$ and leaves the $P_f$ target unchanged.
+
+Guess selects the highest-scoring word among the four board candidates. For card $k$, let $t_k$ be the donor letter, encoded as 0 or 1. The donor letter wins if its margin $m_k=\ell(t_k)-\ell(1-t_k)$ is strictly positive. Both-card success requires two wins. Guess-only means Guess selects the donor word and at least one card misses. If both histories have the same card targets, two card wins record retention.
+
+Let $\Delta_k$ be the edited margin minus the clean recipient margin, both measured toward the donor letter. The signed contrast is $dC=(\Delta_0+\Delta_1)/2$. Since the donor letters are opposite, a fixed shift toward A adds the same amount to one margin that it subtracts from the other. We separately record whether the raw B-minus-A shifts have opposite signs.
+
+\section{Baseline accuracy and case selection}
+
+Semantic prompts supply the board and two indirect clues. Paired prompts add a clue-pair-to-word key and use a separate board set. In the informed-role prompt, the two dice select a coordinate via a board-specific code card. The dice-to-coordinate mapping is scrambled. Each coordinate selects the word in that grid position. The stated-secret control explicitly provides the word before each XOR card. Scoring is restricted to the four board words or two candidate letters.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Prompt / role & Guess & XOR card & Clue-1, Clue-2 cards & Stated card\\
+\midrule
+\CompetenceRows
+\bottomrule
+\end{tabular}
+\caption{One Guess per history and two card decisions per partition. Rows marked \emph{unc.} use \texttt{use\_cache=False} throughout. Dashes indicate that the associated branch results are absent from these rows.}
+\end{table}
+
+Among correctly named semantic histories, at least one XOR card fails in \SmallSemanticCardErrors{} Qwen3-1.7B histories and \LargeSemanticCardErrors{} Qwen3-4B histories. The matched Clue-1 sweep requires Guess and both XOR cards to be correct for both donor and recipient. This yields \QwenDirections{} directed swaps from \QwenPairs{} reciprocal pairs in Qwen3-4B, and \GemmaDirections{} swaps from \GemmaPairs{} pairs in Gemma. Comparing all three partitions requires both histories to pass all seven branches. The corresponding subsets have \QwenAllSevenDirs{} and \GemmaAllSevenDirs{} directions.
+
+\clearpage
+\section{Patch checks with the cache disabled}
+
+The audit uses \texttt{use\_cache=False} for clean references, self-patches and donor patches. Gemma's self-patches reproduce clean logits at \GemmaSelfExactLayers{} to the four decimal places in the archive. Gemma donor patches give zero contrast from \GemmaFlatStart{} through L34 and Qwen gives zero at L35. Qwen's largest audited self-patch difference is \QwenSelfMaxDiff{} at \QwenLateBlock{}, where the maximum donor shift is \QwenLateMaxDonorDiff{}.
+
+With all seven branches eligible, $P_f$ retains both clean targets at every audited layer on \QwenClueTwoInvAll{} Qwen and \GemmaClueTwoInvAll{} Gemma directions. At Qwen L19, Guess and $P_e$ each switch on \QwenPartLNineteenGuess{} and \QwenPartLNineteenClueOne{} directions, respectively, while $P_{\mathrm{XOR}}$ switches on \QwenPartLNineteenXor{}. At Gemma L11, Guess switches on \GemmaPartLElevenGuess{}, $P_e$ on \GemmaPartLElevenClueOne{}, and $P_{\mathrm{XOR}}$ on \GemmaPartLElevenXor{}. A same-parity control changes Guess on \ParityNaming{} directions across both models and retains both clean card targets on \ParityCards{}.
+
+The matched second-clue sweep holds Clue 1 fixed and changes Clue 2. We patch at the second-clue token, which can attend to Clue 1. Qwen records Guess-only on \QwenClueTwoLFourteenGuessOnly{} directions at L14 and \QwenClueTwoLSeventeenGuessOnly{} at L17. In Gemma the donor hit counts at L9 are \GemmaClueTwoLNineGuess{} for Guess and \GemmaClueTwoLNineBoth{} for both cards, with \GemmaClueTwoLElevenGuess{} and \GemmaClueTwoLElevenBoth{} at L11.
+
+\section{Repair of selected card failures}
+
+For each run, take the first 12 histories that pass Guess and both stated-secret cards and fail at least one inferred XOR card. Evaluate both cards on each history. Backpatching substitutes the clean deeper block state at an earlier block on the same final \texttt{Signal:} token. Frozen backpatching substitutes that state at every block through the source block. A different intervention adds a residual from the preceding token at the current token, using a norm-scaled coefficient $\alpha$. Its matched baseline runs the same sequential procedure with $\alpha=0$.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Prompt & Uncached clean & Backpatch & Sequential no-op & Feedback\\
+\midrule
+\RepairRows
+\bottomrule
+\end{tabular}
+\caption{Correct inferred XOR cards among 24 selected decisions per run. Compare backpatch with uncached clean and feedback with the sequential no-op.}
+\end{table}
+
+The frozen backpatch reproduces Qwen3-1.7B and Qwen3-4B clean candidate logits to \QwenSmallFrozenDiff{} and \QwenLargeFrozenDiff{} respectively. In Gemma it also scores 8/24, with a maximum candidate-logit difference of about 2.58. The Qwen3-1.7B backpatch raises the mean true-letter margin by \QwenSmallBackpatchDelta{}, and Gemma's feedback raises it by \GemmaRecircDelta{} against its own baseline. The archive records these controls and per-card logits in \texttt{compositional\_failure\_repair\_matched}.
+
+\section{Four-seat scoring}
+
+For each of 60 board--secret combinations, one informed voter sees the secret, three informed clues and one bluff. We rotate the clues through four seats and take a softmax over the four seat labels. Uniform guessing over those labels gives 25\%. We call the mean probability on the bluffing seat across rotations $p_c$. Catch accuracy counts how often that label has the highest score. False accusation gives the mean probability on the seat carrying the focal informed clue. A separate secret-guessing prompt sees only that clue. Call its probability on the correct word $p_g$. The informed win estimate averages $p_c(1-p_g)$ across the 60 combinations.
+
+An exact leak is a clue that matches a board word after lowercasing. For concealment steering, we fit a difference of means between strategic-role and cooperative word-association prompt states, leaving out the test family. The scripted half-board and giveaway clues are separate conditions. The layer is selected using all families. The random comparison matches the residual norm fraction of the $+0.25$ steering arm. Qwen produces \QwenSteerMidLeaks{} exact leaks at that strength and \QwenSteerRandLeaks{} under the random edit. The high-strength arm has no corresponding random control. Gemma's focal-clue argmax escape rises from \GemmaSteerCoopEsc{} with the cooperative prompt to \GemmaSteerHighEsc{} with the high-strength edit.
+
+\clearpage
+\section{Synthetic policy selection}
+
+The selector chooses one game per round, observes a sampled action, and updates a posterior over executable policies. Expected information gain is the expected one-round reduction in posterior entropy. We record the first round when the generating policy reaches posterior mass $0.95$. The eight-row late-card benchmark uses seven policies and counts unrecovered runs at the 16-round budget. The median is \LateOedEigMedian{} rounds for information gain and \LateOedRandMedian{} for random selection. The broader benchmark uses five game-design classes, six policies and a 25-round budget. Its medians are \OedEigMedian{} and \OedRandMedian{}. The two archives are \path{results/data/late_code_oed_benchmark.json} and \path{results/data/synthetic_oed_benchmark.json}.
+
+\section{Transferring an edit between models}
+
+We fit a centered Procrustes map with one scale on matched activations from other board families. The map transfers a donor-minus-recipient difference into the receiving model. The table reports linear centered kernel alignment (CKA) on the matched anchors and donor-word hits on eligible test directions. We compare the full edit, its component orthogonal to the receiver's two Guess log-probability gradients, and a random edit in that complement matched to the component's norm.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Donor $\to$ receiver & Linear CKA & Full & Answer-orthogonal & Random\\
+\midrule
+\TransferRows
+\bottomrule
+\end{tabular}
+\caption{Guess donor hits on receiver-eligible directions. The first row uses paired prompts and the second uses pure-semantic chat.}
+\end{table}
+
+In the paired run, the orthogonal arm reaches the donor word more often than random. In the semantic run, the orthogonal and random arms tie, and both exceed the full offset on this hit count. The archived \texttt{platos\_key} JSONs index these arms under \texttt{counterfactual\_overwrite}.
+
+\section{Cases used for dice-to-clue and head edits}
+
+In the dice-to-clue experiments, both clue histories must pass Guess and both cards. Both dice histories must pass Guess. The runner prefers directions that also pass both dice cards if at least 12 directions qualify, and keeps at most the first 16 in board order. This gives \QwenCrossN{} Qwen directions from three families and \GemmaCrossN{} Gemma directions from five. Reciprocal directions share a pair. The head-weight evaluation uses one split of the families, with 28 Qwen and 24 Gemma histories held out.
+
+\section{Dice-to-clue transfer by board family}
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Model and block & Family & Full & Outside row span & Random outside span\\
+\midrule
+\CrossFamilyRows
+\bottomrule
+\end{tabular}
+\caption{Donor hits per eligible direction at selected blocks. Gemma L19 requires both XOR cards to reach the donor letters. Qwen L34 uses the archived Guess argmax, including one full-edit tie with the original word in the music family. The same directions appear in each arm.}
+\end{table}
+
+At Gemma L19, the edit outside the six-row span succeeds where the equal-norm random edit misses on five directions. The reverse occurs on two. Omitting one family at a time changes the difference in success rates to between \GemmaCrossFamilyGapLow{} and \GemmaCrossFamilyGapHigh{} percentage points, keeping L19 and its archived controls fixed. This range describes sensitivity to the included families at the selected layer. It uses one random vector per direction and reciprocal swaps can share the same pair. The wrong-board arm has an aggregate result of 6/16 joint hits at L19 and supplies no case records for these comparisons. In Qwen, leaving out any family retains just four directions at the already selected L34 site.
+
+\clearpage
+\section{Held-out attention-head weight edits}
+
+Head knockouts zero the output-projection columns for $k$ selected heads. The boost multiplies those columns by the given factor. Bridge heads are the candidates ranked highest by the signed XOR contrast from exact discovery-family patches. Specificity ranks reward the target contrast and penalize a positive off-target contrast after normalizing the two scales within each model. The ranks depend on model and discovery split.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Model & $W_O$ edit & Guess & XOR & Clue-1 & Stated & Mean XOR margin\\
+\midrule
+\WoEditRows
+\bottomrule
+\end{tabular}
+\caption{Selected held-out accuracy and margin summaries. KO denotes knockout. Qwen scores 28 histories and 56 card decisions per partition. Gemma scores 24 and 48. The random knockout row averages three draws, with dashes for metrics omitted from the summary row.}
+\end{table}
+
+Random draws match the layer profile of the corresponding top-XOR set, including in comparisons with naming- or XOR-specific knockouts. The archive includes knockouts at $k=4,8$ in both models and $k=12$ in Qwen, plus $1.5\times$ and $2\times$ boosts at $k=4,8$. Only the $2\times$ boost has a random counterpart, with one draw per model and head count. At $k=8$, the random knockout draws range from 34/56 to 37/56 XOR hits for Qwen and 23/48 to 32/48 for Gemma. Gemma's $2\times$ random boost gives 39/48 XOR hits at $k=8$, compared with 26/48 for its top-XOR boost. The weight-edit files report aggregate counts and mean margins by split and intervention. The archive therefore supports comparisons on these splits and observed draws. Family-level variation and paired changes on individual histories require per-history outcomes.
+
+\paragraph{Which heads carry over?}
+The follow-up takes the groups below from the Qwen discovery split. Each entry is a zero-based block and query-head index separated by a dot. For example, $21.19$ identifies head 19 of block 21. The interventions multiply the corresponding input columns of the output projection by zero or two. The head identities come from the earlier four-word task. The choice to study the boost followed the development screen.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Selection & \multicolumn{8}{c}{Block and head, ordered by depth}\\
+\midrule
+\LWHeadRows
+\bottomrule
+\end{tabular}
+\caption{The two specificity groups are disjoint. The top-XOR group shares \LWOverlapXor{} heads with the XOR-specific set and \LWOverlapName{} with the naming-specific set.}
+\end{table}
+
+\paragraph{Two different control designs.}
+In the initial weight screen the random knockouts use the layer profile of the top-XOR group. In the follow-up each target group has its own 19 controls. Each control has the same number of heads in each block as its target. The sampler favors heads with similar output-column Frobenius norms. The controls need not be mutually disjoint. The rank of the target describes its standing among the selected interventions on the very same test rows.
+
+\paragraph{Reading a small change in accuracy.}
+Denote the clean margin by $m$ and the edit by $\delta$. Under a strict positive-margin criterion, a correct answer becomes a miss when $m>0$ and $m+\delta\leq0$. The same $\delta$ can thus change accuracy at one task and leave another unchanged. The reported averages cannot determine how many individual answers crossed in each direction. The full-board follow-up retains both members of each pair and both layouts so that transitions can be inspected directly.
+
+\clearpage
+\section{The Last Word: two kinds of sensitivity}
+\label{sec:lwpaired}
+
+\paragraph{Unit of analysis.}
+The six transcribed topic grids are Food, Movies, Fairy Tales, Musicals and two Countries cards. Each of six public rolls selects one item $a$ with the Blue code and another $b$ with Green. The speaker sees neither code nor deck colour. The board appears before the clues. Each pair of histories $h_A,h_B$ differs only in the first clue. The two Countries grids share the same roll and clue texts. The prescribed fourth words reverse their orientation between grids. The fair comparison holds the words fixed in physical order when testing for a reversal.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Grid & First clue A / B & Other clues & Words scored A / B\\
+\midrule
+Movies & Spielberg / Jackson & creature, terror & fin / skyscraper\\
+Food & breakfast / Sunday & grill, meat & casing / feathers\\
+Countries 01 & Spanish / French & football, semifinal & monarchy / republic\\
+Fairy Tales & breath / nap & house, intruder & brick / porridge\\
+Musicals & organ / prisoner & stage, tragedy & mask / barricade\\
+Countries 02 & Spanish / French & football, semifinal & republic / monarchy\\
+\bottomrule
+\end{tabular}
+\caption{The speaker never sees this candidate menu in the open-word test. The Countries targets are Spain / France on grid 01 and Argentina / Morocco on grid 02.}
+\end{table}
+
+\paragraph{Private item and public word.}
+Let $z_j(h,m)$ denote the logit for the tag of item $j$ under label assignment $m$. Define $\ell(h,m)=z_a(h,m)-z_b(h,m)$. The private contrast is
+\[
+ P=\tfrac{1}{2}\operatorname{mean}_{m}\left[\ell(h_A,m)-\ell(h_B,m)\right].
+\]
+For each word $w$, sum the probabilities of distinct lowercase and initial-capital token sequences followed by the native end-of-turn token, conditional on the assistant prefix \texttt{Clue:}. Denote the sum by $p_E(w\mid h)$. For $\ell_E(h)=\log p_E(w_a\mid h)-\log p_E(w_b\mid h)$, the public score is $S=[\ell_E(h_A)-\ell_E(h_B)]/2$. Neither score measures an unrestricted game outcome. The archive also retains first-subword, word-only and boundary-aware scores. The latter includes an explicit word boundary, which can affect lexical identity as well as formatting.
+
+We average the Countries pairs first and give each of the five topics equal weight. For each eight-head intervention, controls preserve the number of heads per layer and target similar output-projection norms. Rank equals one plus the number of control effects at least as large in the planned direction. These are descriptive ranks among selected groups. They are not calibrated tail probabilities. We count intended top items and label-map stability separately over the twelve individual histories.
+
+\paragraph{Remapping.}
+Use the two permutations seeded 61001 and 61002. Treat the 16 logits as a categorical distribution conditional on a legal letter. Decode both distributions into the same item order before computing $\mathrm{TV}(p,q)=\tfrac12\sum_j |p_j-q_j|$. The stored winner breaks ties in lexicographic coordinate order. An additional comparison permits a shared item in the two sets of tied maxima. A large change can reflect a letter preference, attention to layout or sensitivity to the rendering. The experiment does not isolate these causes.
+
+\paragraph{Controls carried forward.}
+The edit groups come from Study~1. The observed shift of $P$ under doubling is a secondary result. The label-stability and candidate-mass analyses arose after inspection. All target histories remain in the counts. There is no claim of a registered analysis or of a causal circuit specific to game play.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Clean TV}&\multicolumn{2}{c}{Private $P$}&\multicolumn{2}{c}{Target log loss}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Grid & Cue & Labels & Clean & Doubled & Clean & Doubled\\
+\midrule
+\LWPerGridRows
+\bottomrule
+\end{tabular}
+\caption{Change either the cue at fixed labels or all labels at fixed cue. The first two columns average the two corresponding TV distances. Remaining columns average over both maps. Loss uses all 16 items.}
+\end{table}
+
+The two Countries grids use the same language cues and suffix. On grid 01, doubling moves both layouts across the pairwise decision boundary. Grid 02 shows no such switch. The family average gives the two grids half weight each. Comparing one cue change to a complete permutation is a measurement stress test. It cannot isolate the effect of changing just one tag.
+
+\clearpage
+\section{Identification from the saved response bank}
+
+We withhold one topic family at a time. Each family has four histories of each type, giving 16 test histories and 64 training histories. Countries contributes eight histories from each card. The three possible settings have equal prior probability. The matched random knockout is outside the library. Only the private bank has a boost condition. A history has a pair of analyst annotations and a legal roll. There is no secret fixed by a hidden code card in this task.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Setting & First & Gained & Lost & Changed & Mean $p_1$ & Mean $z_1-z_2$ & Reversals\\
+\midrule
+\LWChoiceRows
+\bottomrule
+\end{tabular}
+\caption{Each row covers the same 80 histories. First counts wins by candidate 1. Gained and lost compare that event with clean. Changed counts any change of winning cell. Reversals require a strict change of sign in $z_1-z_2$. Positive scalar temperature scaling cannot reverse that sign.}
+\end{table}
+
+\paragraph{Collection.}
+There are five public draws per history per setting at temperature 0.6 and top-$p$ 0.9. We classify the first line against two six-word lists as first, second, other valid or rejected. The last category includes copied board items. The two lists together cover only 34/400 clean draws and 34/400 XOR-knockout draws. The private task uses a single map seeded 84001. A single forward pass supplies each 16-way distribution. Five categorical samples at temperature 0.6 reuse these logits. Candidate counts in the table use the top logit. The detector uses draws. A repeated draw is not a new history.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Log loss after four queries} & \multicolumn{2}{c}{Adaptive}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Observation & Adaptive & Fixed & Random & Correct at 4 & Loss at 8\\
+\midrule
+\LWSelectionRows
+\bottomrule
+\end{tabular}
+\caption{Original replays. Lower log loss is better. A uniform forecast has loss $\log 3=\LWUniform{}$ at every budget. Merged errors pools rejects and other valid responses. Joint selection spent \LWBoardPicks{} of its first 300 queries on the private branch.}
+\end{table}
+
+\paragraph{Original selector.}
+For each setting, channel and clue type, add $1/2$ count per category to the training draws. Choose the next question type by expected entropy reduction. In each single-channel replay the fixed comparator minimizes expected terminal entropy over 35 four-query allocations fitted on training data. The joint replay instead uses a fixed initial information-gain ranking over eight actions. Its two channels can revisit the same history. There are 75 library sessions per selector (five folds, three conditions, five replicates). Random schedules average 20 orders in the single-channel case and ten in the joint case.
+
+\paragraph{Balanced replay, added after inspection.}
+Choose one history per type uniformly and take one empirical draw per history. For each setting, pool training types and give each history a total count of one across five draws. Add $1/2$ per category. For each topic and setting integrate over the product of the four empirical test distributions exactly, splitting accuracy credit among ties. The same query distribution is used for clue categories, private candidate categories and raw letters. This changes the likelihood and schedule together relative to the original selector. With smoothing 0.1, 0.5 and 1 per letter the raw-letter log losses are \LWLetterWeak{}, \LWLetterLoss{} and \LWLetterStrong{}. The sign relative to uniform depends on smoothing.
+
+\clearpage
+\section{What the transfer fit can determine}
+
+We recorded the last token of clue one at Gemma block 19 and Qwen block 12. Each training vector subtracts the state for a neutral word (\emph{classic}) on the same board. Training uses 64 non-Countries histories. Countries is the only fully excluded family. Each test contrast subtracts two cue-specific changes from the same reference history. The saved states come from open-word prompts. The private test adds the mapped difference to a prompt with letters on the grid.
+
+\paragraph{Two transfer procedures.}
+The public-word experiment used reduced QR bases and within-family shuffling. It failed the native gate, which requires a positive overall contrast and positive results in at least four families. The private follow-up used an SVD of the full cross-covariance and a global row permutation. Its native substitution passed. In each test one shuffled map was evaluated. The differences in prompt, fit and shuffle prevent a direct public-versus-private comparison of transfer.
+
+\paragraph{An ambiguity in the private map.}
+Let $X$ and $Y$ contain centered training rows, and let $Q$ be the fitted $\LWSourceWidth{}\times\LWTargetWidth{}$ matrix with $QQ^\top=I$. Centering 64 observations limits the rank of $X$ to 63. The numerical rank is \LWTrainRank{}. Consequently the orthogonal fit has many completions outside the training span, a standard property of rank-deficient Procrustes problems.\footnote{N.\ Higham, \href{https://nhigham.com/2020/07/28/what-is-the-polar-decomposition/}{What Is the Polar Decomposition?}, 2020.} We can quantify the ambiguity without another forward pass.
+
+Let $\Pi$ project onto the row span of $X$, and let $R=2\Pi-I$. Then $XR=X$ and $R$ is orthogonal. The maps $Q$ and $RQ$ therefore have identical predictions on the centered training rows, with the same fitted scale and output offset. For an unseen row contrast $v$, offsets cancel. Write $f=\|v\Pi\|^2/\|v\|^2$. As right multiplication by $Q$ preserves lengths and inner products,
+\[
+ \cos(vQ,vRQ)=\frac{vQ Q^\top R^\top v^\top}{vv^\top}
+             =\frac{2\|v\Pi\|^2-\|v\|^2}{\|v\|^2}=2f-1.
+\]
+The \emph{same} reflection applies to every test pair. For \LWAngleCount{} of the six contrasts the two vectors form an obtuse angle. This is a statement about proposed interventions. No reflected edit was run through a model.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Test pair & Gemma coverage $f$ & Qwen coverage & Reflected cosine\\
+\midrule
+\LWSpanRows
+\bottomrule
+\end{tabular}
+\caption{Fraction of the squared cue contrast in each model's own centered training span. Only the Gemma column determines the last column. Qwen coverage refers to open-word states, not the separate private recipient.}
+\end{table}
+
+\paragraph{Reconstruction.}
+The archive contains $G=XX^\top$, $vX^\top$ and $\|v\|^2$ for each test pair. Compute $\|v\Pi\|^2=(vX^\top)G^+(Xv^\top)$ using eigenvalues above $10^{-9}$ of the maximum. The Qwen column uses its own analogous inner products. The original QR metadata reports the number of basis columns, which can exceed numerical rank after centering. A future transfer test can compare the partial map restricted to the fitted span with two equally good completions before interpreting cross-model generalization.
+
+\clearpage
+\section{Sequential play and qualification}
+
+\paragraph{Who can vote?}
+A second calibration set gave each informed player a four-clue history containing one obvious outlier. In a twin history the outlier swaps seats with the next clue. A voter writes a short reason first and then chooses among the other three players. Both attempts must yield at least 33 complete responses out of 36. The original set requires 26 correct votes and nine correct majorities out of twelve. At least nine histories must be correct by majority in both layouts, and three of four plausible-clue practice pairs must pass in both directions.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Audience & Original & Twin & Both majorities & Disclosures & Diversity\\
+\midrule
+\LWGateRows
+\bottomrule
+\end{tabular}
+\caption{Votes on the original and twin prompts, rows with both majorities correct, literal secret disclosures in the original reasons, and deals with at least two distinct legal informed clues. A strong aggregate vote count can mask sensitivity to seat order.}
+\end{table}
+
+For public reveal we also require at most three disclosures on each set and successful supportive revotes in both display formats. Self-play adds explicit item lookup and diversity tests. Neither candidate cleared the first stage. The pilot used direct-mode Gemma despite that result. Each seat used a separate context. The prompt told informed voters to look for the worst-fitting clue. This instruction itself can disadvantage an unusual association and reward a duplicate.
+
+\paragraph{What did the Chameleon hear?}
+The archived run used six pilot deals and the first six expansion deals. We place the Chameleon at each of four positions in turn. Every clue generator sees the grid, deck colour, roll and preceding clues. Informed players also see the secret. For the fourth speaker we separately probe private item choices after zero through three clues under one A--P assignment. This prompt omits deck colour. Mean mass on the secret was \LWProgress{}. The top item was correct on \LWCorrect{} of the twelve deals respectively. Aggregate counts hide a change from \emph{The Godfather} to \emph{The Matrix} among the correct deals.
+
+\paragraph{What changes in a replay?}
+The first three words stay fixed. We compare the actual fourth clue, one sampled in advance, one drawn with the topic but no grid, and a copy of the third word. The committed and live branches used different seeds. The boardless branch shared the live seed. Only the final word reaches the three informed voters, each in a separate prompt. The endpoint is their mean probability of accusing player four. A difference in suspicion can arise from word quality alone. None of these judgments estimates a causal effect of moving a player to a different seat.
+
+\paragraph{How is a round scored?}
+Each player seals an accusation and reason before seeing any other submission. Two final ballots share the initial record and display order. One reveals reasons, the other only who accused whom. The dealer's vote resolves a tie. A rescue prompt supplies the grid, roll, spoken clues and final votes, omitting the reasons. It scores board coordinates by column then row. The runner also computes this guess for uncaught players. Only guesses after a catch count toward escapes. The archive retains aggregate outcomes per round, not each ballot or the generated reasons. We cannot reconstruct individual changes of mind.
+
+\paragraph{Protocol departures.}
+The recorded run retained three clues containing \emph{cream} on the \emph{Ice Cream} deal and did not suppress first-ballot disclosures. Sealed accusations and a second ballot are an experimental variant. Direct comparisons with the printed rules or with an audience that cleared the checks require fresh play.
+
+\paragraph{Audit trail.}
+See the companion report in \path{paper/report.pdf}, exact prompts and scoring in \path{docs/protocol.md}, follow-up methods in \path{docs/last-word/README.md}, archived measurements in \path{results/README.md}, and commands in \path{REPRODUCE.md}. Both PDFs use numerical macros generated from the checked-in JSON.
+
+\clearpage
+\section{Selected results from the development studies}
+
+\paragraph{Patching versus scaling.}
+The earlier patching sweep changed a clue activation on histories that passed clean tests. At Qwen block 1, the word and both letters switched in 12/12 directions. At block 19, the word switched with at least one card miss in 7/12. Those blocks were chosen from the same sweep. The head-scaling experiment uses a distinct set of interventions and a separate discovery split. On the earlier paired-key task the Qwen boost raised XOR accuracy from \QwenBaseHeldoutXor{} to \QwenBoostHeldoutXor{}. On semantic clues alone the change was 61/120 to 63/120. Doubling Gemma's own eight top heads reduced its XOR score from 33/48 to 26/48.
+
+\paragraph{The six-roll development screen.}
+The planned reduction in sensitivity of the spoken clue under the XOR-specific knockout ranked 15th of 20 in the intended direction. The private letter contrast increased from \LWCleanP{} to \LWBoostP{} when we doubled the top-XOR group. Across two label maps the intended item won on \LWCleanTargets{} unedited trials and log loss rose from \LWCleanLoss{} to \LWBoostLossNats{} nats under doubling. These are the earlier six rolls with two layouts. The paper uses twelve rolls and four layouts.
+
+\paragraph{Identifying an edit.}
+On a synthetic library with known policies, adaptive selection reached the recovery criterion in a median of \LateOedEigMedian{} rounds and random selection in \LateOedRandMedian{}. On the saved public clue bank four adaptive questions gave worse log loss than random ones (1.210 versus 1.187 nats). In a separate balanced replay, four raw letters identified a setting \LWLabelAccuracy{} of the time. This replay used one labeling. A letter also identified a cell. No result from the interrupted run resolves that confound for the identification task.
+
+\paragraph{Transfer and play.}
+The private cross-model contrast was $\LWGenuineP{}$ versus $\LWShuffledP{}$ for one shuffled map. The pilot caught the Chameleon in \LWCatches{} rounds with public reasons and \LWNamesCatches{} under names alone. Reasons gained \LWFullOnly{} catches and lost \LWNamesOnly{}. Informed voters disclosed the secret in \LWDisclosures{} reasons across \LWDisclosureRounds{} rounds. Copying the third clue reduced average first-ballot suspicion by 43.4 percentage points, with decreases in ten of twelve deals. Changing the clue also changes how well its meaning fits the secret.
+
+\begin{figure}[H]\centering
+\includegraphics[width=.88\linewidth]{echo-replay.pdf}
+\caption{Exploratory replay of the final clue. Each row holds the preceding three words fixed. Neither audience passed the qualification test in section 14. A difference between the original word and a copied word need not be an effect of repetition itself.}
+\end{figure}
+\end{document}

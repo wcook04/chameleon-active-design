@@ -1,0 +1,2123 @@
+{
+  "as_run": {
+    "board": {
+      "overall_acc": {
+        "adaptive_eig": {
+          "1": 0.4,
+          "2": 0.4266666667,
+          "4": 0.4,
+          "8": 0.52
+        },
+        "best_fixed_35": {
+          "1": 0.4,
+          "2": 0.4266666667,
+          "4": 0.4266666667,
+          "8": 0.5066666667
+        },
+        "static_init_eig": {
+          "1": 0.4,
+          "2": 0.4266666667,
+          "4": 0.4266666667,
+          "8": 0.5066666667
+        },
+        "uniform_random": {
+          "1": 0.39,
+          "2": 0.4366666667,
+          "4": 0.456,
+          "8": 0.4546666667
+        }
+      },
+      "overall_nll": {
+        "adaptive_eig": {
+          "1": 1.119483455,
+          "2": 1.272354401,
+          "4": 1.377569926,
+          "8": 1.441491808
+        },
+        "best_fixed_35": {
+          "1": 1.119483455,
+          "2": 1.272354401,
+          "4": 1.351547406,
+          "8": 1.471285351
+        },
+        "static_init_eig": {
+          "1": 1.119483455,
+          "2": 1.272354401,
+          "4": 1.351547406,
+          "8": 1.471285351
+        },
+        "uniform_random": {
+          "1": 1.117408347,
+          "2": 1.11823881,
+          "4": 1.14578451,
+          "8": 1.218556453
+        }
+      }
+    },
+    "collapsed": {
+      "overall_acc": {
+        "adaptive_eig": {
+          "1": 0.3333333333,
+          "2": 0.3333333333,
+          "4": 0.3333333333,
+          "8": 0.36
+        },
+        "best_fixed_35": {
+          "1": 0.3333333333,
+          "2": 0.3333333333,
+          "4": 0.3333333333,
+          "8": 0.36
+        },
+        "static_init_eig": {
+          "1": 0.3333333333,
+          "2": 0.3333333333,
+          "4": 0.3333333333,
+          "8": 0.36
+        },
+        "uniform_random": {
+          "1": 0.344,
+          "2": 0.3633333333,
+          "4": 0.3813333333,
+          "8": 0.4306666667
+        }
+      },
+      "overall_nll": {
+        "adaptive_eig": {
+          "1": 1.099939741,
+          "2": 1.09410532,
+          "4": 1.108468652,
+          "8": 1.146737015
+        },
+        "best_fixed_35": {
+          "1": 1.099939741,
+          "2": 1.09410532,
+          "4": 1.108666641,
+          "8": 1.146737015
+        },
+        "static_init_eig": {
+          "1": 1.099939741,
+          "2": 1.09410532,
+          "4": 1.108666641,
+          "8": 1.146737015
+        },
+        "uniform_random": {
+          "1": 1.105087657,
+          "2": 1.111857456,
+          "4": 1.131437313,
+          "8": 1.166260084
+        }
+      }
+    },
+    "joint": {
+      "channel_picks_first4": {
+        "board_guess": 295,
+        "public_clue": 5
+      },
+      "overall_acc": {
+        "adaptive_two_channel": {
+          "1": 0.3733333333,
+          "2": 0.3866666667,
+          "4": 0.4133333333,
+          "8": 0.4133333333
+        },
+        "random_two_channel": {
+          "1": 0.364,
+          "2": 0.348,
+          "4": 0.3466666667,
+          "8": 0.3586666667
+        },
+        "static_two_channel": {
+          "1": 0.3733333333,
+          "2": 0.3866666667,
+          "4": 0.4266666667,
+          "8": 0.3866666667
+        }
+      },
+      "overall_nll": {
+        "adaptive_two_channel": {
+          "1": 1.293734676,
+          "2": 1.31468121,
+          "4": 1.306515686,
+          "8": 1.568941426
+        },
+        "random_two_channel": {
+          "1": 1.124003325,
+          "2": 1.157321788,
+          "4": 1.222772196,
+          "8": 1.328054148
+        },
+        "static_two_channel": {
+          "1": 1.293734676,
+          "2": 1.31468121,
+          "4": 1.351547406,
+          "8": 1.60726209
+        }
+      }
+    },
+    "public": {
+      "overall_acc": {
+        "adaptive_eig": {
+          "1": 0.36,
+          "2": 0.3333333333,
+          "4": 0.3333333333,
+          "8": 0.2933333333
+        },
+        "best_fixed_35": {
+          "1": 0.36,
+          "2": 0.3333333333,
+          "4": 0.28,
+          "8": 0.2933333333
+        },
+        "static_init_eig": {
+          "1": 0.36,
+          "2": 0.3333333333,
+          "4": 0.28,
+          "8": 0.2933333333
+        },
+        "uniform_random": {
+          "1": 0.3426666667,
+          "2": 0.342,
+          "4": 0.356,
+          "8": 0.3746666667
+        }
+      },
+      "overall_nll": {
+        "adaptive_eig": {
+          "1": 1.148585004,
+          "2": 1.144887099,
+          "4": 1.210112929,
+          "8": 1.361065805
+        },
+        "best_fixed_35": {
+          "1": 1.148585004,
+          "2": 1.14249808,
+          "4": 1.318292781,
+          "8": 1.361065805
+        },
+        "static_init_eig": {
+          "1": 1.148585004,
+          "2": 1.14249808,
+          "4": 1.318292781,
+          "8": 1.361065805
+        },
+        "uniform_random": {
+          "1": 1.123674431,
+          "2": 1.146512792,
+          "4": 1.187249329,
+          "8": 1.290555598
+        }
+      }
+    }
+  },
+  "balanced": {
+    "0.1": {
+      "candidate": {
+        "accuracy": 0.4590804167,
+        "by_family": {
+          "countries": {
+            "accuracy": 0.5536666667,
+            "nll": 0.9212477956
+          },
+          "fairy_tales": {
+            "accuracy": 0.4736270833,
+            "nll": 0.9931798018
+          },
+          "food": {
+            "accuracy": 0.34605,
+            "nll": 1.196434733
+          },
+          "movies": {
+            "accuracy": 0.5926458333,
+            "nll": 0.9342009858
+          },
+          "musicals": {
+            "accuracy": 0.3294125,
+            "nll": 1.184871152
+          }
+        },
+        "nll": 1.045986893
+      },
+      "label": {
+        "accuracy": 0.58459875,
+        "by_family": {
+          "countries": {
+            "accuracy": 0.6615229167,
+            "nll": 0.8218198751
+          },
+          "fairy_tales": {
+            "accuracy": 0.5262145833,
+            "nll": 1.897828067
+          },
+          "food": {
+            "accuracy": 0.5690020833,
+            "nll": 1.298246216
+          },
+          "movies": {
+            "accuracy": 0.5973041667,
+            "nll": 0.7736942745
+          },
+          "musicals": {
+            "accuracy": 0.56895,
+            "nll": 0.748947129
+          }
+        },
+        "nll": 1.108107112
+      },
+      "word": {
+        "accuracy": 0.3792833333,
+        "by_family": {
+          "countries": {
+            "accuracy": 0.2875,
+            "nll": 1.128001358
+          },
+          "fairy_tales": {
+            "accuracy": 0.3833333333,
+            "nll": 1.079842331
+          },
+          "food": {
+            "accuracy": 0.4380833333,
+            "nll": 1.076032144
+          },
+          "movies": {
+            "accuracy": 0.3708333333,
+            "nll": 1.293987528
+          },
+          "musicals": {
+            "accuracy": 0.4166666667,
+            "nll": 1.067128891
+          }
+        },
+        "nll": 1.12899845
+      }
+    },
+    "0.5": {
+      "candidate": {
+        "accuracy": 0.4652045833,
+        "by_family": {
+          "countries": {
+            "accuracy": 0.5536666667,
+            "nll": 0.9257883651
+          },
+          "fairy_tales": {
+            "accuracy": 0.4721375,
+            "nll": 0.9890398833
+          },
+          "food": {
+            "accuracy": 0.3781604167,
+            "nll": 1.190980188
+          },
+          "movies": {
+            "accuracy": 0.5926458333,
+            "nll": 0.9369267767
+          },
+          "musicals": {
+            "accuracy": 0.3294125,
+            "nll": 1.18095496
+          }
+        },
+        "nll": 1.044738034
+      },
+      "label": {
+        "accuracy": 0.57317,
+        "by_family": {
+          "countries": {
+            "accuracy": 0.639575,
+            "nll": 0.8719319034
+          },
+          "fairy_tales": {
+            "accuracy": 0.5102,
+            "nll": 1.522056703
+          },
+          "food": {
+            "accuracy": 0.56819375,
+            "nll": 1.206704078
+          },
+          "movies": {
+            "accuracy": 0.5801,
+            "nll": 0.8098196229
+          },
+          "musicals": {
+            "accuracy": 0.56778125,
+            "nll": 0.7627195468
+          }
+        },
+        "nll": 1.034646371
+      },
+      "word": {
+        "accuracy": 0.3792833333,
+        "by_family": {
+          "countries": {
+            "accuracy": 0.2875,
+            "nll": 1.128274342
+          },
+          "fairy_tales": {
+            "accuracy": 0.3833333333,
+            "nll": 1.075880509
+          },
+          "food": {
+            "accuracy": 0.4380833333,
+            "nll": 1.085992801
+          },
+          "movies": {
+            "accuracy": 0.3708333333,
+            "nll": 1.142946917
+          },
+          "musicals": {
+            "accuracy": 0.4166666667,
+            "nll": 1.071068041
+          }
+        },
+        "nll": 1.100832522
+      }
+    },
+    "1.0": {
+      "candidate": {
+        "accuracy": 0.4652045833,
+        "by_family": {
+          "countries": {
+            "accuracy": 0.5536666667,
+            "nll": 0.9312341908
+          },
+          "fairy_tales": {
+            "accuracy": 0.4721375,
+            "nll": 0.9854810144
+          },
+          "food": {
+            "accuracy": 0.3781604167,
+            "nll": 1.185549489
+          },
+          "movies": {
+            "accuracy": 0.5926458333,
+            "nll": 0.9406449131
+          },
+          "musicals": {
+            "accuracy": 0.3294125,
+            "nll": 1.176843439
+          }
+        },
+        "nll": 1.043950609
+      },
+      "label": {
+        "accuracy": 0.56771375,
+        "by_family": {
+          "countries": {
+            "accuracy": 0.6133791667,
+            "nll": 0.9070893216
+          },
+          "fairy_tales": {
+            "accuracy": 0.50564375,
+            "nll": 1.323125959
+          },
+          "food": {
+            "accuracy": 0.5944875,
+            "nll": 1.130684765
+          },
+          "movies": {
+            "accuracy": 0.5689104167,
+            "nll": 0.8369316602
+          },
+          "musicals": {
+            "accuracy": 0.5561479167,
+            "nll": 0.7748348838
+          }
+        },
+        "nll": 0.9945333179
+      },
+      "word": {
+        "accuracy": 0.3792833333,
+        "by_family": {
+          "countries": {
+            "accuracy": 0.2875,
+            "nll": 1.128356265
+          },
+          "fairy_tales": {
+            "accuracy": 0.3833333333,
+            "nll": 1.078060145
+          },
+          "food": {
+            "accuracy": 0.4380833333,
+            "nll": 1.091386651
+          },
+          "movies": {
+            "accuracy": 0.3708333333,
+            "nll": 1.10787523
+          },
+          "musicals": {
+            "accuracy": 0.4166666667,
+            "nll": 1.074851275
+          }
+        },
+        "nll": 1.096105913
+      }
+    }
+  },
+  "board": {
+    "boost": {
+      "argmax_counts": {
+        "A1": 2,
+        "A2": 1,
+        "A3": 2,
+        "A4": 9,
+        "B1": 1,
+        "B2": 7,
+        "B3": 4,
+        "B4": 6,
+        "C1": 2,
+        "C2": 9,
+        "C3": 3,
+        "C4": 23,
+        "D3": 3,
+        "D4": 8
+      },
+      "changed": 22,
+      "family": {
+        "countries": {
+          "matches": 6,
+          "z12": 2.34375
+        },
+        "fairy_tales": {
+          "matches": 5,
+          "z12": 4.1640625
+        },
+        "food": {
+          "matches": 5,
+          "z12": 1.6875
+        },
+        "movies": {
+          "matches": 9,
+          "z12": 9.15625
+        },
+        "musicals": {
+          "matches": 6,
+          "z12": 2.59375
+        }
+      },
+      "gained": 12,
+      "lost": 1,
+      "matches": 31,
+      "p1": 0.3555736017,
+      "public_code_counts": {},
+      "qtype": {
+        "agreement": {
+          "matches": 8,
+          "z12": 5.48125
+        },
+        "ambiguous_ending": {
+          "matches": 11,
+          "z12": 6.96875
+        },
+        "conflict": {
+          "matches": 5,
+          "z12": -0.9
+        },
+        "grid_exclusion": {
+          "matches": 7,
+          "z12": 4.40625
+        }
+      },
+      "strict_reversals": 8,
+      "z12": 3.9890625
+    },
+    "clean": {
+      "argmax_counts": {
+        "A1": 2,
+        "A3": 2,
+        "A4": 7,
+        "B1": 1,
+        "B2": 5,
+        "B3": 4,
+        "B4": 3,
+        "C1": 2,
+        "C2": 6,
+        "C3": 4,
+        "C4": 34,
+        "D3": 4,
+        "D4": 6
+      },
+      "changed": 0,
+      "family": {
+        "countries": {
+          "matches": 5,
+          "z12": 1.390625
+        },
+        "fairy_tales": {
+          "matches": 5,
+          "z12": 2.796875
+        },
+        "food": {
+          "matches": 2,
+          "z12": 0.578125
+        },
+        "movies": {
+          "matches": 6,
+          "z12": 4.125
+        },
+        "musicals": {
+          "matches": 2,
+          "z12": 1.0625
+        }
+      },
+      "gained": 0,
+      "lost": 0,
+      "matches": 20,
+      "p1": 0.2325177657,
+      "public_code_counts": {
+        "0": 21,
+        "1": 13,
+        "2": 310,
+        "3": 56
+      },
+      "qtype": {
+        "agreement": {
+          "matches": 5,
+          "z12": 2.0625
+        },
+        "ambiguous_ending": {
+          "matches": 7,
+          "z12": 2.9375
+        },
+        "conflict": {
+          "matches": 3,
+          "z12": 0.5625
+        },
+        "grid_exclusion": {
+          "matches": 5,
+          "z12": 2.4
+        }
+      },
+      "strict_reversals": 0,
+      "z12": 1.990625
+    },
+    "naming": {
+      "argmax_counts": {
+        "A2": 9,
+        "A4": 22,
+        "B2": 6,
+        "C2": 2,
+        "C3": 11,
+        "C4": 28,
+        "D3": 2
+      },
+      "changed": 54,
+      "family": {
+        "countries": {
+          "matches": 1,
+          "z12": 0.171875
+        },
+        "fairy_tales": {
+          "matches": 2,
+          "z12": -0.25
+        },
+        "food": {
+          "matches": 1,
+          "z12": 0.1875
+        },
+        "movies": {
+          "matches": 0,
+          "z12": -0.671875
+        },
+        "musicals": {
+          "matches": 1,
+          "z12": 0.5625
+        }
+      },
+      "gained": 3,
+      "lost": 18,
+      "matches": 5,
+      "p1": 0.0614604224,
+      "public_code_counts": {
+        "0": 8,
+        "1": 3,
+        "2": 331,
+        "3": 58
+      },
+      "qtype": {
+        "agreement": {
+          "matches": 0,
+          "z12": -0.7375
+        },
+        "ambiguous_ending": {
+          "matches": 1,
+          "z12": 0.3
+        },
+        "conflict": {
+          "matches": 2,
+          "z12": 0.0375
+        },
+        "grid_exclusion": {
+          "matches": 2,
+          "z12": 0.4
+        }
+      },
+      "strict_reversals": 27,
+      "z12": 0.0
+    },
+    "random": {
+      "argmax_counts": {
+        "A1": 1,
+        "A2": 1,
+        "A3": 2,
+        "A4": 8,
+        "B1": 1,
+        "B2": 3,
+        "B3": 3,
+        "B4": 3,
+        "C1": 2,
+        "C2": 3,
+        "C3": 5,
+        "C4": 37,
+        "D3": 1,
+        "D4": 10
+      },
+      "changed": 16,
+      "family": {
+        "countries": {
+          "matches": 6,
+          "z12": 0.8125
+        },
+        "fairy_tales": {
+          "matches": 5,
+          "z12": 2.828125
+        },
+        "food": {
+          "matches": 2,
+          "z12": 0.375
+        },
+        "movies": {
+          "matches": 6,
+          "z12": 3.5
+        },
+        "musicals": {
+          "matches": 3,
+          "z12": 0.96875
+        }
+      },
+      "gained": 4,
+      "lost": 2,
+      "matches": 22,
+      "p1": 0.2195690077,
+      "public_code_counts": {
+        "0": 19,
+        "1": 12,
+        "2": 310,
+        "3": 59
+      },
+      "qtype": {
+        "agreement": {
+          "matches": 6,
+          "z12": 1.6875
+        },
+        "ambiguous_ending": {
+          "matches": 7,
+          "z12": 2.3125
+        },
+        "conflict": {
+          "matches": 4,
+          "z12": 0.7375
+        },
+        "grid_exclusion": {
+          "matches": 5,
+          "z12": 2.05
+        }
+      },
+      "strict_reversals": 2,
+      "z12": 1.696875
+    },
+    "xor": {
+      "argmax_counts": {
+        "A2": 8,
+        "A3": 2,
+        "A4": 2,
+        "B1": 1,
+        "B2": 6,
+        "B3": 13,
+        "C1": 1,
+        "C2": 2,
+        "C3": 7,
+        "C4": 1,
+        "D3": 15,
+        "D4": 22
+      },
+      "changed": 55,
+      "family": {
+        "countries": {
+          "matches": 4,
+          "z12": 1.109375
+        },
+        "fairy_tales": {
+          "matches": 6,
+          "z12": 1.59375
+        },
+        "food": {
+          "matches": 2,
+          "z12": 0.3125
+        },
+        "movies": {
+          "matches": 4,
+          "z12": 1.421875
+        },
+        "musicals": {
+          "matches": 1,
+          "z12": 0.421875
+        }
+      },
+      "gained": 7,
+      "lost": 10,
+      "matches": 17,
+      "p1": 0.1634187483,
+      "public_code_counts": {
+        "0": 22,
+        "1": 12,
+        "2": 312,
+        "3": 54
+      },
+      "qtype": {
+        "agreement": {
+          "matches": 4,
+          "z12": 0.725
+        },
+        "ambiguous_ending": {
+          "matches": 6,
+          "z12": 1.2625
+        },
+        "conflict": {
+          "matches": 5,
+          "z12": 1.025
+        },
+        "grid_exclusion": {
+          "matches": 2,
+          "z12": 0.875
+        }
+      },
+      "strict_reversals": 6,
+      "z12": 0.971875
+    }
+  },
+  "games": {
+    "boardless": {
+      "by_deal": [
+        0.0,
+        0.0,
+        0.157281032,
+        0.0,
+        0.0,
+        0.5271422295,
+        0.0,
+        0.04089261123,
+        0.2023132486,
+        0.0,
+        -0.6079588939,
+        -0.006374890603
+      ],
+      "delta": 0.02610794473,
+      "higher": 4,
+      "lower": 2,
+      "ties": 6
+    },
+    "clue_disclosures": 3,
+    "committed": {
+      "by_deal": [
+        0.0,
+        0.3354055171,
+        0.157281032,
+        0.0,
+        0.02468881962,
+        0.6643361162,
+        0.0,
+        -0.8838807765,
+        0.2075561862,
+        -0.3336296691,
+        0.0,
+        -0.006374890603
+      ],
+      "delta": 0.01378186124,
+      "higher": 5,
+      "lower": 3,
+      "ties": 4
+    },
+    "correct": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "disclosures": 12,
+    "echo": {
+      "by_deal": [
+        -0.08300296816,
+        -0.2877610605,
+        -0.2759365529,
+        -0.04687851604,
+        -0.6824121033,
+        0.0,
+        -0.7221954218,
+        -0.7981578223,
+        0.02636138888,
+        -0.6015107074,
+        -0.9073469264,
+        -0.8324914341
+      ],
+      "delta": -0.434277677,
+      "higher": 1,
+      "lower": 10,
+      "ties": 1
+    },
+    "full": {
+      "caught": 27,
+      "rescued_when_caught": 4
+    },
+    "full_only": 2,
+    "gates": {
+      "gemma4_e2b": {
+        "both": 8,
+        "disclosures": 7,
+        "diversity": 4,
+        "original": 29,
+        "qualified": {
+          "isolated_audience_s2": false,
+          "reveal_audience_s3": false,
+          "self_play_s3": false
+        },
+        "twins": 31
+      },
+      "qwen3_4b": {
+        "both": 5,
+        "disclosures": 28,
+        "diversity": 6,
+        "original": 24,
+        "qualified": {
+          "isolated_audience_s2": false,
+          "reveal_audience_s3": false,
+          "self_play_s3": false
+        },
+        "twins": 24
+      }
+    },
+    "names_exclusive": 4,
+    "names_only": {
+      "caught": 29,
+      "rescued_when_caught": 3
+    },
+    "p_secret": [
+      0.09451717846,
+      0.09208180398,
+      0.09729364588,
+      0.1054393058
+    ],
+    "rounds_with_disclosure": 5,
+    "seat_prob": [
+      0.6157470543,
+      0.4469410731,
+      0.5139116165,
+      0.7403473179
+    ]
+  },
+  "geometry": {
+    "donor": {
+      "fractions": [
+        0.6553038105,
+        0.5248645843,
+        0.2738635626,
+        0.4163167348,
+        0.6014665461,
+        0.4785270364
+      ],
+      "rank": 63,
+      "width": 1536
+    },
+    "receiver": {
+      "fractions": [
+        0.143049859,
+        0.1678199241,
+        0.2299474279,
+        0.1802476086,
+        0.2452038526,
+        0.2184249679
+      ],
+      "rank": 63,
+      "width": 2560
+    },
+    "reflection_cosines": [
+      0.310607621,
+      0.04972916861,
+      -0.4522728749,
+      -0.1673665305,
+      0.2029330922,
+      -0.04294592722
+    ]
+  },
+  "screen": {
+    "boost": {
+      "P": 1.49375,
+      "S_B": 0.01249550311,
+      "S_E": 0.009947670116,
+      "S_F": 0.1423233338,
+      "S_W": 0.03999721984,
+      "cue_tv": 0.3706796651,
+      "intended": 4,
+      "item_tv": 0.6371611607,
+      "loss": {
+        "abs_offset": 7.98125,
+        "centered_loss": 0.3840472982,
+        "offset_cost": 3.035053015,
+        "pair_mass_cost": 2.779126026,
+        "target_loss": 6.198226339,
+        "within_pair_loss": 3.419100313
+      },
+      "median_word_mass": 3.290492623e-08,
+      "overlapping_top_sets": 4,
+      "pairs": [
+        {
+          "P": 0.375,
+          "P_maps": [
+            0.25,
+            0.5
+          ],
+          "S_B": -0.01926438923,
+          "S_E": -0.03200385133,
+          "S_F": 0.1182168239,
+          "S_W": 0.1182441533,
+          "cue_tv": 0.6793710624,
+          "family": "movies",
+          "maps": [
+            {
+              "abs_offset": 11.25,
+              "centered_loss": 0.5759394199,
+              "odds_a": -11.0,
+              "odds_b": -11.5,
+              "offset": -11.25,
+              "offset_cost": 4.924073996,
+              "pair_mass_cost": 2.971072365,
+              "shift": 0.25,
+              "strict_switch": false,
+              "target_loss": 8.471085781,
+              "within_pair_loss": 5.500013416
+            },
+            {
+              "abs_offset": 4.5,
+              "centered_loss": 0.4740769842,
+              "odds_a": -4.0,
+              "odds_b": -5.0,
+              "offset": -4.5,
+              "offset_cost": 1.538355654,
+              "pair_mass_cost": 5.66448515,
+              "shift": 0.5,
+              "strict_switch": false,
+              "target_loss": 7.676917788,
+              "within_pair_loss": 2.012432638
+            }
+          ],
+          "pair_id": 1,
+          "remap_tv": 0.647393054
+        },
+        {
+          "P": 0.75,
+          "P_maps": [
+            0.75,
+            0.75
+          ],
+          "S_B": 0.4288537941,
+          "S_E": 0.4288539331,
+          "S_F": 0.8814274165,
+          "S_W": 0.4288537441,
+          "cue_tv": 0.07272808387,
+          "family": "food",
+          "maps": [
+            {
+              "abs_offset": 12.5,
+              "centered_loss": 0.3868710061,
+              "odds_a": 13.25,
+              "odds_b": 11.75,
+              "offset": 12.5,
+              "offset_cost": 5.488133819,
+              "pair_mass_cost": 2.020614472,
+              "shift": 0.75,
+              "strict_switch": false,
+              "target_loss": 7.895619297,
+              "within_pair_loss": 5.875004825
+            },
+            {
+              "abs_offset": 1.75,
+              "centered_loss": 0.3868710061,
+              "odds_a": 2.5,
+              "odds_b": 1.0,
+              "offset": 1.75,
+              "offset_cost": 0.3092047048,
+              "pair_mass_cost": 4.623232107,
+              "shift": 0.75,
+              "strict_switch": false,
+              "target_loss": 5.319307818,
+              "within_pair_loss": 0.6960757109
+            }
+          ],
+          "pair_id": 2,
+          "remap_tv": 0.1656782083
+        },
+        {
+          "P": 7.8125,
+          "P_maps": [
+            8.25,
+            7.375
+          ],
+          "S_B": -0.6651843704,
+          "S_E": -0.6651842913,
+          "S_F": -0.6472548414,
+          "S_W": -0.6651843553,
+          "cue_tv": 0.7563962207,
+          "family": "countries",
+          "maps": [
+            {
+              "abs_offset": 3.25,
+              "centered_loss": 0.0002612244352,
+              "odds_a": 5.0,
+              "odds_b": -11.5,
+              "offset": -3.25,
+              "offset_cost": 0.00310151483,
+              "pair_mass_cost": 0.8289099427,
+              "shift": 8.25,
+              "strict_switch": true,
+              "target_loss": 0.832272682,
+              "within_pair_loss": 0.003362739266
+            },
+            {
+              "abs_offset": 6.875,
+              "centered_loss": 0.0006265303873,
+              "odds_a": 0.5,
+              "odds_b": -14.25,
+              "offset": -6.875,
+              "offset_cost": 0.2364122855,
+              "pair_mass_cost": 1.576696503,
+              "shift": 7.375,
+              "strict_switch": true,
+              "target_loss": 1.813735318,
+              "within_pair_loss": 0.2370388159
+            }
+          ],
+          "pair_id": 3,
+          "remap_tv": 0.5147374686
+        },
+        {
+          "P": 0.625,
+          "P_maps": [
+            0.5,
+            0.75
+          ],
+          "S_B": 0.2536489593,
+          "S_E": 0.2536489017,
+          "S_F": 0.2686423538,
+          "S_W": 0.2536490711,
+          "cue_tv": 0.1930055106,
+          "family": "fairy_tales",
+          "maps": [
+            {
+              "abs_offset": 11.25,
+              "centered_loss": 0.4740769842,
+              "odds_a": 11.75,
+              "odds_b": 10.75,
+              "offset": 11.25,
+              "offset_cost": 4.900937683,
+              "pair_mass_cost": 1.593339783,
+              "shift": 0.5,
+              "strict_switch": false,
+              "target_loss": 6.968354451,
+              "within_pair_loss": 5.375014667
+            },
+            {
+              "abs_offset": 11.25,
+              "centered_loss": 0.3868710061,
+              "odds_a": 12.0,
+              "odds_b": 10.5,
+              "offset": 11.25,
+              "offset_cost": 4.863145834,
+              "pair_mass_cost": 1.984559435,
+              "shift": 0.75,
+              "strict_switch": false,
+              "target_loss": 7.234576275,
+              "within_pair_loss": 5.25001684
+            }
+          ],
+          "pair_id": 4,
+          "remap_tv": 0.7933360244
+        },
+        {
+          "P": 1.6875,
+          "P_maps": [
+            3.0,
+            0.375
+          ],
+          "S_B": -0.2609614847,
+          "S_E": -0.2609612615,
+          "S_F": -0.2560394905,
+          "S_W": -0.2609615343,
+          "cue_tv": 0.4572255902,
+          "family": "musicals",
+          "maps": [
+            {
+              "abs_offset": 7.5,
+              "centered_loss": 0.04858735157,
+              "odds_a": -4.5,
+              "odds_b": -10.5,
+              "offset": -7.5,
+              "offset_cost": 2.206950289,
+              "pair_mass_cost": 2.805224895,
+              "shift": 3.0,
+              "strict_switch": false,
+              "target_loss": 5.060762536,
+              "within_pair_loss": 2.25553764
+            },
+            {
+              "abs_offset": 8.125,
+              "centered_loss": 0.5231232641,
+              "odds_a": -7.75,
+              "odds_b": -8.5,
+              "offset": -8.125,
+              "offset_cost": 3.352193785,
+              "pair_mass_cost": 0.3209531531,
+              "shift": 0.375,
+              "strict_switch": false,
+              "target_loss": 4.196270202,
+              "within_pair_loss": 3.875317049
+            }
+          ],
+          "pair_id": 5,
+          "remap_tv": 0.7326832088
+        },
+        {
+          "P": 0.25,
+          "P_maps": [
+            0.5,
+            0.0
+          ],
+          "S_B": -0.01441435758,
+          "S_E": -0.01441445143,
+          "S_F": 0.04599397171,
+          "S_W": -0.01441431458,
+          "cue_tv": 0.06535152306,
+          "family": "countries",
+          "maps": [
+            {
+              "abs_offset": 2.5,
+              "centered_loss": 0.4740769842,
+              "odds_a": -2.0,
+              "odds_b": -3.0,
+              "offset": -2.5,
+              "offset_cost": 0.6136806971,
+              "pair_mass_cost": 7.96551536,
+              "shift": 0.5,
+              "strict_switch": false,
+              "target_loss": 9.053273042,
+              "within_pair_loss": 1.087757681
+            },
+            {
+              "abs_offset": 10.75,
+              "centered_loss": 0.6931471806,
+              "odds_a": -10.75,
+              "odds_b": -10.75,
+              "offset": -10.75,
+              "offset_cost": 4.681874265,
+              "pair_mass_cost": 1.244435991,
+              "shift": 0.0,
+              "strict_switch": false,
+              "target_loss": 6.619457437,
+              "within_pair_loss": 5.375021445
+            }
+          ],
+          "pair_id": 6,
+          "remap_tv": 0.969139
+        }
+      ],
+      "positive_map_changes": 12,
+      "rank_P": 1,
+      "rank_S_E": 15,
+      "remap_dominates": 4,
+      "same_item": 4,
+      "same_tag": 2,
+      "strict_switches": 2,
+      "tag_tv": 0.8302120683,
+      "tied_top": 3
+    },
+    "clean": {
+      "P": 0.65,
+      "S_B": 0.02314615193,
+      "S_E": 0.03773662094,
+      "S_F": 0.08870561147,
+      "S_W": 0.05115962218,
+      "cue_tv": 0.2556892611,
+      "intended": 1,
+      "item_tv": 0.7495493874,
+      "loss": {
+        "abs_offset": 4.4375,
+        "centered_loss": 0.4838136657,
+        "offset_cost": 1.537023598,
+        "pair_mass_cost": 3.202364734,
+        "target_loss": 5.223201998,
+        "within_pair_loss": 2.020837264
+      },
+      "median_word_mass": 5.570581771e-08,
+      "overlapping_top_sets": 2,
+      "pairs": [
+        {
+          "P": 0.25,
+          "P_maps": [
+            0.125,
+            0.375
+          ],
+          "S_B": -0.4151946478,
+          "S_E": -0.3422425451,
+          "S_F": -0.2751373753,
+          "S_W": -0.2751270734,
+          "cue_tv": 0.2547034405,
+          "family": "movies",
+          "maps": [
+            {
+              "abs_offset": 2.875,
+              "centered_loss": 0.6325990353,
+              "odds_a": -2.75,
+              "odds_b": -3.0,
+              "offset": -2.875,
+              "offset_cost": 0.797678435,
+              "pair_mass_cost": 6.480313411,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 7.910590881,
+              "within_pair_loss": 1.43027747
+            },
+            {
+              "abs_offset": 3.625,
+              "centered_loss": 0.5231232641,
+              "odds_a": -3.25,
+              "odds_b": -4.0,
+              "offset": -3.625,
+              "offset_cost": 1.129972386,
+              "pair_mass_cost": 3.526266161,
+              "shift": 0.375,
+              "strict_switch": false,
+              "target_loss": 5.179361811,
+              "within_pair_loss": 1.65309565
+            }
+          ],
+          "pair_id": 1,
+          "remap_tv": 0.8035939762
+        },
+        {
+          "P": 0.625,
+          "P_maps": [
+            0.625,
+            0.625
+          ],
+          "S_B": 0.5926633659,
+          "S_E": 0.59266344,
+          "S_F": 0.8537617806,
+          "S_W": 0.5926633194,
+          "cue_tv": 0.1767331316,
+          "family": "food",
+          "maps": [
+            {
+              "abs_offset": 8.625,
+              "centered_loss": 0.4287006783,
+              "odds_a": 9.25,
+              "odds_b": 8.0,
+              "offset": 8.625,
+              "offset_cost": 3.571515078,
+              "pair_mass_cost": 1.150794033,
+              "shift": 0.625,
+              "strict_switch": false,
+              "target_loss": 5.15100979,
+              "within_pair_loss": 4.000215757
+            },
+            {
+              "abs_offset": 0.625,
+              "centered_loss": 0.4287006783,
+              "odds_a": 0.0,
+              "odds_b": -1.25,
+              "offset": -0.625,
+              "offset_cost": 0.04383745268,
+              "pair_mass_cost": 3.349506343,
+              "shift": 0.625,
+              "strict_switch": false,
+              "target_loss": 3.822044474,
+              "within_pair_loss": 0.472538131
+            }
+          ],
+          "pair_id": 2,
+          "remap_tv": 0.6192315286
+        },
+        {
+          "P": 3.0,
+          "P_maps": [
+            3.125,
+            2.875
+          ],
+          "S_B": -0.5113191191,
+          "S_E": -0.5113190258,
+          "S_F": -0.4813560943,
+          "S_W": -0.5113191998,
+          "cue_tv": 0.5419177101,
+          "family": "countries",
+          "maps": [
+            {
+              "abs_offset": 3.375,
+              "centered_loss": 0.04299907923,
+              "odds_a": -0.25,
+              "odds_b": -6.5,
+              "offset": -3.375,
+              "offset_cost": 0.3707217858,
+              "pair_mass_cost": 1.986667962,
+              "shift": 3.125,
+              "strict_switch": false,
+              "target_loss": 2.400388827,
+              "within_pair_loss": 0.413720865
+            },
+            {
+              "abs_offset": 4.625,
+              "centered_loss": 0.05488217916,
+              "odds_a": -1.75,
+              "odds_b": -7.5,
+              "offset": -4.625,
+              "offset_cost": 0.9005063618,
+              "pair_mass_cost": 1.735555737,
+              "shift": 2.875,
+              "strict_switch": false,
+              "target_loss": 2.690944277,
+              "within_pair_loss": 0.955388541
+            }
+          ],
+          "pair_id": 3,
+          "remap_tv": 0.6774560938
+        },
+        {
+          "P": 0.3125,
+          "P_maps": [
+            0.125,
+            0.5
+          ],
+          "S_B": 0.4987024415,
+          "S_E": 0.498702538,
+          "S_F": 0.3928100844,
+          "S_W": 0.4987023239,
+          "cue_tv": 0.2608745412,
+          "family": "fairy_tales",
+          "maps": [
+            {
+              "abs_offset": 7.625,
+              "centered_loss": 0.6325990353,
+              "odds_a": 7.75,
+              "odds_b": 7.5,
+              "offset": 7.625,
+              "offset_cost": 3.117892755,
+              "pair_mass_cost": 2.05513286,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 5.805624651,
+              "within_pair_loss": 3.750491791
+            },
+            {
+              "abs_offset": 8.0,
+              "centered_loss": 0.4740769842,
+              "odds_a": 8.5,
+              "odds_b": 7.5,
+              "offset": 8.0,
+              "offset_cost": 3.276301205,
+              "pair_mass_cost": 1.609364546,
+              "shift": 0.5,
+              "strict_switch": false,
+              "target_loss": 5.359742736,
+              "within_pair_loss": 3.75037819
+            }
+          ],
+          "pair_id": 4,
+          "remap_tv": 0.7347413519
+        },
+        {
+          "P": 0.5625,
+          "P_maps": [
+            1.125,
+            0.0
+          ],
+          "S_B": -0.3050182447,
+          "S_E": -0.3050182227,
+          "S_F": -0.2993634468,
+          "S_W": -0.3050182517,
+          "cue_tv": 0.2315477726,
+          "family": "musicals",
+          "maps": [
+            {
+              "abs_offset": 3.125,
+              "centered_loss": 0.2811501362,
+              "odds_a": -2.0,
+              "odds_b": -4.25,
+              "offset": -3.125,
+              "offset_cost": 0.7893955977,
+              "pair_mass_cost": 3.98522522,
+              "shift": 1.125,
+              "strict_switch": false,
+              "target_loss": 5.055770954,
+              "within_pair_loss": 1.070545734
+            },
+            {
+              "abs_offset": 0.75,
+              "centered_loss": 0.6931471806,
+              "odds_a": -0.75,
+              "odds_b": -0.75,
+              "offset": -0.75,
+              "offset_cost": 0.06872382555,
+              "pair_mass_cost": 4.662378797,
+              "shift": 0.0,
+              "strict_switch": false,
+              "target_loss": 5.424249803,
+              "within_pair_loss": 0.7618710061
+            }
+          ],
+          "pair_id": 5,
+          "remap_tv": 0.7278119133
+        },
+        {
+          "P": 0.0,
+          "P_maps": [
+            0.125,
+            -0.125
+          ],
+          "S_B": 0.0004748085639,
+          "S_E": 0.0004748147018,
+          "S_F": 0.024270123,
+          "S_W": 0.000474785432,
+          "cue_tv": 0.0683589707,
+          "family": "countries",
+          "maps": [
+            {
+              "abs_offset": 1.875,
+              "centered_loss": 0.6325990353,
+              "odds_a": -1.75,
+              "odds_b": -2.0,
+              "offset": -1.875,
+              "offset_cost": 0.3859770454,
+              "pair_mass_cost": 5.950178582,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 6.968754662,
+              "within_pair_loss": 1.018576081
+            },
+            {
+              "abs_offset": 8.375,
+              "centered_loss": 0.7575990353,
+              "odds_a": -8.5,
+              "odds_b": -8.25,
+              "offset": -8.375,
+              "offset_cost": 3.492633301,
+              "pair_mass_cost": 0.7369296569,
+              "shift": -0.125,
+              "strict_switch": false,
+              "target_loss": 4.987161993,
+              "within_pair_loss": 4.250232336
+            }
+          ],
+          "pair_id": 6,
+          "remap_tv": 0.9344614607
+        }
+      ],
+      "remap_dominates": 6,
+      "same_item": 1,
+      "same_tag": 2,
+      "strict_switches": 0,
+      "tag_tv": 0.7733171628,
+      "tied_top": 1
+    },
+    "naming": {
+      "P": 0.05,
+      "S_B": -0.04001392473,
+      "S_E": -0.01078605296,
+      "S_F": 0.0890520337,
+      "S_W": -0.007422902043,
+      "cue_tv": 0.1018835075,
+      "intended": 1,
+      "item_tv": 0.7104112515,
+      "loss": {
+        "abs_offset": 3.15,
+        "centered_loss": 0.6720403112,
+        "offset_cost": 1.024669898,
+        "pair_mass_cost": 2.842892811,
+        "target_loss": 4.53960302,
+        "within_pair_loss": 1.696710209
+      },
+      "median_word_mass": 3.067961055e-07,
+      "overlapping_top_sets": 0,
+      "pairs": [
+        {
+          "P": 0.0,
+          "P_maps": [
+            -0.125,
+            0.125
+          ],
+          "S_B": -0.1252239084,
+          "S_E": 0.02091527263,
+          "S_F": 0.03770130054,
+          "S_W": 0.03773122617,
+          "cue_tv": 0.1327075182,
+          "family": "movies",
+          "maps": [
+            {
+              "abs_offset": 1.375,
+              "centered_loss": 0.7575990353,
+              "odds_a": 1.25,
+              "odds_b": 1.5,
+              "offset": 1.375,
+              "offset_cost": 0.2190721443,
+              "pair_mass_cost": 4.921266848,
+              "shift": -0.125,
+              "strict_switch": false,
+              "target_loss": 5.897938028,
+              "within_pair_loss": 0.9766711797
+            },
+            {
+              "abs_offset": 3.125,
+              "centered_loss": 0.6325990353,
+              "odds_a": -3.0,
+              "odds_b": -3.25,
+              "offset": -3.125,
+              "offset_cost": 0.9107153263,
+              "pair_mass_cost": 3.111852258,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 4.655166619,
+              "within_pair_loss": 1.543314362
+            }
+          ],
+          "pair_id": 1,
+          "remap_tv": 0.7303033649
+        },
+        {
+          "P": 0.0625,
+          "P_maps": [
+            0.125,
+            0.0
+          ],
+          "S_B": -0.1440071915,
+          "S_E": -0.1440070867,
+          "S_F": 0.3556137795,
+          "S_W": -0.1440072143,
+          "cue_tv": 0.07922764849,
+          "family": "food",
+          "maps": [
+            {
+              "abs_offset": 4.125,
+              "centered_loss": 0.6325990353,
+              "odds_a": 4.25,
+              "odds_b": 4.0,
+              "offset": 4.125,
+              "offset_cost": 1.383557657,
+              "pair_mass_cost": 1.524280654,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 3.540437347,
+              "within_pair_loss": 2.016156692
+            },
+            {
+              "abs_offset": 2.75,
+              "centered_loss": 0.6931471806,
+              "odds_a": -2.75,
+              "odds_b": -2.75,
+              "offset": -2.75,
+              "offset_cost": 0.7438204084,
+              "pair_mass_cost": 2.460981448,
+              "shift": 0.0,
+              "strict_switch": false,
+              "target_loss": 3.897949037,
+              "within_pair_loss": 1.436967589
+            }
+          ],
+          "pair_id": 2,
+          "remap_tv": 0.6883331739
+        },
+        {
+          "P": 0.1875,
+          "P_maps": [
+            0.25,
+            0.125
+          ],
+          "S_B": -0.2142800594,
+          "S_E": -0.2142799798,
+          "S_F": -0.2090404372,
+          "S_W": -0.2142801181,
+          "cue_tv": 0.1530685224,
+          "family": "countries",
+          "maps": [
+            {
+              "abs_offset": 0.0,
+              "centered_loss": 0.5759394199,
+              "odds_a": 0.25,
+              "odds_b": -0.25,
+              "offset": 0.0,
+              "offset_cost": 0.0,
+              "pair_mass_cost": 3.314349339,
+              "shift": 0.25,
+              "strict_switch": true,
+              "target_loss": 3.890288759,
+              "within_pair_loss": 0.5759394199
+            },
+            {
+              "abs_offset": 3.125,
+              "centered_loss": 0.6325990353,
+              "odds_a": -3.0,
+              "odds_b": -3.25,
+              "offset": -3.125,
+              "offset_cost": 0.9107153263,
+              "pair_mass_cost": 2.572132217,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 4.115446578,
+              "within_pair_loss": 1.543314362
+            }
+          ],
+          "pair_id": 3,
+          "remap_tv": 0.6720768627
+        },
+        {
+          "P": 0.0,
+          "P_maps": [
+            -0.125,
+            0.125
+          ],
+          "S_B": 0.1930891133,
+          "S_E": 0.1930890579,
+          "S_F": 0.1622751533,
+          "S_W": 0.1930891483,
+          "cue_tv": 0.1005628081,
+          "family": "fairy_tales",
+          "maps": [
+            {
+              "abs_offset": 5.375,
+              "centered_loss": 0.7575990353,
+              "odds_a": 5.25,
+              "odds_b": 5.5,
+              "offset": 5.375,
+              "offset_cost": 1.997057085,
+              "pair_mass_cost": 1.077611628,
+              "shift": -0.125,
+              "strict_switch": false,
+              "target_loss": 3.832267749,
+              "within_pair_loss": 2.754656121
+            },
+            {
+              "abs_offset": 5.375,
+              "centered_loss": 0.6325990353,
+              "odds_a": 5.5,
+              "odds_b": 5.25,
+              "offset": 5.375,
+              "offset_cost": 1.997057085,
+              "pair_mass_cost": 1.648793049,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 4.278449169,
+              "within_pair_loss": 2.629656121
+            }
+          ],
+          "pair_id": 4,
+          "remap_tv": 0.6869673025
+        },
+        {
+          "P": 0.125,
+          "P_maps": [
+            -0.125,
+            0.375
+          ],
+          "S_B": 0.2007215289,
+          "S_E": 0.2007216305,
+          "S_F": 0.203342733,
+          "S_W": 0.2007215056,
+          "cue_tv": 0.09056462554,
+          "family": "musicals",
+          "maps": [
+            {
+              "abs_offset": 0.375,
+              "centered_loss": 0.7575990353,
+              "odds_a": -0.5,
+              "odds_b": -0.25,
+              "offset": -0.375,
+              "offset_cost": 0.01740916671,
+              "pair_mass_cost": 5.592997888,
+              "shift": -0.125,
+              "strict_switch": false,
+              "target_loss": 6.36800609,
+              "within_pair_loss": 0.775008202
+            },
+            {
+              "abs_offset": 4.375,
+              "centered_loss": 0.5231232641,
+              "odds_a": 4.75,
+              "odds_b": 4.0,
+              "offset": 4.375,
+              "offset_cost": 1.490258942,
+              "pair_mass_cost": 2.520774973,
+              "shift": 0.375,
+              "strict_switch": false,
+              "target_loss": 4.534157179,
+              "within_pair_loss": 2.013382206
+            }
+          ],
+          "pair_id": 5,
+          "remap_tv": 0.7857830905
+        },
+        {
+          "P": -0.0625,
+          "P_maps": [
+            -0.25,
+            0.125
+          ],
+          "S_B": -0.4350182723,
+          "S_E": -0.4350182985,
+          "S_F": -0.4183051587,
+          "S_W": -0.4350182339,
+          "cue_tv": 0.05516992241,
+          "family": "countries",
+          "maps": [
+            {
+              "abs_offset": 0.75,
+              "centered_loss": 0.8259394199,
+              "odds_a": 0.5,
+              "odds_b": 1.0,
+              "offset": 0.75,
+              "offset_cost": 0.06772991597,
+              "pair_mass_cost": 3.965748297,
+              "shift": -0.25,
+              "strict_switch": false,
+              "target_loss": 4.859417633,
+              "within_pair_loss": 0.8936693358
+            },
+            {
+              "abs_offset": 5.375,
+              "centered_loss": 0.6325990353,
+              "odds_a": -5.25,
+              "odds_b": -5.5,
+              "offset": -5.375,
+              "offset_cost": 1.997057085,
+              "pair_mass_cost": 1.28850887,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 3.918164991,
+              "within_pair_loss": 2.629656121
+            }
+          ],
+          "pair_id": 6,
+          "remap_tv": 0.6990037145
+        }
+      ],
+      "positive_map_changes": 2,
+      "rank_P": 1,
+      "rank_S_E": 3,
+      "remap_dominates": 6,
+      "same_item": 0,
+      "same_tag": 6,
+      "strict_switches": 1,
+      "tag_tv": 0.4846000306,
+      "tied_top": 4
+    },
+    "xor": {
+      "P": 0.26875,
+      "S_B": 0.1009650837,
+      "S_E": 0.1084475616,
+      "S_F": 0.1078935938,
+      "S_W": 0.1289374374,
+      "cue_tv": 0.1681875899,
+      "intended": 4,
+      "item_tv": 0.6942611079,
+      "loss": {
+        "abs_offset": 2.53125,
+        "centered_loss": 0.5836227209,
+        "offset_cost": 0.771872241,
+        "pair_mass_cost": 2.966048386,
+        "target_loss": 4.321543347,
+        "within_pair_loss": 1.355494962
+      },
+      "median_word_mass": 4.81469772e-08,
+      "overlapping_top_sets": 1,
+      "pairs": [
+        {
+          "P": 0.0,
+          "P_maps": [
+            -0.125,
+            0.125
+          ],
+          "S_B": -0.2138012248,
+          "S_E": -0.17638901,
+          "S_F": -0.07395729662,
+          "S_W": -0.07393920835,
+          "cue_tv": 0.08563838961,
+          "family": "movies",
+          "maps": [
+            {
+              "abs_offset": 0.625,
+              "centered_loss": 0.7575990353,
+              "odds_a": 0.5,
+              "odds_b": 0.75,
+              "offset": 0.625,
+              "offset_cost": 0.04787495983,
+              "pair_mass_cost": 5.923173792,
+              "shift": -0.125,
+              "strict_switch": false,
+              "target_loss": 6.728647787,
+              "within_pair_loss": 0.8054739951
+            },
+            {
+              "abs_offset": 1.625,
+              "centered_loss": 0.6325990353,
+              "odds_a": -1.5,
+              "odds_b": -1.75,
+              "offset": -1.625,
+              "offset_cost": 0.2982196789,
+              "pair_mass_cost": 3.054244894,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 3.985063608,
+              "within_pair_loss": 0.9308187142
+            }
+          ],
+          "pair_id": 1,
+          "remap_tv": 0.7790874511
+        },
+        {
+          "P": 0.3125,
+          "P_maps": [
+            0.125,
+            0.5
+          ],
+          "S_B": 0.7069917592,
+          "S_E": 0.706991878,
+          "S_F": 0.7042385785,
+          "S_W": 0.7069916455,
+          "cue_tv": 0.187993517,
+          "family": "food",
+          "maps": [
+            {
+              "abs_offset": 6.125,
+              "centered_loss": 0.6325990353,
+              "odds_a": 6.25,
+              "odds_b": 6.0,
+              "offset": 6.125,
+              "offset_cost": 2.369603104,
+              "pair_mass_cost": 0.7012299935,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 3.703432133,
+              "within_pair_loss": 3.002202139
+            },
+            {
+              "abs_offset": 0.25,
+              "centered_loss": 0.4740769842,
+              "odds_a": 0.25,
+              "odds_b": -0.75,
+              "offset": -0.25,
+              "offset_cost": 0.007328228817,
+              "pair_mass_cost": 3.115454028,
+              "shift": 0.5,
+              "strict_switch": true,
+              "target_loss": 3.596859241,
+              "within_pair_loss": 0.481405213
+            }
+          ],
+          "pair_id": 2,
+          "remap_tv": 0.6157160318
+        },
+        {
+          "P": 1.1875,
+          "P_maps": [
+            1.25,
+            1.125
+          ],
+          "S_B": -0.4957087355,
+          "S_E": -0.4957087378,
+          "S_F": -0.4888627922,
+          "S_W": -0.4957086797,
+          "cue_tv": 0.3591265509,
+          "family": "countries",
+          "maps": [
+            {
+              "abs_offset": 3.25,
+              "centered_loss": 0.2519290813,
+              "odds_a": -2.0,
+              "odds_b": -4.5,
+              "offset": -3.25,
+              "offset_cost": 0.8170587966,
+              "pair_mass_cost": 1.56591386,
+              "shift": 1.25,
+              "strict_switch": false,
+              "target_loss": 2.634901738,
+              "within_pair_loss": 1.068987878
+            },
+            {
+              "abs_offset": 2.625,
+              "centered_loss": 0.2811501362,
+              "odds_a": -1.5,
+              "odds_b": -3.75,
+              "offset": -2.625,
+              "offset_cost": 0.5811792349,
+              "pair_mass_cost": 1.306559338,
+              "shift": 1.125,
+              "strict_switch": false,
+              "target_loss": 2.168888709,
+              "within_pair_loss": 0.8623293712
+            }
+          ],
+          "pair_id": 3,
+          "remap_tv": 0.5961341356
+        },
+        {
+          "P": 0.1875,
+          "P_maps": [
+            0.125,
+            0.25
+          ],
+          "S_B": 0.3375795499,
+          "S_E": 0.3375795779,
+          "S_F": 0.2190355447,
+          "S_W": 0.3375794212,
+          "cue_tv": 0.1522083012,
+          "family": "fairy_tales",
+          "maps": [
+            {
+              "abs_offset": 3.875,
+              "centered_loss": 0.6325990353,
+              "odds_a": 4.0,
+              "odds_b": 3.75,
+              "offset": 3.875,
+              "offset_cost": 1.263098661,
+              "pair_mass_cost": 3.050195162,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 4.945892858,
+              "within_pair_loss": 1.895697696
+            },
+            {
+              "abs_offset": 3.75,
+              "centered_loss": 0.5759394199,
+              "odds_a": 4.0,
+              "odds_b": 3.5,
+              "offset": 3.75,
+              "offset_cost": 1.198010753,
+              "pair_mass_cost": 2.246383813,
+              "shift": 0.25,
+              "strict_switch": false,
+              "target_loss": 4.020333986,
+              "within_pair_loss": 1.773950173
+            }
+          ],
+          "pair_id": 4,
+          "remap_tv": 0.6352504589
+        },
+        {
+          "P": 0.3125,
+          "P_maps": [
+            0.5,
+            0.125
+          ],
+          "S_B": -0.2029437367,
+          "S_E": -0.2029437342,
+          "S_F": -0.1918995584,
+          "S_W": -0.2029437193,
+          "cue_tv": 0.1641520851,
+          "family": "musicals",
+          "maps": [
+            {
+              "abs_offset": 0.0,
+              "centered_loss": 0.4740769842,
+              "odds_a": 0.5,
+              "odds_b": -0.5,
+              "offset": 0.0,
+              "offset_cost": 0.0,
+              "pair_mass_cost": 3.762370839,
+              "shift": 0.5,
+              "strict_switch": true,
+              "target_loss": 4.236447823,
+              "within_pair_loss": 0.4740769842
+            },
+            {
+              "abs_offset": 2.625,
+              "centered_loss": 0.6325990353,
+              "odds_a": 2.75,
+              "odds_b": 2.5,
+              "offset": 2.625,
+              "offset_cost": 0.6878296263,
+              "pair_mass_cost": 4.180528629,
+              "shift": 0.125,
+              "strict_switch": false,
+              "target_loss": 5.500957291,
+              "within_pair_loss": 1.320428662
+            }
+          ],
+          "pair_id": 5,
+          "remap_tv": 0.6782271519
+        },
+        {
+          "P": -0.125,
+          "P_maps": [
+            -0.125,
+            -0.125
+          ],
+          "S_B": 0.249706877,
+          "S_E": 0.2497069301,
+          "S_F": 0.2529641937,
+          "S_W": 0.2497067757,
+          "cue_tv": 0.06000669541,
+          "family": "countries",
+          "maps": [
+            {
+              "abs_offset": 1.625,
+              "centered_loss": 0.7575990353,
+              "odds_a": -1.75,
+              "odds_b": -1.5,
+              "offset": -1.625,
+              "offset_cost": 0.2982196789,
+              "pair_mass_cost": 3.601595006,
+              "shift": -0.125,
+              "strict_switch": false,
+              "target_loss": 4.65741372,
+              "within_pair_loss": 1.055818714
+            },
+            {
+              "abs_offset": 5.375,
+              "centered_loss": 0.7575990353,
+              "odds_a": -5.5,
+              "odds_b": -5.25,
+              "offset": -5.375,
+              "offset_cost": 1.997057085,
+              "pair_mass_cost": 0.7797372072,
+              "shift": -0.125,
+              "strict_switch": false,
+              "target_loss": 3.534393328,
+              "within_pair_loss": 2.754656121
+            }
+          ],
+          "pair_id": 6,
+          "remap_tv": 0.8611514183
+        }
+      ],
+      "positive_map_changes": 1,
+      "rank_P": 1,
+      "rank_S_E": 15,
+      "remap_dominates": 6,
+      "same_item": 1,
+      "same_tag": 4,
+      "strict_switches": 2,
+      "tag_tv": 0.5582563173,
+      "tied_top": 2
+    }
+  },
+  "transfer": {
+    "P": {
+      "genuine": 0.13125,
+      "isotropic": 0.0625,
+      "native": 0.45,
+      "native_passed": true,
+      "shuffled": 0.15,
+      "wrong_donor": 0.0375
+    },
+    "S": {
+      "genuine": -0.2011242837,
+      "isotropic": 0.1150775205,
+      "native": -0.05138428501,
+      "native_passed": false,
+      "shuffled": -0.2758893477,
+      "wrong_donor": -0.004796645785
+    }
+  },
+  "uniform_nll": 1.098612289
+}

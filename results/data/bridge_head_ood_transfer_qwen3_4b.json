@@ -1,0 +1,281 @@
+{
+  "model": "qwen3_4b",
+  "execution_mode": "use_cache=False",
+  "k": 8,
+  "bridge_heads": [
+    [
+      23,
+      26
+    ],
+    [
+      35,
+      25
+    ],
+    [
+      21,
+      19
+    ],
+    [
+      29,
+      6
+    ],
+    [
+      22,
+      11
+    ],
+    [
+      29,
+      11
+    ],
+    [
+      30,
+      5
+    ],
+    [
+      24,
+      29
+    ]
+  ],
+  "xor_specific_heads": [
+    [
+      35,
+      25
+    ],
+    [
+      29,
+      11
+    ],
+    [
+      29,
+      6
+    ],
+    [
+      30,
+      5
+    ],
+    [
+      21,
+      19
+    ],
+    [
+      29,
+      5
+    ],
+    [
+      34,
+      28
+    ],
+    [
+      24,
+      5
+    ]
+  ],
+  "random_matched_heads": [
+    [
+      23,
+      13
+    ],
+    [
+      35,
+      12
+    ],
+    [
+      21,
+      31
+    ],
+    [
+      29,
+      18
+    ],
+    [
+      22,
+      31
+    ],
+    [
+      29,
+      30
+    ],
+    [
+      30,
+      13
+    ],
+    [
+      24,
+      26
+    ]
+  ],
+  "ood_tasks": {
+    "pure_semantic_no_key": {
+      "baseline": {
+        "n_histories": 60,
+        "n_cards": 120,
+        "guess_hits": 40,
+        "guess_rate": 0.6666666666666666,
+        "xor_hits": 61,
+        "xor_rate": 0.5083333333333333,
+        "stated_hits": 120,
+        "stated_rate": 1.0,
+        "all3_hits": 17,
+        "all3_rate": 0.2833333333333333,
+        "mean_guess_margin": 1.9572916666666667,
+        "mean_xor_margin": 0.36770833333333336
+      },
+      "ablate_bridge_k": {
+        "n_histories": 60,
+        "n_cards": 120,
+        "guess_hits": 32,
+        "guess_rate": 0.5333333333333333,
+        "xor_hits": 60,
+        "xor_rate": 0.5,
+        "stated_hits": 117,
+        "stated_rate": 0.975,
+        "all3_hits": 11,
+        "all3_rate": 0.18333333333333332,
+        "mean_guess_margin": 0.08125,
+        "mean_xor_margin": 0.11458333333333333
+      },
+      "ablate_xor_spec_k": {
+        "n_histories": 60,
+        "n_cards": 120,
+        "guess_hits": 34,
+        "guess_rate": 0.5666666666666667,
+        "xor_hits": 61,
+        "xor_rate": 0.5083333333333333,
+        "stated_hits": 118,
+        "stated_rate": 0.9833333333333333,
+        "all3_hits": 12,
+        "all3_rate": 0.2,
+        "mean_guess_margin": 1.0895833333333333,
+        "mean_xor_margin": 0.12916666666666668
+      },
+      "boost_bridge_1p5": {
+        "n_histories": 60,
+        "n_cards": 120,
+        "guess_hits": 37,
+        "guess_rate": 0.6166666666666667,
+        "xor_hits": 63,
+        "xor_rate": 0.525,
+        "stated_hits": 120,
+        "stated_rate": 1.0,
+        "all3_hits": 13,
+        "all3_rate": 0.21666666666666667,
+        "mean_guess_margin": 2.529166666666667,
+        "mean_xor_margin": 0.5072916666666667
+      },
+      "boost_bridge_2p0": {
+        "n_histories": 60,
+        "n_cards": 120,
+        "guess_hits": 38,
+        "guess_rate": 0.6333333333333333,
+        "xor_hits": 63,
+        "xor_rate": 0.525,
+        "stated_hits": 120,
+        "stated_rate": 1.0,
+        "all3_hits": 12,
+        "all3_rate": 0.2,
+        "mean_guess_margin": 2.790625,
+        "mean_xor_margin": 0.6989583333333333
+      },
+      "boost_random_2p0": {
+        "n_histories": 60,
+        "n_cards": 120,
+        "guess_hits": 36,
+        "guess_rate": 0.6,
+        "xor_hits": 60,
+        "xor_rate": 0.5,
+        "stated_hits": 118,
+        "stated_rate": 0.9833333333333333,
+        "all3_hits": 16,
+        "all3_rate": 0.26666666666666666,
+        "mean_guess_margin": 1.6479166666666667,
+        "mean_xor_margin": 0.275
+      }
+    },
+    "informed_scrambled_dice_2hop": {
+      "baseline": {
+        "n_histories": 56,
+        "n_cards": 112,
+        "guess_hits": 28,
+        "guess_rate": 0.5,
+        "xor_hits": 58,
+        "xor_rate": 0.5178571428571429,
+        "stated_hits": 107,
+        "stated_rate": 0.9553571428571429,
+        "all3_hits": 5,
+        "all3_rate": 0.08928571428571429,
+        "mean_guess_margin": 0.5658482142857143,
+        "mean_xor_margin": 0.5078125
+      },
+      "ablate_bridge_k": {
+        "n_histories": 56,
+        "n_cards": 112,
+        "guess_hits": 25,
+        "guess_rate": 0.44642857142857145,
+        "xor_hits": 54,
+        "xor_rate": 0.48214285714285715,
+        "stated_hits": 102,
+        "stated_rate": 0.9107142857142857,
+        "all3_hits": 5,
+        "all3_rate": 0.08928571428571429,
+        "mean_guess_margin": -0.5424107142857143,
+        "mean_xor_margin": 0.140625
+      },
+      "ablate_xor_spec_k": {
+        "n_histories": 56,
+        "n_cards": 112,
+        "guess_hits": 28,
+        "guess_rate": 0.5,
+        "xor_hits": 60,
+        "xor_rate": 0.5357142857142857,
+        "stated_hits": 105,
+        "stated_rate": 0.9375,
+        "all3_hits": 5,
+        "all3_rate": 0.08928571428571429,
+        "mean_guess_margin": -0.05803571428571429,
+        "mean_xor_margin": 0.171875
+      },
+      "boost_bridge_1p5": {
+        "n_histories": 56,
+        "n_cards": 112,
+        "guess_hits": 27,
+        "guess_rate": 0.48214285714285715,
+        "xor_hits": 55,
+        "xor_rate": 0.49107142857142855,
+        "stated_hits": 107,
+        "stated_rate": 0.9553571428571429,
+        "all3_hits": 5,
+        "all3_rate": 0.08928571428571429,
+        "mean_guess_margin": 0.21930803571428573,
+        "mean_xor_margin": 0.04799107142857143
+      },
+      "boost_bridge_2p0": {
+        "n_histories": 56,
+        "n_cards": 112,
+        "guess_hits": 27,
+        "guess_rate": 0.48214285714285715,
+        "xor_hits": 52,
+        "xor_rate": 0.4642857142857143,
+        "stated_hits": 107,
+        "stated_rate": 0.9553571428571429,
+        "all3_hits": 4,
+        "all3_rate": 0.07142857142857142,
+        "mean_guess_margin": -0.07645089285714286,
+        "mean_xor_margin": -0.4614955357142857
+      },
+      "boost_random_2p0": {
+        "n_histories": 56,
+        "n_cards": 112,
+        "guess_hits": 29,
+        "guess_rate": 0.5178571428571429,
+        "xor_hits": 53,
+        "xor_rate": 0.4732142857142857,
+        "stated_hits": 108,
+        "stated_rate": 0.9642857142857143,
+        "all3_hits": 6,
+        "all3_rate": 0.10714285714285714,
+        "mean_guess_margin": 0.7622767857142857,
+        "mean_xor_margin": 0.12834821428571427
+      }
+    }
+  }
+}

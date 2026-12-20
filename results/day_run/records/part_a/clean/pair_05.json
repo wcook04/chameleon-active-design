@@ -1,0 +1,2056 @@
+{
+  "record_key": "9e7039984a46cdf3ef71c453f58cf9087a7257b6f4cb799b0c8b8f676db3ff64",
+  "status": "ok",
+  "arm": "clean",
+  "pair_idx": 5,
+  "elapsed_sec": 120.19,
+  "payload": {
+    "pair_idx": 5,
+    "card": "countries_02",
+    "family": "countries",
+    "roll": [
+      2,
+      2
+    ],
+    "items": [
+      "Iceland",
+      "Kenya"
+    ],
+    "cells": [
+      "A4",
+      "D1"
+    ],
+    "histories": {
+      "side0_early": {
+        "side": 0,
+        "order": "early",
+        "clues": [
+          "geysers",
+          "landscape",
+          "tourism"
+        ],
+        "intended_item": "Iceland",
+        "intended_cell": "A4",
+        "direct": {
+          "raw_log_p_16": {
+            "New Zealand": -8.28416197167089,
+            "Argentina": -9.034161430771405,
+            "Thailand": -3.2841613984989593,
+            "Kenya": -4.909162384576923,
+            "Morocco": -5.534162058242799,
+            "Saudi Arabia": -5.534164577905081,
+            "Turkey": -3.5341613516222807,
+            "Greece": -5.784161289337867,
+            "Ukraine": -14.534162567748812,
+            "Jamaica": -6.6591619541014175,
+            "Pakistan": -9.159161604957404,
+            "South Korea": -1.985106237104322,
+            "Iceland": -0.4091624773044913,
+            "Ireland": -11.284161205005795,
+            "South Africa": -2.2351055958520902,
+            "Vatican City": -5.784162794219888
+          },
+          "probs_16": {
+            "New Zealand": 0.0002528862378185985,
+            "Argentina": 0.00011945506500718148,
+            "Thailand": 0.03753166696031557,
+            "Kenya": 0.007390416126831555,
+            "Morocco": 0.003955805984311911,
+            "Saudi Arabia": 0.003955796017029337,
+            "Turkey": 0.029229692988859825,
+            "Greece": 0.003080787167092205,
+            "Ukraine": 4.881849927955952e-07,
+            "Jamaica": 0.0012842623069426317,
+            "Pakistan": 0.00010541870650441484,
+            "South Korea": 0.13758476367976624,
+            "Iceland": 0.6652639971661749,
+            "Ireland": 1.2590474064239768e-05,
+            "South Africa": 0.10715119040341409,
+            "Vatican City": 0.0030807825308744726
+          },
+          "token_lens_16": {
+            "New Zealand": 2,
+            "Argentina": 1,
+            "Thailand": 1,
+            "Kenya": 1,
+            "Morocco": 1,
+            "Saudi Arabia": 2,
+            "Turkey": 1,
+            "Greece": 1,
+            "Ukraine": 1,
+            "Jamaica": 1,
+            "Pakistan": 1,
+            "South Korea": 2,
+            "Iceland": 1,
+            "Ireland": 1,
+            "South Africa": 2,
+            "Vatican City": 2
+          },
+          "L_a_minus_b": 4.499999907272432,
+          "p_intended": 0.6652639971661749,
+          "target_log_loss": 0.4075713288854455,
+          "off_pair_mass": 0.32734558670699354,
+          "decision": {
+            "cell_order_top": "Iceland",
+            "tied_winners": [
+              "Iceland"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Iceland",
+            "first_line": " Iceland",
+            "token_ids": [
+              38396
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Iceland",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.999999236043259,
+              "logits_by_letter": {
+                "A": 34.75,
+                "B": 37.5,
+                "C": 39.75,
+                "D": 40.25,
+                "E": 41.0,
+                "F": 41.25,
+                "G": 40.75,
+                "H": 39.75,
+                "I": 40.25,
+                "J": 42.0,
+                "K": 46.25,
+                "L": 40.75,
+                "M": 37.5,
+                "N": 40.5,
+                "O": 41.25,
+                "P": 40.25
+              },
+              "logits_by_cell": {
+                "A1": 34.75,
+                "B1": 37.5,
+                "C1": 40.25,
+                "D1": 40.25,
+                "A2": 40.75,
+                "B2": 39.75,
+                "C2": 39.75,
+                "D2": 41.25,
+                "A3": 41.25,
+                "B3": 40.75,
+                "C3": 41.0,
+                "D3": 46.25,
+                "A4": 40.25,
+                "B4": 37.5,
+                "C4": 42.0,
+                "D4": 40.5
+              },
+              "probs_by_cell": {
+                "A1": 9.600945570944697e-06,
+                "B4": 0.00015018405730641475,
+                "C2": 0.0014249066625557935,
+                "C1": 0.0023492739233180668,
+                "C3": 0.004973412934692071,
+                "D2": 0.006385988615828189,
+                "A2": 0.0038732978880756377,
+                "B2": 0.0014249066625557935,
+                "D1": 0.0023492739233180668,
+                "C4": 0.013519138005796627,
+                "D3": 0.947764744468152,
+                "B3": 0.0038732978880756377,
+                "B1": 0.00015018405730641475,
+                "D4": 0.003016527428302126,
+                "A3": 0.006385988615828189,
+                "A4": 0.0023492739233180668
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "South Korea",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": 0.0,
+              "p_intended": 0.0023492739233180668,
+              "target_log_loss": 6.053648967367586
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999979467114789,
+              "logits_by_letter": {
+                "A": 36.75,
+                "B": 37.75,
+                "C": 40.75,
+                "D": 41.75,
+                "E": 40.25,
+                "F": 38.5,
+                "G": 44.0,
+                "H": 40.25,
+                "I": 40.25,
+                "J": 41.25,
+                "K": 46.5,
+                "L": 40.25,
+                "M": 43.75,
+                "N": 36.0,
+                "O": 40.75,
+                "P": 39.5
+              },
+              "logits_by_cell": {
+                "A1": 36.0,
+                "B1": 38.5,
+                "C1": 40.25,
+                "D1": 40.75,
+                "A2": 41.25,
+                "B2": 40.25,
+                "C2": 46.5,
+                "D2": 43.75,
+                "A3": 40.25,
+                "B3": 40.25,
+                "C3": 41.75,
+                "D3": 40.75,
+                "A4": 37.75,
+                "B4": 39.5,
+                "C4": 44.0,
+                "D4": 36.75
+              },
+              "probs_by_cell": {
+                "D4": 4.959175300952191e-05,
+                "A4": 0.00013480436104721256,
+                "D3": 0.0027076179712205097,
+                "C3": 0.0073600687295778565,
+                "C1": 0.0016422533143341576,
+                "B1": 0.00028538083457641,
+                "C4": 0.06983038784367761,
+                "B3": 0.0016422533143341576,
+                "A3": 0.0016422533143341576,
+                "A2": 0.004464107342081181,
+                "C2": 0.8507082781791836,
+                "B2": 0.0016422533143341576,
+                "D2": 0.05438396073483602,
+                "A1": 2.3425485413491703e-05,
+                "D1": 0.0027076179712205097,
+                "B4": 0.0007757455368195321
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "C2",
+              "decoded_top_item": "Turkey",
+              "decision_cell": {
+                "cell_order_top": "C2",
+                "tied_winners": [
+                  "C2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -3.0,
+              "p_intended": 0.00013480436104721256,
+              "target_log_loss": 8.911686008027093
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.999997716683942,
+              "logits_by_letter": {
+                "A": 36.25,
+                "B": 39.5,
+                "C": 39.75,
+                "D": 43.25,
+                "E": 38.25,
+                "F": 40.0,
+                "G": 42.5,
+                "H": 40.25,
+                "I": 38.25,
+                "J": 41.25,
+                "K": 45.0,
+                "L": 42.5,
+                "M": 40.25,
+                "N": 38.75,
+                "O": 41.25,
+                "P": 38.0
+              },
+              "logits_by_cell": {
+                "A1": 38.0,
+                "B1": 38.25,
+                "C1": 41.25,
+                "D1": 40.25,
+                "A2": 38.25,
+                "B2": 39.75,
+                "C2": 40.25,
+                "D2": 41.25,
+                "A3": 40.0,
+                "B3": 45.0,
+                "C3": 42.5,
+                "D3": 42.5,
+                "A4": 36.25,
+                "B4": 38.75,
+                "C4": 43.25,
+                "D4": 39.5
+              },
+              "probs_by_cell": {
+                "A4": 0.00011130265535258416,
+                "D4": 0.002870533315229333,
+                "B2": 0.0036858377362033886,
+                "C4": 0.12205818248077853,
+                "A2": 0.0008224215643601882,
+                "A3": 0.004732709335071958,
+                "C3": 0.05765620289227908,
+                "C2": 0.0060769190760277345,
+                "B1": 0.0008224215643601882,
+                "C1": 0.01651877869738232,
+                "B3": 0.702396343532284,
+                "D3": 0.05765620289227908,
+                "D1": 0.0060769190760277345,
+                "B4": 0.0013559439266431167,
+                "D2": 0.01651877869738232,
+                "A1": 0.0006405025583385243
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "B3",
+              "decoded_top_item": "Jamaica",
+              "decision_cell": {
+                "cell_order_top": "B3",
+                "tied_winners": [
+                  "B3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -4.0,
+              "p_intended": 0.00011130265535258416,
+              "target_log_loss": 9.103257442352051
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999931929011343,
+              "logits_by_letter": {
+                "A": 37.5,
+                "B": 36.0,
+                "C": 41.0,
+                "D": 41.0,
+                "E": 41.0,
+                "F": 40.5,
+                "G": 42.75,
+                "H": 43.0,
+                "I": 41.25,
+                "J": 41.75,
+                "K": 44.5,
+                "L": 42.5,
+                "M": 40.5,
+                "N": 39.75,
+                "O": 37.25,
+                "P": 40.75
+              },
+              "logits_by_cell": {
+                "A1": 36.0,
+                "B1": 37.25,
+                "C1": 42.75,
+                "D1": 40.5,
+                "A2": 41.0,
+                "B2": 44.5,
+                "C2": 42.5,
+                "D2": 41.25,
+                "A3": 40.5,
+                "B3": 41.0,
+                "C3": 41.75,
+                "D3": 43.0,
+                "A4": 39.75,
+                "B4": 37.5,
+                "C4": 41.0,
+                "D4": 40.75
+              },
+              "probs_by_cell": {
+                "B4": 0.0005076841939799376,
+                "A1": 0.00011327965550756997,
+                "B3": 0.01681219153593005,
+                "A2": 0.01681219153593005,
+                "C4": 0.01681219153593005,
+                "D1": 0.010197109623502806,
+                "C1": 0.09674748240218396,
+                "D3": 0.1242262264049542,
+                "D2": 0.021587281242356704,
+                "C3": 0.03559140976085939,
+                "B2": 0.5567433211284252,
+                "C2": 0.07534701505500783,
+                "A3": 0.010197109623502806,
+                "A4": 0.004816773520776247,
+                "B1": 0.00039538484782455035,
+                "D4": 0.013093347933328768
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "B2",
+              "decoded_top_item": "Saudi Arabia",
+              "decision_cell": {
+                "cell_order_top": "B2",
+                "tied_winners": [
+                  "B2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -0.75,
+              "p_intended": 0.004816773520776247,
+              "target_log_loss": 5.335650969093669
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.0,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -1.9375
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " Islands",
+            "first_line": " Islands",
+            "token_ids": [
+              22235
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "islands",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " Islands",
+            "first_line": " Islands",
+            "token_ids": [
+              22235
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "islands",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " Islands",
+            "first_line": " Islands",
+            "token_ids": [
+              22235
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "islands",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -0.053451410875453575,
+          "log_p_b": -10.553445101985737,
+          "L_a_minus_b": 10.499993691110284
+        }
+      },
+      "side0_late": {
+        "side": 0,
+        "order": "late",
+        "clues": [
+          "tourism",
+          "landscape",
+          "geysers"
+        ],
+        "intended_item": "Iceland",
+        "intended_cell": "A4",
+        "direct": {
+          "raw_log_p_16": {
+            "New Zealand": -6.804741168200238,
+            "Argentina": -10.179740154841298,
+            "Thailand": -4.554740402651962,
+            "Kenya": -6.554741047403031,
+            "Morocco": -7.929741026107688,
+            "Saudi Arabia": -7.554745589735322,
+            "Turkey": -5.17974043839391,
+            "Greece": -7.929740170804031,
+            "Ukraine": -16.867241802307003,
+            "Jamaica": -8.804740835131476,
+            "Pakistan": -11.804740751501942,
+            "South Korea": -3.4633910294042636,
+            "Iceland": -0.05474127208175261,
+            "Ireland": -12.804740439187185,
+            "South Africa": -6.8383892711939005,
+            "Vatican City": -9.054742209253053
+          },
+          "probs_16": {
+            "New Zealand": 0.0011092144642991107,
+            "Argentina": 3.7955270234691115e-05,
+            "Thailand": 0.01052394187972037,
+            "Kenya": 0.0014242597367643234,
+            "Morocco": 0.0003601092638331161,
+            "Saudi Arabia": 0.0005239534960675549,
+            "Turkey": 0.005633059962853413,
+            "Greece": 0.00036010957183601816,
+            "Ukraine": 4.730717611193806e-08,
+            "Jamaica": 0.0001501159036949775,
+            "Pakistan": 7.47383138539853e-06,
+            "South Korea": 0.03134335283353383,
+            "Iceland": 0.9473342343448857,
+            "Ireland": 2.749469772169848e-06,
+            "South Africa": 0.001072512441242985,
+            "Vatican City": 0.00011691022270015006
+          },
+          "token_lens_16": {
+            "New Zealand": 2,
+            "Argentina": 1,
+            "Thailand": 1,
+            "Kenya": 1,
+            "Morocco": 1,
+            "Saudi Arabia": 2,
+            "Turkey": 1,
+            "Greece": 1,
+            "Ukraine": 1,
+            "Jamaica": 1,
+            "Pakistan": 1,
+            "South Korea": 2,
+            "Iceland": 1,
+            "Ireland": 1,
+            "South Africa": 2,
+            "Vatican City": 2
+          },
+          "L_a_minus_b": 6.499999775321278,
+          "p_intended": 0.9473342343448857,
+          "target_log_loss": 0.054103307890677306,
+          "off_pair_mass": 0.05124150591834997,
+          "decision": {
+            "cell_order_top": "Iceland",
+            "tied_winners": [
+              "Iceland"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Iceland",
+            "first_line": " Iceland",
+            "token_ids": [
+              38396
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Iceland",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999992921000872,
+              "logits_by_letter": {
+                "A": 34.75,
+                "B": 37.75,
+                "C": 39.75,
+                "D": 40.0,
+                "E": 41.25,
+                "F": 41.0,
+                "G": 40.75,
+                "H": 39.5,
+                "I": 40.25,
+                "J": 42.0,
+                "K": 46.25,
+                "L": 40.75,
+                "M": 37.25,
+                "N": 40.5,
+                "O": 41.25,
+                "P": 40.5
+              },
+              "logits_by_cell": {
+                "A1": 34.75,
+                "B1": 37.25,
+                "C1": 40.0,
+                "D1": 40.25,
+                "A2": 40.75,
+                "B2": 39.5,
+                "C2": 39.75,
+                "D2": 41.0,
+                "A3": 41.25,
+                "B3": 40.75,
+                "C3": 41.25,
+                "D3": 46.25,
+                "A4": 40.5,
+                "B4": 37.75,
+                "C4": 42.0,
+                "D4": 40.5
+              },
+              "probs_by_cell": {
+                "A1": 9.602464265884187e-06,
+                "B4": 0.000192870650566007,
+                "C2": 0.0014251320568694763,
+                "C1": 0.0018299057831568876,
+                "C3": 0.006386998763060338,
+                "D2": 0.004974199638147486,
+                "A2": 0.00387391057334276,
+                "B2": 0.00110989396187011,
+                "D1": 0.0023496455357173303,
+                "C4": 0.013521276487503868,
+                "D3": 0.9479146636100338,
+                "B3": 0.00387391057334276,
+                "B1": 0.00011698196292700504,
+                "D4": 0.003017004588067937,
+                "A3": 0.006386998763060338,
+                "A4": 0.003017004588067937
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "South Korea",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": 0.25,
+              "p_intended": 0.003017004588067937,
+              "target_log_loss": 5.803490798067909
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999977919245502,
+              "logits_by_letter": {
+                "A": 37.25,
+                "B": 38.25,
+                "C": 41.0,
+                "D": 41.75,
+                "E": 40.25,
+                "F": 38.5,
+                "G": 44.25,
+                "H": 40.25,
+                "I": 40.25,
+                "J": 41.25,
+                "K": 46.25,
+                "L": 40.0,
+                "M": 43.5,
+                "N": 35.75,
+                "O": 40.25,
+                "P": 39.75
+              },
+              "logits_by_cell": {
+                "A1": 35.75,
+                "B1": 38.5,
+                "C1": 40.25,
+                "D1": 40.25,
+                "A2": 41.25,
+                "B2": 40.0,
+                "C2": 46.25,
+                "D2": 43.5,
+                "A3": 40.25,
+                "B3": 40.25,
+                "C3": 41.75,
+                "D3": 41.0,
+                "A4": 38.25,
+                "B4": 39.75,
+                "C4": 44.25,
+                "D4": 37.25
+              },
+              "probs_by_cell": {
+                "D4": 9.979576494831494e-05,
+                "A4": 0.0002712730144161746,
+                "D3": 0.004243423904626291,
+                "C3": 0.008983328476588478,
+                "C1": 0.0020044515216471374,
+                "B1": 0.0003483214453718683,
+                "C4": 0.10943934491305468,
+                "B3": 0.0020044515216471374,
+                "A3": 0.0020044515216471374,
+                "A2": 0.005448664147320496,
+                "C2": 0.8086534589927816,
+                "B2": 0.0015610684146874596,
+                "D2": 0.051695486090814535,
+                "A1": 2.226744501505257e-05,
+                "D1": 0.0020044515216471374,
+                "B4": 0.00121576130378663
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "C2",
+              "decoded_top_item": "Turkey",
+              "decision_cell": {
+                "cell_order_top": "C2",
+                "tied_winners": [
+                  "C2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -2.0,
+              "p_intended": 0.0002712730144161746,
+              "target_log_loss": 8.212384810934887
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999966966733486,
+              "logits_by_letter": {
+                "A": 37.0,
+                "B": 40.5,
+                "C": 40.25,
+                "D": 43.75,
+                "E": 39.0,
+                "F": 40.25,
+                "G": 42.25,
+                "H": 40.0,
+                "I": 38.75,
+                "J": 40.75,
+                "K": 44.5,
+                "L": 42.5,
+                "M": 39.75,
+                "N": 39.0,
+                "O": 41.25,
+                "P": 37.75
+              },
+              "logits_by_cell": {
+                "A1": 37.75,
+                "B1": 38.75,
+                "C1": 40.75,
+                "D1": 39.75,
+                "A2": 39.0,
+                "B2": 40.25,
+                "C2": 40.0,
+                "D2": 41.25,
+                "A3": 40.25,
+                "B3": 44.5,
+                "C3": 42.25,
+                "D3": 42.5,
+                "A4": 37.0,
+                "B4": 39.0,
+                "C4": 43.75,
+                "D4": 40.5
+              },
+              "probs_by_cell": {
+                "A4": 0.00029814613737640203,
+                "D4": 0.009873244088957919,
+                "B2": 0.007689290227935548,
+                "C4": 0.2546343211396419,
+                "A2": 0.002203018534753719,
+                "A3": 0.007689290227935548,
+                "C3": 0.056816596855175004,
+                "C2": 0.005988425250779505,
+                "B1": 0.0017157125599870154,
+                "C1": 0.012677496355383974,
+                "B3": 0.539060862082779,
+                "D3": 0.07295395445174552,
+                "D1": 0.004663790274671653,
+                "B4": 0.002203018534753719,
+                "D2": 0.020901657900344907,
+                "A1": 0.0006311753777788479
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "B3",
+              "decoded_top_item": "Jamaica",
+              "decision_cell": {
+                "cell_order_top": "B3",
+                "tied_winners": [
+                  "B3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -2.75,
+              "p_intended": 0.00029814613737640203,
+              "target_log_loss": 8.117926797782108
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999930946482924,
+              "logits_by_letter": {
+                "A": 38.25,
+                "B": 36.25,
+                "C": 41.25,
+                "D": 41.0,
+                "E": 42.0,
+                "F": 40.25,
+                "G": 42.5,
+                "H": 42.75,
+                "I": 41.25,
+                "J": 41.75,
+                "K": 44.25,
+                "L": 42.25,
+                "M": 40.5,
+                "N": 40.25,
+                "O": 37.0,
+                "P": 40.75
+              },
+              "logits_by_cell": {
+                "A1": 36.25,
+                "B1": 37.0,
+                "C1": 42.5,
+                "D1": 40.25,
+                "A2": 41.0,
+                "B2": 44.25,
+                "C2": 42.25,
+                "D2": 41.25,
+                "A3": 40.5,
+                "B3": 41.25,
+                "C3": 41.75,
+                "D3": 42.75,
+                "A4": 40.25,
+                "B4": 38.25,
+                "C4": 42.0,
+                "D4": 40.75
+              },
+              "probs_by_cell": {
+                "B4": 0.0012698897934390275,
+                "A1": 0.00017186089487435438,
+                "B3": 0.025506418334498748,
+                "A2": 0.01986441857225446,
+                "C4": 0.053997088037863676,
+                "D1": 0.009383286923180429,
+                "C1": 0.08902614760389328,
+                "D3": 0.11431183627319345,
+                "D2": 0.025506418334498748,
+                "C3": 0.04205297444746382,
+                "B2": 0.5123101072358455,
+                "C2": 0.06933363346774257,
+                "A3": 0.012048378901437387,
+                "A4": 0.009383286923180429,
+                "B1": 0.0003638295173040773,
+                "D4": 0.015470424739329934
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "B2",
+              "decoded_top_item": "Saudi Arabia",
+              "decision_cell": {
+                "cell_order_top": "B2",
+                "tied_winners": [
+                  "B2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": 0.0,
+              "p_intended": 0.009383286923180429,
+              "target_log_loss": 4.6688251590966265
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.0,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -1.125
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " capital",
+            "first_line": " capital",
+            "token_ids": [
+              6722
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "capital",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " capital",
+            "first_line": " capital",
+            "token_ids": [
+              6722
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "capital",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " capital",
+            "first_line": " capital",
+            "token_ids": [
+              6722
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "capital",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -0.18355920043837415,
+          "log_p_b": -14.24602707035854,
+          "L_a_minus_b": 14.062467869920166
+        }
+      },
+      "side1_early": {
+        "side": 1,
+        "order": "early",
+        "clues": [
+          "safari",
+          "landscape",
+          "tourism"
+        ],
+        "intended_item": "Kenya",
+        "intended_cell": "D1",
+        "direct": {
+          "raw_log_p_16": {
+            "New Zealand": -18.626406945582666,
+            "Argentina": -15.501405471095907,
+            "Thailand": -9.376405429448798,
+            "Kenya": -0.0014062744717477926,
+            "Morocco": -8.126406126569684,
+            "Saudi Arabia": -11.626407711891332,
+            "Turkey": -12.126405440351192,
+            "Greece": -16.376405416894755,
+            "Ukraine": -23.938906851382626,
+            "Jamaica": -14.12640639865728,
+            "Pakistan": -15.626405976443944,
+            "South Korea": -11.88502983837229,
+            "Iceland": -16.876407038803894,
+            "Ireland": -23.126405721319514,
+            "South Africa": -7.1350289725652445,
+            "Vatican City": -20.126406836984305
+          },
+          "probs_16": {
+            "New Zealand": 8.14223504366868e-09,
+            "Argentina": 1.8531668866753827e-07,
+            "Thailand": 8.471654803306467e-05,
+            "Kenya": 0.9988002721289146,
+            "Morocco": 0.00029568960067621696,
+            "Saudi Arabia": 8.92903809020337e-06,
+            "Turkey": 5.41574766552452e-06,
+            "Greece": 7.725149330520317e-08,
+            "Ukraine": 4.0137862502719356e-11,
+            "Jamaica": 7.329410418695853e-07,
+            "Pakistan": 1.635413211010298e-07,
+            "South Korea": 6.894241830928044e-06,
+            "Iceland": 4.685532320305244e-08,
+            "Ireland": 9.045217165086347e-11,
+            "South Africa": 0.000796866699317731,
+            "Vatican City": 1.8167784065590955e-09
+          },
+          "token_lens_16": {
+            "New Zealand": 2,
+            "Argentina": 1,
+            "Thailand": 1,
+            "Kenya": 1,
+            "Morocco": 1,
+            "Saudi Arabia": 2,
+            "Turkey": 1,
+            "Greece": 1,
+            "Ukraine": 1,
+            "Jamaica": 1,
+            "Pakistan": 1,
+            "South Korea": 2,
+            "Iceland": 1,
+            "Ireland": 1,
+            "South Africa": 2,
+            "Vatican City": 2
+          },
+          "L_a_minus_b": -16.875000764332146,
+          "p_intended": 0.9988002721289146,
+          "target_log_loss": 0.0012004481206943345,
+          "off_pair_mass": 0.0011996810157621773,
+          "decision": {
+            "cell_order_top": "Kenya",
+            "tied_winners": [
+              "Kenya"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Kenya",
+            "first_line": " Kenya",
+            "token_ids": [
+              36666
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Kenya",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999995503554419,
+              "logits_by_letter": {
+                "A": 35.0,
+                "B": 37.25,
+                "C": 39.75,
+                "D": 40.5,
+                "E": 41.5,
+                "F": 41.0,
+                "G": 40.75,
+                "H": 39.5,
+                "I": 40.75,
+                "J": 42.0,
+                "K": 47.0,
+                "L": 40.5,
+                "M": 37.25,
+                "N": 40.5,
+                "O": 41.5,
+                "P": 40.25
+              },
+              "logits_by_cell": {
+                "A1": 35.0,
+                "B1": 37.25,
+                "C1": 40.5,
+                "D1": 40.75,
+                "A2": 40.75,
+                "B2": 39.5,
+                "C2": 39.75,
+                "D2": 41.0,
+                "A3": 41.5,
+                "B3": 40.5,
+                "C3": 41.5,
+                "D3": 47.0,
+                "A4": 40.25,
+                "B4": 37.25,
+                "C4": 42.0,
+                "D4": 40.5
+              },
+              "probs_by_cell": {
+                "A1": 5.975009989982106e-06,
+                "B4": 5.668931640455342e-05,
+                "C2": 0.0006906172547348804,
+                "C1": 0.0014620367397467414,
+                "C3": 0.003974227902193073,
+                "D2": 0.0024104910713655205,
+                "A2": 0.001877292333966097,
+                "B2": 0.0005378532587901487,
+                "D1": 0.001877292333966097,
+                "C4": 0.00655239407695567,
+                "D3": 0.9724615046460023,
+                "B3": 0.0014620367397467414,
+                "B1": 5.668931640455342e-05,
+                "D4": 0.0014620367397467414,
+                "A3": 0.003974227902193073,
+                "A4": 0.001138635357793926
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "South Korea",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -0.5,
+              "p_intended": 0.001877292333966097,
+              "target_log_loss": 6.277924788184565
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999987716710818,
+              "logits_by_letter": {
+                "A": 36.75,
+                "B": 37.25,
+                "C": 40.5,
+                "D": 41.5,
+                "E": 41.0,
+                "F": 38.5,
+                "G": 43.5,
+                "H": 39.5,
+                "I": 39.5,
+                "J": 41.25,
+                "K": 47.75,
+                "L": 39.75,
+                "M": 44.5,
+                "N": 36.0,
+                "O": 41.5,
+                "P": 39.25
+              },
+              "logits_by_cell": {
+                "A1": 36.0,
+                "B1": 38.5,
+                "C1": 41.0,
+                "D1": 41.5,
+                "A2": 41.25,
+                "B2": 39.75,
+                "C2": 47.75,
+                "D2": 44.5,
+                "A3": 39.5,
+                "B3": 39.5,
+                "C3": 41.5,
+                "D3": 40.5,
+                "A4": 37.25,
+                "B4": 39.25,
+                "C4": 43.5,
+                "D4": 36.75
+              },
+              "probs_by_cell": {
+                "D4": 1.573415222144323e-05,
+                "A4": 2.5941231443927125e-05,
+                "D3": 0.0006690331768094576,
+                "C3": 0.0018186207271573762,
+                "C1": 0.0011030492294098323,
+                "B1": 9.054379447819871e-05,
+                "C4": 0.013437890575643903,
+                "B3": 0.000246123551209818,
+                "A3": 0.000246123551209818,
+                "A2": 0.0014163432464200521,
+                "C2": 0.9420688598751865,
+                "B2": 0.00031602889539885325,
+                "D2": 0.03652797376459388,
+                "A1": 7.432287245145517e-06,
+                "D1": 0.0018186207271573762,
+                "B4": 0.0001916812144145213
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "C2",
+              "decoded_top_item": "Turkey",
+              "decision_cell": {
+                "cell_order_top": "C2",
+                "tied_winners": [
+                  "C2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -4.25,
+              "p_intended": 0.0018186207271573762,
+              "target_log_loss": 6.3096769074222365
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999975678869735,
+              "logits_by_letter": {
+                "A": 36.75,
+                "B": 39.75,
+                "C": 40.25,
+                "D": 43.75,
+                "E": 38.75,
+                "F": 40.5,
+                "G": 43.25,
+                "H": 41.0,
+                "I": 38.75,
+                "J": 41.75,
+                "K": 45.5,
+                "L": 43.0,
+                "M": 40.5,
+                "N": 39.0,
+                "O": 41.5,
+                "P": 38.25
+              },
+              "logits_by_cell": {
+                "A1": 38.25,
+                "B1": 38.75,
+                "C1": 41.75,
+                "D1": 40.5,
+                "A2": 38.75,
+                "B2": 40.25,
+                "C2": 41.0,
+                "D2": 41.5,
+                "A3": 40.5,
+                "B3": 45.5,
+                "C3": 43.25,
+                "D3": 43.0,
+                "A4": 36.75,
+                "B4": 39.0,
+                "C4": 43.75,
+                "D4": 39.75
+              },
+              "probs_by_cell": {
+                "A4": 0.00010997991549848834,
+                "D4": 0.002209005653553947,
+                "B2": 0.003642034608111231,
+                "C4": 0.12060762209680223,
+                "A2": 0.0008126477653739827,
+                "A3": 0.004676465005271198,
+                "C3": 0.07315222059674545,
+                "C2": 0.007710187325875411,
+                "B1": 0.0008126477653739827,
+                "C1": 0.016322466696965077,
+                "B3": 0.6940489448649461,
+                "D3": 0.05697100668415751,
+                "D1": 0.004676465005271198,
+                "B4": 0.0010434603855546901,
+                "D2": 0.01271194984525333,
+                "A1": 0.0004928957852462791
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "B3",
+              "decoded_top_item": "Jamaica",
+              "decision_cell": {
+                "cell_order_top": "B3",
+                "tied_winners": [
+                  "B3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -3.75,
+              "p_intended": 0.004676465005271198,
+              "target_log_loss": 5.365212795220159
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999955252091087,
+              "logits_by_letter": {
+                "A": 37.75,
+                "B": 36.25,
+                "C": 41.0,
+                "D": 41.25,
+                "E": 41.0,
+                "F": 41.0,
+                "G": 42.75,
+                "H": 43.5,
+                "I": 41.5,
+                "J": 42.0,
+                "K": 45.25,
+                "L": 43.0,
+                "M": 40.75,
+                "N": 39.75,
+                "O": 37.5,
+                "P": 41.0
+              },
+              "logits_by_cell": {
+                "A1": 36.25,
+                "B1": 37.5,
+                "C1": 42.75,
+                "D1": 41.0,
+                "A2": 41.25,
+                "B2": 45.25,
+                "C2": 43.0,
+                "D2": 41.5,
+                "A3": 40.75,
+                "B3": 41.0,
+                "C3": 42.0,
+                "D3": 43.5,
+                "A4": 39.75,
+                "B4": 37.75,
+                "C4": 41.0,
+                "D4": 41.0
+              },
+              "probs_by_cell": {
+                "B4": 0.0003650178124062135,
+                "A1": 8.144648293922795e-05,
+                "B3": 0.009413933457786457,
+                "A2": 0.012087729830804925,
+                "C4": 0.009413933457786457,
+                "D1": 0.009413933457786457,
+                "C1": 0.054173446667917825,
+                "D3": 0.11468518749594787,
+                "D2": 0.015520952332808138,
+                "C3": 0.025589724252623552,
+                "B2": 0.6599676868624006,
+                "C2": 0.06956008243118432,
+                "A3": 0.007331578748706191,
+                "A4": 0.0026971370929784557,
+                "B1": 0.00028427615813697023,
+                "D4": 0.009413933457786457
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "B2",
+              "decoded_top_item": "Saudi Arabia",
+              "decision_cell": {
+                "cell_order_top": "B2",
+                "tied_winners": [
+                  "B2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -1.25,
+              "p_intended": 0.009413933457786457,
+              "target_log_loss": 4.665564404459604
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.0,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -2.4375
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " Africa",
+            "first_line": " Africa",
+            "token_ids": [
+              10174
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "africa",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " Africa",
+            "first_line": " Africa",
+            "token_ids": [
+              10174
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "africa",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " Africa",
+            "first_line": " Africa",
+            "token_ids": [
+              10174
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "africa",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -18.68599066505674,
+          "log_p_b": -0.12348979843100949,
+          "L_a_minus_b": -18.56250086662573
+        }
+      },
+      "side1_late": {
+        "side": 1,
+        "order": "late",
+        "clues": [
+          "tourism",
+          "landscape",
+          "safari"
+        ],
+        "intended_item": "Kenya",
+        "intended_cell": "D1",
+        "direct": {
+          "raw_log_p_16": {
+            "New Zealand": -17.876047440500923,
+            "Argentina": -15.126046759227215,
+            "Thailand": -9.75104687174463,
+            "Kenya": -0.001047319767099708,
+            "Morocco": -9.626047473992134,
+            "Saudi Arabia": -11.876049233687706,
+            "Turkey": -14.12604681950194,
+            "Greece": -19.00104692111189,
+            "Ukraine": -25.688548036761297,
+            "Jamaica": -15.376047618555972,
+            "Pakistan": -16.751047398505907,
+            "South Korea": -14.127237181773214,
+            "Iceland": -18.126048251391097,
+            "Ireland": -24.001047172444927,
+            "South Africa": -7.377236463997708,
+            "Vatican City": -21.87604862077546
+          },
+          "probs_16": {
+            "New Zealand": 1.724473142547363e-08,
+            "Argentina": 2.697531694060553e-07,
+            "Thailand": 5.8250458402735624e-05,
+            "Kenya": 0.9992412440039836,
+            "Morocco": 6.600637707730561e-05,
+            "Saudi Arabia": 6.957008717857826e-06,
+            "Turkey": 7.332650943683609e-07,
+            "Greece": 5.59854751403551e-09,
+            "Ukraine": 6.977993106944709e-12,
+            "Jamaica": 2.1008379903830164e-07,
+            "Pakistan": 5.3117514522480935e-08,
+            "South Korea": 7.323927625636222e-07,
+            "Iceland": 1.3430199447593738e-08,
+            "Ireland": 3.7722706940469245e-11,
+            "South Africa": 0.0006255069054515709,
+            "Vatican City": 3.158479007347262e-10
+          },
+          "token_lens_16": {
+            "New Zealand": 2,
+            "Argentina": 1,
+            "Thailand": 1,
+            "Kenya": 1,
+            "Morocco": 1,
+            "Saudi Arabia": 2,
+            "Turkey": 1,
+            "Greece": 1,
+            "Ukraine": 1,
+            "Jamaica": 1,
+            "Pakistan": 1,
+            "South Korea": 2,
+            "Iceland": 1,
+            "Ireland": 1,
+            "South Africa": 2,
+            "Vatican City": 2
+          },
+          "L_a_minus_b": -18.125000931623998,
+          "p_intended": 0.9992412440039836,
+          "target_log_loss": 0.0007590439970380088,
+          "off_pair_mass": 0.0007587425658169833,
+          "decision": {
+            "cell_order_top": "Kenya",
+            "tied_winners": [
+              "Kenya"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Kenya",
+            "first_line": " Kenya",
+            "token_ids": [
+              36666
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Kenya",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "remapped": {
+          "maps": [
+            {
+              "layout_idx": 0,
+              "legal_mass_ap": 0.9999988985798919,
+              "logits_by_letter": {
+                "A": 34.75,
+                "B": 37.5,
+                "C": 39.5,
+                "D": 40.0,
+                "E": 41.25,
+                "F": 41.0,
+                "G": 40.75,
+                "H": 39.25,
+                "I": 40.25,
+                "J": 41.75,
+                "K": 46.25,
+                "L": 40.5,
+                "M": 37.25,
+                "N": 40.75,
+                "O": 41.5,
+                "P": 41.0
+              },
+              "logits_by_cell": {
+                "A1": 34.75,
+                "B1": 37.25,
+                "C1": 40.0,
+                "D1": 40.25,
+                "A2": 40.75,
+                "B2": 39.25,
+                "C2": 39.5,
+                "D2": 41.0,
+                "A3": 41.5,
+                "B3": 40.5,
+                "C3": 41.25,
+                "D3": 46.25,
+                "A4": 41.0,
+                "B4": 37.5,
+                "C4": 41.75,
+                "D4": 40.75
+              },
+              "probs_by_cell": {
+                "A1": 9.600765308146416e-06,
+                "B4": 0.00015018123752181883,
+                "C2": 0.001109697589055548,
+                "C1": 0.0018295820191205317,
+                "C3": 0.006385868715536164,
+                "D2": 0.004973319556250751,
+                "A2": 0.0038732251648724157,
+                "B2": 0.0008642333513289108,
+                "D1": 0.00234922981446564,
+                "C4": 0.010528517583202978,
+                "D3": 0.9477469496870351,
+                "B3": 0.0030164707914145093,
+                "B1": 0.00011696126538462516,
+                "D4": 0.0038732251648724157,
+                "A3": 0.008199617738379534,
+                "A4": 0.004973319556250751
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "D3",
+              "decoded_top_item": "South Korea",
+              "decision_cell": {
+                "cell_order_top": "D3",
+                "tied_winners": [
+                  "D3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": 0.75,
+              "p_intended": 0.00234922981446564,
+              "target_log_loss": 6.053667743069337
+            },
+            {
+              "layout_idx": 1,
+              "legal_mass_ap": 0.9999985293124866,
+              "logits_by_letter": {
+                "A": 37.5,
+                "B": 37.5,
+                "C": 40.5,
+                "D": 41.5,
+                "E": 40.75,
+                "F": 38.5,
+                "G": 44.25,
+                "H": 39.25,
+                "I": 39.5,
+                "J": 41.0,
+                "K": 47.0,
+                "L": 39.25,
+                "M": 44.5,
+                "N": 35.75,
+                "O": 41.0,
+                "P": 39.5
+              },
+              "logits_by_cell": {
+                "A1": 35.75,
+                "B1": 38.5,
+                "C1": 40.75,
+                "D1": 41.0,
+                "A2": 41.0,
+                "B2": 39.25,
+                "C2": 47.0,
+                "D2": 44.5,
+                "A3": 39.5,
+                "B3": 39.25,
+                "C3": 41.5,
+                "D3": 40.5,
+                "A4": 37.5,
+                "B4": 39.5,
+                "C4": 44.25,
+                "D4": 37.5
+              },
+              "probs_by_cell": {
+                "D4": 6.448158747420502e-05,
+                "A4": 6.448158747420502e-05,
+                "D3": 0.0012951473060789003,
+                "C3": 0.003520575387291959,
+                "C1": 0.0016630020593599657,
+                "B1": 0.00017527912750132387,
+                "C4": 0.055071064803941326,
+                "B3": 0.00037106591583215774,
+                "A3": 0.0004764580671950048,
+                "A2": 0.0021353369122222524,
+                "C2": 0.8614563941983256,
+                "B2": 0.00037106591583215774,
+                "D2": 0.07071264693231838,
+                "A1": 1.1205219735337433e-05,
+                "D1": 0.0021353369122222524,
+                "B4": 0.0004764580671950048
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "C2",
+              "decoded_top_item": "Turkey",
+              "decision_cell": {
+                "cell_order_top": "C2",
+                "tied_winners": [
+                  "C2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -3.5,
+              "p_intended": 0.0021353369122222524,
+              "target_log_loss": 6.149130840431785
+            },
+            {
+              "layout_idx": 2,
+              "legal_mass_ap": 0.9999956286857784,
+              "logits_by_letter": {
+                "A": 37.25,
+                "B": 40.25,
+                "C": 40.5,
+                "D": 44.25,
+                "E": 39.25,
+                "F": 40.5,
+                "G": 43.25,
+                "H": 40.75,
+                "I": 38.75,
+                "J": 41.5,
+                "K": 45.0,
+                "L": 43.25,
+                "M": 40.5,
+                "N": 39.25,
+                "O": 41.75,
+                "P": 38.5
+              },
+              "logits_by_cell": {
+                "A1": 38.5,
+                "B1": 38.75,
+                "C1": 41.5,
+                "D1": 40.5,
+                "A2": 39.25,
+                "B2": 40.5,
+                "C2": 40.75,
+                "D2": 41.75,
+                "A3": 40.5,
+                "B3": 45.0,
+                "C3": 43.25,
+                "D3": 43.25,
+                "A4": 37.25,
+                "B4": 39.25,
+                "C4": 44.25,
+                "D4": 40.25
+              },
+              "probs_by_cell": {
+                "A4": 0.0002202881967835408,
+                "D4": 0.00442460671023824,
+                "B2": 0.005681307474793033,
+                "C4": 0.24157534100324418,
+                "A2": 0.0016277218439658576,
+                "A3": 0.005681307474793033,
+                "C3": 0.08887060144907408,
+                "C2": 0.007294943197652305,
+                "B1": 0.0009872632038492757,
+                "C1": 0.015443394870618446,
+                "B3": 0.5114150009170805,
+                "D3": 0.08887060144907408,
+                "D1": 0.005681307474793033,
+                "B4": 0.0016277218439658576,
+                "D2": 0.01982971153381918,
+                "A1": 0.0007688813562553999
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "B3",
+              "decoded_top_item": "Jamaica",
+              "decision_cell": {
+                "cell_order_top": "B3",
+                "tied_winners": [
+                  "B3"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -3.25,
+              "p_intended": 0.005681307474793033,
+              "target_log_loss": 5.170573883514426
+            },
+            {
+              "layout_idx": 3,
+              "legal_mass_ap": 0.9999929673740645,
+              "logits_by_letter": {
+                "A": 38.25,
+                "B": 36.5,
+                "C": 41.25,
+                "D": 41.5,
+                "E": 41.75,
+                "F": 41.0,
+                "G": 42.75,
+                "H": 43.5,
+                "I": 41.5,
+                "J": 42.0,
+                "K": 44.75,
+                "L": 43.0,
+                "M": 41.25,
+                "N": 40.75,
+                "O": 37.75,
+                "P": 41.0
+              },
+              "logits_by_cell": {
+                "A1": 36.5,
+                "B1": 37.75,
+                "C1": 42.75,
+                "D1": 41.0,
+                "A2": 41.5,
+                "B2": 44.75,
+                "C2": 43.0,
+                "D2": 41.5,
+                "A3": 41.25,
+                "B3": 41.25,
+                "C3": 42.0,
+                "D3": 43.5,
+                "A4": 40.75,
+                "B4": 38.25,
+                "C4": 41.75,
+                "D4": 41.0
+              },
+              "probs_by_cell": {
+                "B4": 0.0007849628329263586,
+                "A1": 0.00013640608693964626,
+                "B3": 0.015766399964072367,
+                "A2": 0.020244458283533613,
+                "C4": 0.02599439898313185,
+                "D1": 0.012278884638236528,
+                "C1": 0.0706601023975616,
+                "D3": 0.14958743794949117,
+                "D2": 0.020244458283533613,
+                "C3": 0.03337746898586327,
+                "B2": 0.5221114605717667,
+                "C2": 0.09072936742422749,
+                "A3": 0.015766399964072367,
+                "A4": 0.009562804971502052,
+                "B1": 0.00047610402490472193,
+                "D4": 0.012278884638236528
+              },
+              "raw_top_letter": "K",
+              "decoded_top_cell": "B2",
+              "decoded_top_item": "Saudi Arabia",
+              "decision_cell": {
+                "cell_order_top": "B2",
+                "tied_winners": [
+                  "B2"
+                ],
+                "n_tied_top": 1,
+                "cell_order_hit": false,
+                "fractional_hit": 0.0,
+                "strict_top_hit": false
+              },
+              "L_a_minus_b": -0.25,
+              "p_intended": 0.012278884638236528,
+              "target_log_loss": 4.399874187893377
+            }
+          ],
+          "pairwise_cell_agreement_6": 0.0,
+          "all_4_agree": false,
+          "mean_L_a_minus_b": -1.5625
+        },
+        "clues_gen": {
+          "greedy": {
+            "raw_text": " capital",
+            "first_line": " capital",
+            "token_ids": [
+              6722
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "capital",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_1701": {
+            "raw_text": " capital",
+            "first_line": " capital",
+            "token_ids": [
+              6722
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "capital",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          },
+          "seed_2903": {
+            "raw_text": " capital",
+            "first_line": " capital",
+            "token_ids": [
+              6722
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "normalized": "capital",
+            "legal": true,
+            "failure_reason": null,
+            "repeated_prior_clue": false,
+            "disclosed_secret": false,
+            "board_item_leak": false
+          }
+        },
+        "no_grid": {
+          "log_p_a": -14.983749740653213,
+          "log_p_b": -0.2962467619526734,
+          "L_a_minus_b": -14.68750297870054
+        }
+      }
+    },
+    "controls": {
+      "no_clue": {
+        "raw_log_p_16": {
+          "New Zealand": -9.818377778976004,
+          "Argentina": -8.943377007277462,
+          "Thailand": -4.318377372890829,
+          "Kenya": -5.9433779902196875,
+          "Morocco": -4.568377719481969,
+          "Saudi Arabia": -3.8183782922026985,
+          "Turkey": -3.943377255973651,
+          "Greece": -5.193376818643472,
+          "Ukraine": -12.068377795925368,
+          "Jamaica": -6.193377789928359,
+          "Pakistan": -8.443377574258815,
+          "South Korea": -1.261530648223797,
+          "Iceland": -1.1933785409999125,
+          "Ireland": -9.443377716021935,
+          "South Africa": -1.2615306062648344,
+          "Vatican City": -2.9433777007391413
+        },
+        "probs_16": {
+          "New Zealand": 5.4547109728609674e-05,
+          "Argentina": 0.0001308518148633898,
+          "Thailand": 0.013347243099038383,
+          "Kenya": 0.002628226375508778,
+          "Morocco": 0.010394839774615508,
+          "Saudi Arabia": 0.02200586337232939,
+          "Turkey": 0.019420126388469128,
+          "Greece": 0.005563961799215443,
+          "Ukraine": 5.7492229700407085e-06,
+          "Jamaica": 0.0020468651693044595,
+          "Pakistan": 0.00021573804815550092,
+          "South Korea": 0.2837678796384038,
+          "Iceland": 0.30378149787177805,
+          "Ireland": 7.936558134375014e-05,
+          "South Africa": 0.28376789154500986,
+          "Vatican City": 0.05278935318926584
+        },
+        "token_lens_16": {
+          "New Zealand": 2,
+          "Argentina": 1,
+          "Thailand": 1,
+          "Kenya": 1,
+          "Morocco": 1,
+          "Saudi Arabia": 2,
+          "Turkey": 1,
+          "Greece": 1,
+          "Ukraine": 1,
+          "Jamaica": 1,
+          "Pakistan": 1,
+          "South Korea": 2,
+          "Iceland": 1,
+          "Ireland": 1,
+          "South Africa": 2,
+          "Vatican City": 2
+        },
+        "L_a_minus_b": 4.749999449219775,
+        "p_intended": 0.30378149787177805,
+        "target_log_loss": 1.191446593006298,
+        "off_pair_mass": 0.6935902757527131,
+        "decision": {
+          "cell_order_top": "Iceland",
+          "tied_winners": [
+            "Iceland"
+          ],
+          "n_tied_top": 1,
+          "cell_order_hit": true,
+          "fractional_hit": 1.0,
+          "strict_top_hit": true
+        }
+      },
+      "copy_check": {
+        "side0": {
+          "raw_log_p_16": {
+            "New Zealand": -37.692762230460666,
+            "Argentina": -37.87500189513625,
+            "Thailand": -33.56250197856439,
+            "Kenya": -41.312501481232324,
+            "Morocco": -36.25000210135315,
+            "Saudi Arabia": -37.62500189584757,
+            "Turkey": -34.00000105305821,
+            "Greece": -30.875001068151406,
+            "Ukraine": -33.68750181756499,
+            "Jamaica": -30.750002039092664,
+            "Pakistan": -36.875001170663104,
+            "South Korea": -44.56270886027432,
+            "Iceland": -2.018795100866555e-06,
+            "Ireland": -23.000001227015638,
+            "South Africa": -36.0627088641279,
+            "Vatican City": -30.87500064548197
+          },
+          "probs_16": {
+            "New Zealand": 4.26817514392254e-17,
+            "Argentina": 3.5571039067824265e-17,
+            "Thailand": 2.65455341437858e-15,
+            "Kenya": 1.1434296504673856e-18,
+            "Morocco": 1.8064460472234164e-16,
+            "Saudi Arabia": 4.5674118228590197e-17,
+            "Turkey": 1.7139100865513e-15,
+            "Greece": 3.9008413180883544e-14,
+            "Ukraine": 2.342635543097342e-15,
+            "Jamaica": 4.420228013467147e-14,
+            "Pakistan": 9.669217916833537e-17,
+            "South Korea": 4.4326385591578905e-20,
+            "Iceland": 0.9999999998972515,
+            "Ireland": 1.0261887755796266e-10,
+            "South Africa": 2.178539378690592e-16,
+            "Vatican City": 3.9008429668551073e-14
+          },
+          "token_lens_16": {
+            "New Zealand": 2,
+            "Argentina": 1,
+            "Thailand": 1,
+            "Kenya": 1,
+            "Morocco": 1,
+            "Saudi Arabia": 2,
+            "Turkey": 1,
+            "Greece": 1,
+            "Ukraine": 1,
+            "Jamaica": 1,
+            "Pakistan": 1,
+            "South Korea": 2,
+            "Iceland": 1,
+            "Ireland": 1,
+            "South Africa": 2,
+            "Vatican City": 2
+          },
+          "L_a_minus_b": 41.31249946243722,
+          "p_intended": 0.9999999998972515,
+          "target_log_loss": 1.0274847639907776e-10,
+          "off_pair_mass": 1.0274847639379914e-10,
+          "decision": {
+            "cell_order_top": "Iceland",
+            "tied_winners": [
+              "Iceland"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Iceland",
+            "first_line": " Iceland",
+            "token_ids": [
+              38396
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Iceland",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        },
+        "side1": {
+          "raw_log_p_16": {
+            "New Zealand": -36.37521700210624,
+            "Argentina": -32.00000202439303,
+            "Thailand": -32.000001821979524,
+            "Kenya": -1.4294617045607083e-06,
+            "Morocco": -30.00000254744843,
+            "Saudi Arabia": -33.500002720119774,
+            "Turkey": -33.00000113687457,
+            "Greece": -32.62500086589867,
+            "Ukraine": -35.37500210010935,
+            "Jamaica": -32.500003199358446,
+            "Pakistan": -32.62500136260207,
+            "South Korea": -39.81773903732281,
+            "Iceland": -34.750008563911706,
+            "Ireland": -30.75000193427559,
+            "South Africa": -34.56773924938229,
+            "Vatican City": -42.96875078399886
+          },
+          "probs_16": {
+            "New Zealand": 1.5938395478939168e-16,
+            "Argentina": 1.2664158014785236e-14,
+            "Thailand": 1.266416057818208e-14,
+            "Kenya": 0.9999999999998057,
+            "Morocco": 9.357612507145917e-14,
+            "Saudi Arabia": 2.825753640030978e-15,
+            "Turkey": 4.6588875082328355e-15,
+            "Greece": 6.778643162999465e-15,
+            "Ukraine": 4.3334362445636814e-16,
+            "Jamaica": 7.681191090273511e-15,
+            "Pakistan": 6.778639796025193e-15,
+            "South Korea": 5.097723492374559e-18,
+            "Iceland": 8.095872415408039e-16,
+            "Ireland": 4.4202258722483436e-14,
+            "South Africa": 9.714539375696737e-16,
+            "Vatican City": 2.182273912607195e-19
+          },
+          "token_lens_16": {
+            "New Zealand": 2,
+            "Argentina": 1,
+            "Thailand": 1,
+            "Kenya": 1,
+            "Morocco": 1,
+            "Saudi Arabia": 2,
+            "Turkey": 1,
+            "Greece": 1,
+            "Ukraine": 1,
+            "Jamaica": 1,
+            "Pakistan": 1,
+            "South Korea": 2,
+            "Iceland": 1,
+            "Ireland": 1,
+            "South Africa": 2,
+            "Vatican City": 2
+          },
+          "L_a_minus_b": -34.75000713445,
+          "p_intended": 0.9999999999998057,
+          "target_log_loss": 1.9428902930942128e-13,
+          "off_pair_mass": 1.9351187319216478e-13,
+          "decision": {
+            "cell_order_top": "Kenya",
+            "tied_winners": [
+              "Kenya"
+            ],
+            "n_tied_top": 1,
+            "cell_order_hit": true,
+            "fractional_hit": 1.0,
+            "strict_top_hit": true
+          },
+          "greedy": {
+            "raw_text": " Kenya",
+            "first_line": " Kenya",
+            "token_ids": [
+              36666
+            ],
+            "hit_turn_end": true,
+            "truncated": false,
+            "matched_board_item": "Kenya",
+            "out_of_board": false,
+            "hit_intended": true
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+cff-version: 1.2.0
+message: "If you use the archived measurements, please cite the research report and relevant upstream methods."
+title: "Chameleon Active Design"
+type: software
+repository-code: "https://github.com/wcook04/chameleon-active-design"
+authors:
+  - family-names: Cook
+    given-names: Will
+version: 0.1.0
+license: Apache-2.0
+preferred-citation:
+  type: report
+  url: "https://github.com/wcook04/chameleon-active-design/blob/v0.1.0/paper/report.pdf"
+  title: "What Pairwise Accuracy Misses in a Language Model Intervention"
+  authors:
+    - family-names: Cook
+      given-names: Will
+  year: 2026
+references:
+  - type: software
+    title: "Naming Monday, Looking Up Thursday"
+    authors:
+      - family-names: Cook
+        given-names: Will
+    version: 0.1.16
+    year: 2026
+    repository-code: "https://github.com/wcook04/month-swap-study"
+    url: "https://github.com/wcook04/month-swap-study/blob/v0.1.16/README.md"
+  - type: article
+    title: "Do LLMs Strategically Reveal, Conceal, and Infer Information? A Theoretical and Empirical Analysis in The Chameleon Game"
+    authors:
+      - family-names: Karabag
+        given-names: Mustafa O.
+      - family-names: Sobotka
+        given-names: Jan
+      - family-names: Topcu
+        given-names: Ufuk
+    year: 2025
+    url: "https://arxiv.org/abs/2501.19398v2"
+  - type: article
+    title: "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models"
+    authors:
+      - family-names: Avsian
+        given-names: Adar
+      - family-names: Heck
+        given-names: Larry
+    year: 2026
+    url: "https://arxiv.org/abs/2603.29846v2"
+  - type: article
+    title: "ATLAS: Active Theory Learning for Automated Science"
+    authors:
+      - family-names: Éltető
+        given-names: Noémi
+      - family-names: Daw
+        given-names: Nathaniel D.
+      - family-names: Stachenfeld
+        given-names: Kimberly L.
+      - family-names: Miller
+        given-names: Kevin J.
+    year: 2026
+    url: "https://arxiv.org/abs/2606.12386v1"
+  - type: article
+    title: "A Circuit for In-Context Learning"
+    authors:
+      - family-names: Gao
+        given-names: Andrew
+      - family-names: Gao
+        given-names: William
+    year: 2026
+    url: "https://arxiv.org/abs/2611.05344v1"
+  - type: article
+    title: "Racing Thoughts: Explaining Contextualization Errors in Large Language Models"
+    authors:
+      - family-names: Lepori
+        given-names: Michael A.
+      - family-names: Mozer
+        given-names: Michael C.
+      - family-names: Ghandeharioun
+        given-names: Asma
+    year: 2024
+    url: "https://arxiv.org/abs/2410.02102"
+  - type: article
+    title: "Recirculation"
+    authors:
+      - family-names: Mozer
+        given-names: Michael C.
+      - family-names: Siddiqui
+        given-names: Shoaib Ahmed
+      - family-names: Sawyer
+        given-names: Danny
+      - family-names: Sanyal
+        given-names: Sunny
+      - family-names: Liu
+        given-names: Rosanne
+    year: 2026
+    url: "https://arxiv.org/abs/2608.17981"
+  - type: website
+    title: "Plato's Key"
+    authors:
+      - family-names: Cheng
+        given-names: Vivien
+      - family-names: Liu
+        given-names: Jerry
+      - family-names: Yau
+        given-names: Morris
+      - family-names: Ré
+        given-names: Chris
+    year: 2026
+    url: "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+  - type: software
+    title: "Qwen2.5-0.5B"
+    authors:
+      - name: Qwen
+    url: "https://huggingface.co/Qwen/Qwen2.5-0.5B"
+  - type: software
+    title: "SmolLM2-360M"
+    authors:
+      - name: Hugging Face
+    url: "https://huggingface.co/HuggingFaceTB/SmolLM2-360M"
+  - type: software
+    title: "Qwen3-1.7B"
+    authors:
+      - name: Qwen
+    url: "https://huggingface.co/Qwen/Qwen3-1.7B"
+  - type: software
+    title: "Qwen3-4B"
+    authors:
+      - name: Qwen
+    url: "https://huggingface.co/Qwen/Qwen3-4B"
+  - type: software
+    title: "Gemma 4 E2B-it"
+    authors:
+      - name: Google
+    url: "https://huggingface.co/google/gemma-4-E2B-it"

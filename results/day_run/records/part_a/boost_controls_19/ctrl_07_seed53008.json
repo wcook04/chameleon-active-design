@@ -1,0 +1,223 @@
+{
+  "record_key": "baee09afea169529af307c7e4f71c10fad79c268e7358a4f2898a26a28c7b3bb",
+  "status": "ok",
+  "payload": {
+    "ctrl_idx": 7,
+    "seed": 53008,
+    "heads": [
+      [
+        21,
+        21
+      ],
+      [
+        22,
+        15
+      ],
+      [
+        23,
+        20
+      ],
+      [
+        24,
+        18
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        29,
+        12
+      ],
+      [
+        30,
+        3
+      ],
+      [
+        35,
+        21
+      ]
+    ],
+    "gain_applied": 2.0,
+    "layer_norm_ratios": {
+      "21": 0.93373,
+      "22": 1.08041,
+      "23": 0.93821,
+      "24": 1.03468,
+      "29": 1.059,
+      "30": 1.03734,
+      "35": 0.91924
+    },
+    "pairs": [
+      {
+        "pair_idx": 0,
+        "card": "food",
+        "family": "food",
+        "D_early": 8.406248689291033,
+        "D_late": 11.906250800451781,
+        "D_mean": 10.156249744871406,
+        "L_by_history": {
+          "side0_early": 14.937502334120726,
+          "side0_late": 14.812502402981451,
+          "side1_early": -1.8749950444613397,
+          "side1_late": -8.999999197922111
+        }
+      },
+      {
+        "pair_idx": 1,
+        "card": "movies",
+        "family": "movies",
+        "D_early": 1.437500545926813,
+        "D_late": 1.8749979918380628,
+        "D_mean": 1.656249268882438,
+        "L_by_history": {
+          "side0_early": 1.3750065084385916,
+          "side0_late": 1.6250041942560927,
+          "side1_early": -1.4999945834150346,
+          "side1_late": -2.124991789420033
+        }
+      },
+      {
+        "pair_idx": 2,
+        "card": "countries_01",
+        "family": "countries",
+        "D_early": 4.500004279534753,
+        "D_late": 3.4999987341820376,
+        "D_mean": 4.000001506858395,
+        "L_by_history": {
+          "side0_early": -3.249983044952753,
+          "side0_late": -3.499989876092897,
+          "side1_early": -12.24999160402226,
+          "side1_late": -10.499987344456972
+        }
+      },
+      {
+        "pair_idx": 3,
+        "card": "fairy_tales",
+        "family": "fairy_tales",
+        "D_early": -0.0624999627106142,
+        "D_late": 4.1249999964576425,
+        "D_mean": 2.031250016873514,
+        "L_by_history": {
+          "side0_early": 4.375000021418643,
+          "side0_late": 7.999999945629241,
+          "side1_early": 4.499999946839871,
+          "side1_late": -0.2500000472860435
+        }
+      },
+      {
+        "pair_idx": 4,
+        "card": "musicals",
+        "family": "musicals",
+        "D_early": -0.6874999932720893,
+        "D_late": -0.06250002845494684,
+        "D_mean": -0.3750000108635181,
+        "L_by_history": {
+          "side0_early": -12.000000275673308,
+          "side0_late": -12.50000032447199,
+          "side1_early": -10.62500028912913,
+          "side1_late": -12.375000267562097
+        }
+      },
+      {
+        "pair_idx": 5,
+        "card": "countries_02",
+        "family": "countries",
+        "D_early": 10.250000340804407,
+        "D_late": 11.81250035824529,
+        "D_mean": 11.031250349524848,
+        "L_by_history": {
+          "side0_early": 3.9999999289257744,
+          "side0_late": 5.749999729547024,
+          "side1_early": -16.50000075268304,
+          "side1_late": -17.875000986943554
+        }
+      },
+      {
+        "pair_idx": 6,
+        "card": "food",
+        "family": "food",
+        "D_early": 3.1875391260870174,
+        "D_late": 7.37518975098747,
+        "D_mean": 5.281364438537244,
+        "L_by_history": {
+          "side0_early": 2.3752149018447604,
+          "side0_late": 4.000381631724434,
+          "side1_early": -3.9998633503292744,
+          "side1_late": -10.749997870250507
+        }
+      },
+      {
+        "pair_idx": 7,
+        "card": "movies",
+        "family": "movies",
+        "D_early": 8.934096187233033,
+        "D_late": 14.750041468689558,
+        "D_mean": 11.842068827961295,
+        "L_by_history": {
+          "side0_early": 1.3680855509457466,
+          "side0_late": 11.125111240209026,
+          "side1_early": -16.50010682352032,
+          "side1_late": -18.37497169717009
+        }
+      },
+      {
+        "pair_idx": 8,
+        "card": "countries_01",
+        "family": "countries",
+        "D_early": 22.125005468141676,
+        "D_late": 12.93750406190263,
+        "D_mean": 17.531254765022155,
+        "L_by_history": {
+          "side0_early": 32.37501058518843,
+          "side0_late": 14.12500419191213,
+          "side1_early": -11.875000351094926,
+          "side1_late": -11.75000393189313
+        }
+      },
+      {
+        "pair_idx": 9,
+        "card": "fairy_tales",
+        "family": "fairy_tales",
+        "D_early": 12.875000891717384,
+        "D_late": 12.375000448161174,
+        "D_mean": 12.62500066993928,
+        "L_by_history": {
+          "side0_early": 10.12500526037017,
+          "side0_late": 12.375005464391172,
+          "side1_early": -15.624996523064599,
+          "side1_late": -12.374995431931175
+        }
+      },
+      {
+        "pair_idx": 10,
+        "card": "musicals",
+        "family": "musicals",
+        "D_early": 1.875000295875454,
+        "D_late": 3.000000188281314,
+        "D_mean": 2.437500242078384,
+        "L_by_history": {
+          "side0_early": 3.1249998789288114,
+          "side0_late": 0.24999965527295842,
+          "side1_early": -0.6250007128220965,
+          "side1_late": -5.75000072128967
+        }
+      },
+      {
+        "pair_idx": 11,
+        "card": "countries_02",
+        "family": "countries",
+        "D_early": 18.56250015418223,
+        "D_late": 13.25000000128972,
+        "D_mean": 15.906250077735976,
+        "L_by_history": {
+          "side0_early": 15.875000295011894,
+          "side0_late": 12.62500007470792,
+          "side1_early": -21.25000001335257,
+          "side1_late": -13.87499992787152
+        }
+      }
+    ],
+    "D_equal_family": 6.988906154785073
+  }
+}

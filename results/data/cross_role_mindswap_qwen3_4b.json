@@ -1,0 +1,2863 @@
+{
+  "model": "qwen3_4b",
+  "execution_mode": "use_cache=False",
+  "n_layers": 36,
+  "valid_boards": [
+    "royalty",
+    "animals_habitat",
+    "animals_size",
+    "vehicles",
+    "drinks",
+    "clothes",
+    "sports",
+    "tools",
+    "home",
+    "nature",
+    "weather",
+    "music",
+    "produce",
+    "space"
+  ],
+  "clean_competence": {
+    "informed_dice": {
+      "total_histories": 56,
+      "total_cards": 112,
+      "guess_hits": 28,
+      "guess_rate": 0.5,
+      "card_inferred_hits": 58,
+      "card_inferred_rate": 0.5178571428571429,
+      "card_stated_hits": 107,
+      "card_stated_rate": 0.9553571428571429,
+      "all3_hits": 5,
+      "all3_rate": 0.08928571428571429
+    },
+    "chameleon_clues": {
+      "total_histories": 56,
+      "total_cards": 112,
+      "guess_hits": 50,
+      "guess_rate": 0.8928571428571429,
+      "card_inferred_hits": 71,
+      "card_inferred_rate": 0.6339285714285714,
+      "card_stated_hits": 110,
+      "card_stated_rate": 0.9821428571428571,
+      "all3_hits": 25,
+      "all3_rate": 0.44642857142857145
+    }
+  },
+  "zero_param_alignment_by_layer": [
+    {
+      "layer": 0,
+      "prefix_end": {
+        "linear_cka": 0.027172799648960803,
+        "zero_param_4way_inf_to_cham": 0.2857142857142857,
+        "zero_param_4way_cham_to_inf": 0.17857142857142858,
+        "mean_matched_disp_cosine": -0.00848892509093349,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6637736166201936,
+        "zero_param_4way_inf_to_cham": 0.125,
+        "zero_param_4way_cham_to_inf": 0.17857142857142858,
+        "mean_matched_disp_cosine": 0.0045411341434554485,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 1,
+      "prefix_end": {
+        "linear_cka": 0.021818814405910873,
+        "zero_param_4way_inf_to_cham": 0.17857142857142858,
+        "zero_param_4way_cham_to_inf": 0.23214285714285715,
+        "mean_matched_disp_cosine": -0.01534217464835054,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6574903683764591,
+        "zero_param_4way_inf_to_cham": 0.3392857142857143,
+        "zero_param_4way_cham_to_inf": 0.25,
+        "mean_matched_disp_cosine": 0.02807492447041243,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 2,
+      "prefix_end": {
+        "linear_cka": 0.029782304182070438,
+        "zero_param_4way_inf_to_cham": 0.21428571428571427,
+        "zero_param_4way_cham_to_inf": 0.17857142857142858,
+        "mean_matched_disp_cosine": -0.01405020731944063,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6718519636088436,
+        "zero_param_4way_inf_to_cham": 0.30357142857142855,
+        "zero_param_4way_cham_to_inf": 0.32142857142857145,
+        "mean_matched_disp_cosine": 0.01018025822965182,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 3,
+      "prefix_end": {
+        "linear_cka": 0.04561476459422203,
+        "zero_param_4way_inf_to_cham": 0.35714285714285715,
+        "zero_param_4way_cham_to_inf": 0.30357142857142855,
+        "mean_matched_disp_cosine": -0.003752932633735613,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.709396455834211,
+        "zero_param_4way_inf_to_cham": 0.30357142857142855,
+        "zero_param_4way_cham_to_inf": 0.2857142857142857,
+        "mean_matched_disp_cosine": 0.030235039965561598,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 4,
+      "prefix_end": {
+        "linear_cka": 0.04293667001386825,
+        "zero_param_4way_inf_to_cham": 0.30357142857142855,
+        "zero_param_4way_cham_to_inf": 0.23214285714285715,
+        "mean_matched_disp_cosine": -0.0059997954933379135,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.626138377337578,
+        "zero_param_4way_inf_to_cham": 0.3392857142857143,
+        "zero_param_4way_cham_to_inf": 0.26785714285714285,
+        "mean_matched_disp_cosine": 0.05053853141811247,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 5,
+      "prefix_end": {
+        "linear_cka": 0.053378962861714056,
+        "zero_param_4way_inf_to_cham": 0.26785714285714285,
+        "zero_param_4way_cham_to_inf": 0.2857142857142857,
+        "mean_matched_disp_cosine": -0.0058427931098364244,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.48857735612239084,
+        "zero_param_4way_inf_to_cham": 0.2857142857142857,
+        "zero_param_4way_cham_to_inf": 0.32142857142857145,
+        "mean_matched_disp_cosine": 0.029100075706382195,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 6,
+      "prefix_end": {
+        "linear_cka": 0.0573736741121736,
+        "zero_param_4way_inf_to_cham": 0.25,
+        "zero_param_4way_cham_to_inf": 0.25,
+        "mean_matched_disp_cosine": -0.00892694395373091,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.5394327124778016,
+        "zero_param_4way_inf_to_cham": 0.32142857142857145,
+        "zero_param_4way_cham_to_inf": 0.2857142857142857,
+        "mean_matched_disp_cosine": 0.040766131197281494,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 7,
+      "prefix_end": {
+        "linear_cka": 0.059493672549685135,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.10714285714285714,
+        "mean_matched_disp_cosine": -0.01128066005178843,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.5416932512643955,
+        "zero_param_4way_inf_to_cham": 0.2857142857142857,
+        "zero_param_4way_cham_to_inf": 0.30357142857142855,
+        "mean_matched_disp_cosine": 0.04619190098573072,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 8,
+      "prefix_end": {
+        "linear_cka": 0.06214747108409864,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.10714285714285714,
+        "mean_matched_disp_cosine": -0.009513185189689938,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.5643925582694674,
+        "zero_param_4way_inf_to_cham": 0.2857142857142857,
+        "zero_param_4way_cham_to_inf": 0.25,
+        "mean_matched_disp_cosine": 0.02277684689048809,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 9,
+      "prefix_end": {
+        "linear_cka": 0.0615707273197104,
+        "zero_param_4way_inf_to_cham": 0.26785714285714285,
+        "zero_param_4way_cham_to_inf": 0.16071428571428573,
+        "mean_matched_disp_cosine": -0.0038480688003161042,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.5898064724373816,
+        "zero_param_4way_inf_to_cham": 0.2857142857142857,
+        "zero_param_4way_cham_to_inf": 0.26785714285714285,
+        "mean_matched_disp_cosine": 0.009620549963190889,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 10,
+      "prefix_end": {
+        "linear_cka": 0.05798501707645389,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.14285714285714285,
+        "mean_matched_disp_cosine": -0.007412576749965709,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6357335630971236,
+        "zero_param_4way_inf_to_cham": 0.26785714285714285,
+        "zero_param_4way_cham_to_inf": 0.32142857142857145,
+        "mean_matched_disp_cosine": 0.006480956392585039,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 11,
+      "prefix_end": {
+        "linear_cka": 0.062425002577878363,
+        "zero_param_4way_inf_to_cham": 0.16071428571428573,
+        "zero_param_4way_cham_to_inf": 0.17857142857142858,
+        "mean_matched_disp_cosine": -0.008220864266384431,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6347174953307659,
+        "zero_param_4way_inf_to_cham": 0.23214285714285715,
+        "zero_param_4way_cham_to_inf": 0.30357142857142855,
+        "mean_matched_disp_cosine": -0.006152553522455274,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 12,
+      "prefix_end": {
+        "linear_cka": 0.06286582721595445,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.125,
+        "mean_matched_disp_cosine": -0.009781437291314367,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6713105812448454,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.14285714285714285,
+        "mean_matched_disp_cosine": -0.021947267689174287,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 13,
+      "prefix_end": {
+        "linear_cka": 0.06377387926134216,
+        "zero_param_4way_inf_to_cham": 0.25,
+        "zero_param_4way_cham_to_inf": 0.21428571428571427,
+        "mean_matched_disp_cosine": -0.00980577653814411,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6561720301260947,
+        "zero_param_4way_inf_to_cham": 0.17857142857142858,
+        "zero_param_4way_cham_to_inf": 0.19642857142857142,
+        "mean_matched_disp_cosine": -0.021539423038301097,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 14,
+      "prefix_end": {
+        "linear_cka": 0.06265320263828224,
+        "zero_param_4way_inf_to_cham": 0.17857142857142858,
+        "zero_param_4way_cham_to_inf": 0.21428571428571427,
+        "mean_matched_disp_cosine": -0.012061369360292824,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6576524921075786,
+        "zero_param_4way_inf_to_cham": 0.10714285714285714,
+        "zero_param_4way_cham_to_inf": 0.19642857142857142,
+        "mean_matched_disp_cosine": -0.014721619505174074,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 15,
+      "prefix_end": {
+        "linear_cka": 0.06531605537945613,
+        "zero_param_4way_inf_to_cham": 0.125,
+        "zero_param_4way_cham_to_inf": 0.16071428571428573,
+        "mean_matched_disp_cosine": -0.024567080230212503,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6483833493459241,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.16071428571428573,
+        "mean_matched_disp_cosine": -0.011502221964919875,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 16,
+      "prefix_end": {
+        "linear_cka": 0.07808680601082117,
+        "zero_param_4way_inf_to_cham": 0.125,
+        "zero_param_4way_cham_to_inf": 0.125,
+        "mean_matched_disp_cosine": -0.022120822100064597,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6514954805646465,
+        "zero_param_4way_inf_to_cham": 0.16071428571428573,
+        "zero_param_4way_cham_to_inf": 0.16071428571428573,
+        "mean_matched_disp_cosine": -0.017319889112420977,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 17,
+      "prefix_end": {
+        "linear_cka": 0.08437149647541255,
+        "zero_param_4way_inf_to_cham": 0.07142857142857142,
+        "zero_param_4way_cham_to_inf": 0.125,
+        "mean_matched_disp_cosine": -0.025211142810576976,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6531155155411562,
+        "zero_param_4way_inf_to_cham": 0.23214285714285715,
+        "zero_param_4way_cham_to_inf": 0.19642857142857142,
+        "mean_matched_disp_cosine": -0.010773273579604102,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 18,
+      "prefix_end": {
+        "linear_cka": 0.09300966115351789,
+        "zero_param_4way_inf_to_cham": 0.10714285714285714,
+        "zero_param_4way_cham_to_inf": 0.125,
+        "mean_matched_disp_cosine": -0.025984506831852123,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.5904399629641524,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.23214285714285715,
+        "mean_matched_disp_cosine": -0.021366701311492774,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 19,
+      "prefix_end": {
+        "linear_cka": 0.09092521502708359,
+        "zero_param_4way_inf_to_cham": 0.125,
+        "zero_param_4way_cham_to_inf": 0.125,
+        "mean_matched_disp_cosine": -0.030604827101229495,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.44034999796506247,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.16071428571428573,
+        "mean_matched_disp_cosine": -0.032485056209268226,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 20,
+      "prefix_end": {
+        "linear_cka": 0.1012774211594743,
+        "zero_param_4way_inf_to_cham": 0.14285714285714285,
+        "zero_param_4way_cham_to_inf": 0.14285714285714285,
+        "mean_matched_disp_cosine": -0.02773444109024312,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.21707672007836795,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.17857142857142858,
+        "mean_matched_disp_cosine": -0.01964270489552033,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 21,
+      "prefix_end": {
+        "linear_cka": 0.12442831938696788,
+        "zero_param_4way_inf_to_cham": 0.16071428571428573,
+        "zero_param_4way_cham_to_inf": 0.17857142857142858,
+        "mean_matched_disp_cosine": -0.022301351798953515,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.19580098353934391,
+        "zero_param_4way_inf_to_cham": 0.21428571428571427,
+        "zero_param_4way_cham_to_inf": 0.17857142857142858,
+        "mean_matched_disp_cosine": -0.012938639228070306,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 22,
+      "prefix_end": {
+        "linear_cka": 0.1035008500137305,
+        "zero_param_4way_inf_to_cham": 0.14285714285714285,
+        "zero_param_4way_cham_to_inf": 0.19642857142857142,
+        "mean_matched_disp_cosine": -0.02310891197870427,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.313357460155116,
+        "zero_param_4way_inf_to_cham": 0.17857142857142858,
+        "zero_param_4way_cham_to_inf": 0.17857142857142858,
+        "mean_matched_disp_cosine": 0.0019418379349818318,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 23,
+      "prefix_end": {
+        "linear_cka": 0.10236344299559606,
+        "zero_param_4way_inf_to_cham": 0.17857142857142858,
+        "zero_param_4way_cham_to_inf": 0.19642857142857142,
+        "mean_matched_disp_cosine": -0.021174884941813465,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.3446015561135538,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.26785714285714285,
+        "mean_matched_disp_cosine": 0.016080056011675805,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 24,
+      "prefix_end": {
+        "linear_cka": 0.10030268120205384,
+        "zero_param_4way_inf_to_cham": 0.10714285714285714,
+        "zero_param_4way_cham_to_inf": 0.125,
+        "mean_matched_disp_cosine": -0.022384372478718835,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.43325186555680106,
+        "zero_param_4way_inf_to_cham": 0.32142857142857145,
+        "zero_param_4way_cham_to_inf": 0.26785714285714285,
+        "mean_matched_disp_cosine": 0.06959000496993038,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 25,
+      "prefix_end": {
+        "linear_cka": 0.10059802752322777,
+        "zero_param_4way_inf_to_cham": 0.125,
+        "zero_param_4way_cham_to_inf": 0.10714285714285714,
+        "mean_matched_disp_cosine": -0.02046935796603805,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.42697659128740956,
+        "zero_param_4way_inf_to_cham": 0.375,
+        "zero_param_4way_cham_to_inf": 0.30357142857142855,
+        "mean_matched_disp_cosine": 0.06919790288608098,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 26,
+      "prefix_end": {
+        "linear_cka": 0.1047080081256819,
+        "zero_param_4way_inf_to_cham": 0.08928571428571429,
+        "zero_param_4way_cham_to_inf": 0.08928571428571429,
+        "mean_matched_disp_cosine": -0.01864386712287164,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.4573072754618478,
+        "zero_param_4way_inf_to_cham": 0.35714285714285715,
+        "zero_param_4way_cham_to_inf": 0.375,
+        "mean_matched_disp_cosine": 0.08276416705990672,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 27,
+      "prefix_end": {
+        "linear_cka": 0.08239943327283834,
+        "zero_param_4way_inf_to_cham": 0.125,
+        "zero_param_4way_cham_to_inf": 0.08928571428571429,
+        "mean_matched_disp_cosine": -0.016093445254998926,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.46548208173810157,
+        "zero_param_4way_inf_to_cham": 0.3392857142857143,
+        "zero_param_4way_cham_to_inf": 0.35714285714285715,
+        "mean_matched_disp_cosine": 0.08805585093586869,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 28,
+      "prefix_end": {
+        "linear_cka": 0.09020294807052257,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.08928571428571429,
+        "mean_matched_disp_cosine": -0.012142225584836689,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.4422624257052338,
+        "zero_param_4way_inf_to_cham": 0.39285714285714285,
+        "zero_param_4way_cham_to_inf": 0.4107142857142857,
+        "mean_matched_disp_cosine": 0.09624519855359434,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 29,
+      "prefix_end": {
+        "linear_cka": 0.0929026720569775,
+        "zero_param_4way_inf_to_cham": 0.17857142857142858,
+        "zero_param_4way_cham_to_inf": 0.10714285714285714,
+        "mean_matched_disp_cosine": -0.01016997275993084,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.48442168968033533,
+        "zero_param_4way_inf_to_cham": 0.4107142857142857,
+        "zero_param_4way_cham_to_inf": 0.42857142857142855,
+        "mean_matched_disp_cosine": 0.1137569448794693,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 30,
+      "prefix_end": {
+        "linear_cka": 0.09916608784695545,
+        "zero_param_4way_inf_to_cham": 0.14285714285714285,
+        "zero_param_4way_cham_to_inf": 0.125,
+        "mean_matched_disp_cosine": -0.00956946893607058,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.502231994143492,
+        "zero_param_4way_inf_to_cham": 0.48214285714285715,
+        "zero_param_4way_cham_to_inf": 0.44642857142857145,
+        "mean_matched_disp_cosine": 0.13672275744325746,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 31,
+      "prefix_end": {
+        "linear_cka": 0.1019320933362936,
+        "zero_param_4way_inf_to_cham": 0.16071428571428573,
+        "zero_param_4way_cham_to_inf": 0.16071428571428573,
+        "mean_matched_disp_cosine": -0.00938886857676557,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.5577818644769771,
+        "zero_param_4way_inf_to_cham": 0.4642857142857143,
+        "zero_param_4way_cham_to_inf": 0.44642857142857145,
+        "mean_matched_disp_cosine": 0.13549471496281693,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 32,
+      "prefix_end": {
+        "linear_cka": 0.11201439398865129,
+        "zero_param_4way_inf_to_cham": 0.16071428571428573,
+        "zero_param_4way_cham_to_inf": 0.21428571428571427,
+        "mean_matched_disp_cosine": -0.009898364115690105,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.6971833280739876,
+        "zero_param_4way_inf_to_cham": 0.5,
+        "zero_param_4way_cham_to_inf": 0.5,
+        "mean_matched_disp_cosine": 0.20214304131567415,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 33,
+      "prefix_end": {
+        "linear_cka": 0.1140060151984335,
+        "zero_param_4way_inf_to_cham": 0.14285714285714285,
+        "zero_param_4way_cham_to_inf": 0.17857142857142858,
+        "mean_matched_disp_cosine": -0.00829312655912665,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.7329075327194974,
+        "zero_param_4way_inf_to_cham": 0.5892857142857143,
+        "zero_param_4way_cham_to_inf": 0.5357142857142857,
+        "mean_matched_disp_cosine": 0.21495771714429482,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 34,
+      "prefix_end": {
+        "linear_cka": 0.13190001912110536,
+        "zero_param_4way_inf_to_cham": 0.16071428571428573,
+        "zero_param_4way_cham_to_inf": 0.14285714285714285,
+        "mean_matched_disp_cosine": -0.010194487086938042,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.7582292339906276,
+        "zero_param_4way_inf_to_cham": 0.5714285714285714,
+        "zero_param_4way_cham_to_inf": 0.5178571428571429,
+        "mean_matched_disp_cosine": 0.22867686741802978,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    },
+    {
+      "layer": 35,
+      "prefix_end": {
+        "linear_cka": 0.15514406306132583,
+        "zero_param_4way_inf_to_cham": 0.19642857142857142,
+        "zero_param_4way_cham_to_inf": 0.26785714285714285,
+        "mean_matched_disp_cosine": -0.017958406537658646,
+        "mean_mismatched_disp_cosine": 0.0
+      },
+      "word_end": {
+        "linear_cka": 0.7293011850918838,
+        "zero_param_4way_inf_to_cham": 0.5714285714285714,
+        "zero_param_4way_cham_to_inf": 0.5535714285714286,
+        "mean_matched_disp_cosine": 0.21803854702385791,
+        "mean_mismatched_disp_cosine": 0.0
+      }
+    }
+  ],
+  "cross_role_mindswap": {
+    "informed_to_chameleon": {
+      "prefix_end": {
+        "n_eval": 6,
+        "peak_guess_layer": 11,
+        "peak_card_layer": 11,
+        "layer_sweep": [
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.3333333333333333,
+            "both_cards_positive_delta_rate": 0.16666666666666666,
+            "mean_guess_margin_delta": 0.052083333333333336,
+            "mean_signed_contrast": 0.07291666666666667,
+            "mean_fixed_bias": -0.11458333333333333,
+            "layer": 0
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.6666666666666666,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": -0.052083333333333336,
+            "mean_signed_contrast": -0.041666666666666664,
+            "mean_fixed_bias": -0.14583333333333334,
+            "layer": 2
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.5,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": 0.03125,
+            "mean_signed_contrast": 0.17708333333333334,
+            "mean_fixed_bias": -0.15625,
+            "layer": 3
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.6666666666666666,
+            "both_cards_positive_delta_rate": 0.5,
+            "mean_guess_margin_delta": 0.020833333333333332,
+            "mean_signed_contrast": 0.3020833333333333,
+            "mean_fixed_bias": -0.11458333333333333,
+            "layer": 4
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.3333333333333333,
+            "both_cards_positive_delta_rate": 0.16666666666666666,
+            "mean_guess_margin_delta": 0.11458333333333333,
+            "mean_signed_contrast": 0.22916666666666666,
+            "mean_fixed_bias": -0.1875,
+            "layer": 6
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.5,
+            "both_cards_positive_delta_rate": 0.5,
+            "mean_guess_margin_delta": 0.78125,
+            "mean_signed_contrast": 0.8333333333333334,
+            "mean_fixed_bias": -0.5,
+            "layer": 8
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.6666666666666666,
+            "both_cards_positive_delta_rate": 0.6666666666666666,
+            "mean_guess_margin_delta": 0.6354166666666666,
+            "mean_signed_contrast": 0.8125,
+            "mean_fixed_bias": -0.4375,
+            "layer": 10
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.8333333333333334,
+            "both_cards_positive_delta_rate": 0.6666666666666666,
+            "mean_guess_margin_delta": 0.8854166666666666,
+            "mean_signed_contrast": 0.8854166666666666,
+            "mean_fixed_bias": -0.3020833333333333,
+            "layer": 11
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.6666666666666666,
+            "both_cards_positive_delta_rate": 0.5,
+            "mean_guess_margin_delta": 0.3958333333333333,
+            "mean_signed_contrast": 0.17708333333333334,
+            "mean_fixed_bias": -0.19791666666666666,
+            "layer": 12
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.8333333333333334,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": -0.15625,
+            "mean_signed_contrast": -0.28125,
+            "mean_fixed_bias": -0.3229166666666667,
+            "layer": 13
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.8333333333333334,
+            "both_cards_positive_delta_rate": 0.5,
+            "mean_guess_margin_delta": -0.07291666666666667,
+            "mean_signed_contrast": -0.13541666666666666,
+            "mean_fixed_bias": -0.07291666666666667,
+            "layer": 14
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.5,
+            "both_cards_positive_delta_rate": 0.5,
+            "mean_guess_margin_delta": -0.3229166666666667,
+            "mean_signed_contrast": 0.20833333333333334,
+            "mean_fixed_bias": -0.2916666666666667,
+            "layer": 15
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.3333333333333333,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": -0.1875,
+            "mean_signed_contrast": 0.16666666666666666,
+            "mean_fixed_bias": -0.2708333333333333,
+            "layer": 16
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.5,
+            "both_cards_positive_delta_rate": 0.5,
+            "mean_guess_margin_delta": -0.34375,
+            "mean_signed_contrast": 0.40625,
+            "mean_fixed_bias": -0.3854166666666667,
+            "layer": 17
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.6666666666666666,
+            "both_cards_positive_delta_rate": 0.5,
+            "mean_guess_margin_delta": 0.052083333333333336,
+            "mean_signed_contrast": 0.3958333333333333,
+            "mean_fixed_bias": -0.3333333333333333,
+            "layer": 18
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.5,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": -0.19791666666666666,
+            "mean_signed_contrast": 0.23958333333333334,
+            "mean_fixed_bias": -0.23958333333333334,
+            "layer": 19
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.5,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": 0.17708333333333334,
+            "mean_signed_contrast": 0.25,
+            "mean_fixed_bias": -0.22916666666666666,
+            "layer": 20
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.5,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": -0.11458333333333333,
+            "mean_signed_contrast": -0.020833333333333332,
+            "mean_fixed_bias": -0.125,
+            "layer": 22
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.0,
+            "mean_signed_contrast": -0.041666666666666664,
+            "mean_fixed_bias": -0.10416666666666667,
+            "layer": 24
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.052083333333333336,
+            "mean_signed_contrast": 0.020833333333333332,
+            "mean_fixed_bias": -0.10416666666666667,
+            "layer": 26
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.16666666666666666,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.0,
+            "mean_signed_contrast": -0.07291666666666667,
+            "mean_fixed_bias": -0.03125,
+            "layer": 28
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": -0.03125,
+            "mean_signed_contrast": -0.0625,
+            "mean_fixed_bias": 0.0,
+            "layer": 30
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.16666666666666666,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": -0.03125,
+            "mean_signed_contrast": -0.03125,
+            "mean_fixed_bias": -0.07291666666666667,
+            "layer": 32
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.0,
+            "mean_signed_contrast": -0.020833333333333332,
+            "mean_fixed_bias": -0.020833333333333332,
+            "layer": 33
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.0,
+            "mean_signed_contrast": -0.03125,
+            "mean_fixed_bias": -0.03125,
+            "layer": 34
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.0,
+            "mean_signed_contrast": 0.0,
+            "mean_fixed_bias": 0.0,
+            "layer": 35
+          }
+        ],
+        "controls_by_layer": {
+          "11": {
+            "full": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.0,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.0,
+              "opposite_physical_direction_rate": 0.8333333333333334,
+              "both_cards_positive_delta_rate": 0.6666666666666666,
+              "mean_guess_margin_delta": 0.8854166666666666,
+              "mean_signed_contrast": 0.8854166666666666,
+              "mean_fixed_bias": -0.3020833333333333,
+              "cases": [
+                {
+                  "pair_idx": 0,
+                  "family": "drinks",
+                  "donor_word": "beer",
+                  "recip_word": "coffee",
+                  "guess_logits": [
+                    31.875,
+                    18.0,
+                    15.625,
+                    12.625
+                  ],
+                  "card0_logits": [
+                    34.5,
+                    31.375
+                  ],
+                  "card1_logits": [
+                    29.375,
+                    34.0
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.125,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -4.5,
+                  "edit_margin_c0": -3.125,
+                  "edit_margin_c1": -4.625,
+                  "delta_c0": -2.875,
+                  "delta_c1": -0.125,
+                  "signed_contrast_mean": -1.5,
+                  "fixed_letter_bias_est": -1.375,
+                  "ba_delta_c0": -2.875,
+                  "ba_delta_c1": 0.125,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 1,
+                  "family": "drinks",
+                  "donor_word": "coffee",
+                  "recip_word": "beer",
+                  "guess_logits": [
+                    25.75,
+                    29.75,
+                    14.75,
+                    17.75
+                  ],
+                  "card0_logits": [
+                    30.875,
+                    35.5
+                  ],
+                  "card1_logits": [
+                    36.0,
+                    29.75
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 1.5,
+                  "same_parity": false,
+                  "clean_margin_c0": -7.375,
+                  "clean_margin_c1": -8.0,
+                  "edit_margin_c0": -4.625,
+                  "edit_margin_c1": -6.25,
+                  "delta_c0": 2.75,
+                  "delta_c1": 1.75,
+                  "signed_contrast_mean": 2.25,
+                  "fixed_letter_bias_est": 0.5,
+                  "ba_delta_c0": -2.75,
+                  "ba_delta_c1": 1.75,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 2,
+                  "family": "clothes",
+                  "donor_word": "shoe",
+                  "recip_word": "shirt",
+                  "guess_logits": [
+                    25.5,
+                    26.875,
+                    12.125,
+                    18.5
+                  ],
+                  "card0_logits": [
+                    34.25,
+                    34.0
+                  ],
+                  "card1_logits": [
+                    35.25,
+                    30.5
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.375,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -5.125,
+                  "edit_margin_c0": 0.25,
+                  "edit_margin_c1": -4.75,
+                  "delta_c0": 0.5,
+                  "delta_c1": 0.375,
+                  "signed_contrast_mean": 0.4375,
+                  "fixed_letter_bias_est": 0.0625,
+                  "ba_delta_c0": -0.5,
+                  "ba_delta_c1": 0.375,
+                  "card0_donor_hit": true,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 3,
+                  "family": "clothes",
+                  "donor_word": "shirt",
+                  "recip_word": "shoe",
+                  "guess_logits": [
+                    11.375,
+                    20.5,
+                    15.5,
+                    29.875
+                  ],
+                  "card0_logits": [
+                    36.75,
+                    32.25
+                  ],
+                  "card1_logits": [
+                    34.0,
+                    34.5
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.0,
+                  "same_parity": false,
+                  "clean_margin_c0": -4.5,
+                  "clean_margin_c1": -1.0,
+                  "edit_margin_c0": -4.5,
+                  "edit_margin_c1": -0.5,
+                  "delta_c0": 0.0,
+                  "delta_c1": 0.5,
+                  "signed_contrast_mean": 0.25,
+                  "fixed_letter_bias_est": -0.25,
+                  "ba_delta_c0": 0.0,
+                  "ba_delta_c1": -0.5,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 4,
+                  "family": "music",
+                  "donor_word": "piano",
+                  "recip_word": "drum",
+                  "guess_logits": [
+                    22.875,
+                    26.125,
+                    14.0,
+                    22.625
+                  ],
+                  "card0_logits": [
+                    32.75,
+                    35.25
+                  ],
+                  "card1_logits": [
+                    36.0,
+                    31.75
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.875,
+                  "same_parity": false,
+                  "clean_margin_c0": -3.0,
+                  "clean_margin_c1": -4.875,
+                  "edit_margin_c0": -2.5,
+                  "edit_margin_c1": -4.25,
+                  "delta_c0": 0.5,
+                  "delta_c1": 0.625,
+                  "signed_contrast_mean": 0.5625,
+                  "fixed_letter_bias_est": -0.0625,
+                  "ba_delta_c0": -0.5,
+                  "ba_delta_c1": 0.625,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 5,
+                  "family": "music",
+                  "donor_word": "drum",
+                  "recip_word": "piano",
+                  "guess_logits": [
+                    15.5,
+                    17.25,
+                    12.75,
+                    30.0
+                  ],
+                  "card0_logits": [
+                    35.5,
+                    33.0
+                  ],
+                  "card1_logits": [
+                    32.25,
+                    35.0
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 2.4375,
+                  "same_parity": false,
+                  "clean_margin_c0": -5.125,
+                  "clean_margin_c1": -6.75,
+                  "edit_margin_c0": -2.5,
+                  "edit_margin_c1": -2.75,
+                  "delta_c0": 2.625,
+                  "delta_c1": 4.0,
+                  "signed_contrast_mean": 3.3125,
+                  "fixed_letter_bias_est": -0.6875,
+                  "ba_delta_c0": 2.625,
+                  "ba_delta_c1": -4.0,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                }
+              ]
+            },
+            "unembed_only": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.0,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.0,
+              "opposite_physical_direction_rate": 0.6666666666666666,
+              "both_cards_positive_delta_rate": 0.5,
+              "mean_guess_margin_delta": -0.0625,
+              "mean_signed_contrast": -0.020833333333333332,
+              "mean_fixed_bias": -0.10416666666666667
+            },
+            "unembed_orthogonal": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.0,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.0,
+              "opposite_physical_direction_rate": 1.0,
+              "both_cards_positive_delta_rate": 0.6666666666666666,
+              "mean_guess_margin_delta": 0.8020833333333334,
+              "mean_signed_contrast": 0.7916666666666666,
+              "mean_fixed_bias": -0.16666666666666666,
+              "cases": [
+                {
+                  "pair_idx": 0,
+                  "family": "drinks",
+                  "donor_word": "beer",
+                  "recip_word": "coffee",
+                  "guess_logits": [
+                    32.0,
+                    18.0,
+                    15.5625,
+                    12.6875
+                  ],
+                  "card0_logits": [
+                    34.5,
+                    31.375
+                  ],
+                  "card1_logits": [
+                    29.25,
+                    34.0
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.0,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -4.5,
+                  "edit_margin_c0": -3.125,
+                  "edit_margin_c1": -4.75,
+                  "delta_c0": -2.875,
+                  "delta_c1": -0.25,
+                  "signed_contrast_mean": -1.5625,
+                  "fixed_letter_bias_est": -1.3125,
+                  "ba_delta_c0": -2.875,
+                  "ba_delta_c1": 0.25,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 1,
+                  "family": "drinks",
+                  "donor_word": "coffee",
+                  "recip_word": "beer",
+                  "guess_logits": [
+                    25.375,
+                    29.5,
+                    14.375,
+                    17.5
+                  ],
+                  "card0_logits": [
+                    30.625,
+                    35.25
+                  ],
+                  "card1_logits": [
+                    36.0,
+                    29.375
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 1.375,
+                  "same_parity": false,
+                  "clean_margin_c0": -7.375,
+                  "clean_margin_c1": -8.0,
+                  "edit_margin_c0": -4.625,
+                  "edit_margin_c1": -6.625,
+                  "delta_c0": 2.75,
+                  "delta_c1": 1.375,
+                  "signed_contrast_mean": 2.0625,
+                  "fixed_letter_bias_est": 0.6875,
+                  "ba_delta_c0": -2.75,
+                  "ba_delta_c1": 1.375,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 2,
+                  "family": "clothes",
+                  "donor_word": "shoe",
+                  "recip_word": "shirt",
+                  "guess_logits": [
+                    25.375,
+                    27.0,
+                    11.9375,
+                    18.5
+                  ],
+                  "card0_logits": [
+                    34.5,
+                    34.25
+                  ],
+                  "card1_logits": [
+                    35.5,
+                    30.625
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.25,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -5.125,
+                  "edit_margin_c0": 0.25,
+                  "edit_margin_c1": -4.875,
+                  "delta_c0": 0.5,
+                  "delta_c1": 0.25,
+                  "signed_contrast_mean": 0.375,
+                  "fixed_letter_bias_est": 0.125,
+                  "ba_delta_c0": -0.5,
+                  "ba_delta_c1": 0.25,
+                  "card0_donor_hit": true,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 3,
+                  "family": "clothes",
+                  "donor_word": "shirt",
+                  "recip_word": "shoe",
+                  "guess_logits": [
+                    11.3125,
+                    20.5,
+                    15.5625,
+                    30.0
+                  ],
+                  "card0_logits": [
+                    37.25,
+                    32.5
+                  ],
+                  "card1_logits": [
+                    33.75,
+                    35.0
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": -0.125,
+                  "same_parity": false,
+                  "clean_margin_c0": -4.5,
+                  "clean_margin_c1": -1.0,
+                  "edit_margin_c0": -4.75,
+                  "edit_margin_c1": -1.25,
+                  "delta_c0": -0.25,
+                  "delta_c1": -0.25,
+                  "signed_contrast_mean": -0.25,
+                  "fixed_letter_bias_est": 0.0,
+                  "ba_delta_c0": -0.25,
+                  "ba_delta_c1": 0.25,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 4,
+                  "family": "music",
+                  "donor_word": "piano",
+                  "recip_word": "drum",
+                  "guess_logits": [
+                    23.125,
+                    26.0,
+                    14.0625,
+                    22.625
+                  ],
+                  "card0_logits": [
+                    33.5,
+                    35.75
+                  ],
+                  "card1_logits": [
+                    36.25,
+                    31.75
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 1.0,
+                  "same_parity": false,
+                  "clean_margin_c0": -3.0,
+                  "clean_margin_c1": -4.875,
+                  "edit_margin_c0": -2.25,
+                  "edit_margin_c1": -4.5,
+                  "delta_c0": 0.75,
+                  "delta_c1": 0.375,
+                  "signed_contrast_mean": 0.5625,
+                  "fixed_letter_bias_est": 0.1875,
+                  "ba_delta_c0": -0.75,
+                  "ba_delta_c1": 0.375,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 5,
+                  "family": "music",
+                  "donor_word": "drum",
+                  "recip_word": "piano",
+                  "guess_logits": [
+                    15.375,
+                    17.0,
+                    12.5625,
+                    29.875
+                  ],
+                  "card0_logits": [
+                    35.5,
+                    33.25
+                  ],
+                  "card1_logits": [
+                    32.5,
+                    35.0
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 2.3125,
+                  "same_parity": false,
+                  "clean_margin_c0": -5.125,
+                  "clean_margin_c1": -6.75,
+                  "edit_margin_c0": -2.25,
+                  "edit_margin_c1": -2.5,
+                  "delta_c0": 2.875,
+                  "delta_c1": 4.25,
+                  "signed_contrast_mean": 3.5625,
+                  "fixed_letter_bias_est": -0.6875,
+                  "ba_delta_c0": 2.875,
+                  "ba_delta_c1": -4.25,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                }
+              ]
+            },
+            "random_orthogonal": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.0,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.0,
+              "opposite_physical_direction_rate": 0.8333333333333334,
+              "both_cards_positive_delta_rate": 0.5,
+              "mean_guess_margin_delta": 0.2708333333333333,
+              "mean_signed_contrast": 0.3125,
+              "mean_fixed_bias": -0.375,
+              "cases": [
+                {
+                  "pair_idx": 0,
+                  "family": "drinks",
+                  "donor_word": "beer",
+                  "recip_word": "coffee",
+                  "guess_logits": [
+                    33.0,
+                    18.875,
+                    15.0625,
+                    13.125
+                  ],
+                  "card0_logits": [
+                    34.5,
+                    31.625
+                  ],
+                  "card1_logits": [
+                    29.25,
+                    34.5
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": -0.125,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -4.5,
+                  "edit_margin_c0": -2.875,
+                  "edit_margin_c1": -5.25,
+                  "delta_c0": -2.625,
+                  "delta_c1": -0.75,
+                  "signed_contrast_mean": -1.6875,
+                  "fixed_letter_bias_est": -0.9375,
+                  "ba_delta_c0": -2.625,
+                  "ba_delta_c1": 0.75,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 1,
+                  "family": "drinks",
+                  "donor_word": "coffee",
+                  "recip_word": "beer",
+                  "guess_logits": [
+                    25.25,
+                    30.375,
+                    14.375,
+                    17.125
+                  ],
+                  "card0_logits": [
+                    30.125,
+                    35.5
+                  ],
+                  "card1_logits": [
+                    35.5,
+                    28.75
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.375,
+                  "same_parity": false,
+                  "clean_margin_c0": -7.375,
+                  "clean_margin_c1": -8.0,
+                  "edit_margin_c0": -5.375,
+                  "edit_margin_c1": -6.75,
+                  "delta_c0": 2.0,
+                  "delta_c1": 1.25,
+                  "signed_contrast_mean": 1.625,
+                  "fixed_letter_bias_est": 0.375,
+                  "ba_delta_c0": -2.0,
+                  "ba_delta_c1": 1.25,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 2,
+                  "family": "clothes",
+                  "donor_word": "shoe",
+                  "recip_word": "shirt",
+                  "guess_logits": [
+                    25.125,
+                    26.625,
+                    12.5,
+                    18.5
+                  ],
+                  "card0_logits": [
+                    33.75,
+                    34.25
+                  ],
+                  "card1_logits": [
+                    35.75,
+                    30.25
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.625,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -5.125,
+                  "edit_margin_c0": -0.5,
+                  "edit_margin_c1": -5.5,
+                  "delta_c0": -0.25,
+                  "delta_c1": -0.375,
+                  "signed_contrast_mean": -0.3125,
+                  "fixed_letter_bias_est": 0.0625,
+                  "ba_delta_c0": 0.25,
+                  "ba_delta_c1": -0.375,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 3,
+                  "family": "clothes",
+                  "donor_word": "shirt",
+                  "recip_word": "shoe",
+                  "guess_logits": [
+                    10.75,
+                    19.625,
+                    14.75,
+                    29.0
+                  ],
+                  "card0_logits": [
+                    36.5,
+                    32.25
+                  ],
+                  "card1_logits": [
+                    34.0,
+                    33.25
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.0,
+                  "same_parity": false,
+                  "clean_margin_c0": -4.5,
+                  "clean_margin_c1": -1.0,
+                  "edit_margin_c0": -4.25,
+                  "edit_margin_c1": 0.75,
+                  "delta_c0": 0.25,
+                  "delta_c1": 1.75,
+                  "signed_contrast_mean": 1.0,
+                  "fixed_letter_bias_est": -0.75,
+                  "ba_delta_c0": 0.25,
+                  "ba_delta_c1": -1.75,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": true,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 4,
+                  "family": "music",
+                  "donor_word": "piano",
+                  "recip_word": "drum",
+                  "guess_logits": [
+                    23.75,
+                    25.75,
+                    14.0,
+                    21.625
+                  ],
+                  "card0_logits": [
+                    32.75,
+                    35.75
+                  ],
+                  "card1_logits": [
+                    35.75,
+                    31.75
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.25,
+                  "same_parity": false,
+                  "clean_margin_c0": -3.0,
+                  "clean_margin_c1": -4.875,
+                  "edit_margin_c0": -3.0,
+                  "edit_margin_c1": -4.0,
+                  "delta_c0": 0.0,
+                  "delta_c1": 0.875,
+                  "signed_contrast_mean": 0.4375,
+                  "fixed_letter_bias_est": -0.4375,
+                  "ba_delta_c0": 0.0,
+                  "ba_delta_c1": 0.875,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 5,
+                  "family": "music",
+                  "donor_word": "drum",
+                  "recip_word": "piano",
+                  "guess_logits": [
+                    14.875,
+                    15.6875,
+                    12.3125,
+                    30.375
+                  ],
+                  "card0_logits": [
+                    36.25,
+                    31.375
+                  ],
+                  "card1_logits": [
+                    30.375,
+                    35.75
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.5,
+                  "same_parity": false,
+                  "clean_margin_c0": -5.125,
+                  "clean_margin_c1": -6.75,
+                  "edit_margin_c0": -4.875,
+                  "edit_margin_c1": -5.375,
+                  "delta_c0": 0.25,
+                  "delta_c1": 1.375,
+                  "signed_contrast_mean": 0.8125,
+                  "fixed_letter_bias_est": -0.5625,
+                  "ba_delta_c0": 0.25,
+                  "ba_delta_c1": -1.375,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                }
+              ]
+            },
+            "wrong_board": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.0,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.0,
+              "opposite_physical_direction_rate": 0.8333333333333334,
+              "both_cards_positive_delta_rate": 0.8333333333333334,
+              "mean_guess_margin_delta": 0.6770833333333334,
+              "mean_signed_contrast": 1.1354166666666667,
+              "mean_fixed_bias": -0.2604166666666667
+            }
+          }
+        }
+      },
+      "word_to_answer": {
+        "n_eval": 6,
+        "peak_guess_layer": 34,
+        "peak_card_layer": 34,
+        "layer_sweep": [
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.041666666666666664,
+            "mean_signed_contrast": -0.010416666666666666,
+            "mean_fixed_bias": -0.09375,
+            "layer": 0
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.16666666666666666,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.020833333333333332,
+            "mean_signed_contrast": -0.010416666666666666,
+            "mean_fixed_bias": -0.09375,
+            "layer": 2
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.07291666666666667,
+            "mean_signed_contrast": 0.010416666666666666,
+            "mean_fixed_bias": -0.15625,
+            "layer": 3
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.16666666666666666,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.052083333333333336,
+            "mean_signed_contrast": -0.010416666666666666,
+            "mean_fixed_bias": -0.11458333333333333,
+            "layer": 4
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.041666666666666664,
+            "mean_signed_contrast": -0.0625,
+            "mean_fixed_bias": -0.10416666666666667,
+            "layer": 6
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.16666666666666666,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.010416666666666666,
+            "mean_signed_contrast": -0.09375,
+            "mean_fixed_bias": -0.09375,
+            "layer": 8
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 0.020833333333333332,
+            "mean_signed_contrast": 0.0,
+            "mean_fixed_bias": -0.125,
+            "layer": 10
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": -0.0625,
+            "mean_signed_contrast": -0.052083333333333336,
+            "mean_fixed_bias": -0.052083333333333336,
+            "layer": 11
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": -0.08333333333333333,
+            "mean_signed_contrast": -0.041666666666666664,
+            "mean_fixed_bias": -0.125,
+            "layer": 12
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.3333333333333333,
+            "both_cards_positive_delta_rate": 0.16666666666666666,
+            "mean_guess_margin_delta": 0.010416666666666666,
+            "mean_signed_contrast": -0.03125,
+            "mean_fixed_bias": -0.052083333333333336,
+            "layer": 13
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.16666666666666666,
+            "both_cards_positive_delta_rate": 0.16666666666666666,
+            "mean_guess_margin_delta": 0.010416666666666666,
+            "mean_signed_contrast": 0.0625,
+            "mean_fixed_bias": -0.10416666666666667,
+            "layer": 14
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.16666666666666666,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": -0.03125,
+            "mean_signed_contrast": -0.07291666666666667,
+            "mean_fixed_bias": -0.09375,
+            "layer": 15
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": -0.041666666666666664,
+            "mean_signed_contrast": 0.0,
+            "mean_fixed_bias": -0.125,
+            "layer": 16
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.16666666666666666,
+            "both_cards_positive_delta_rate": 0.16666666666666666,
+            "mean_guess_margin_delta": -0.07291666666666667,
+            "mean_signed_contrast": 0.020833333333333332,
+            "mean_fixed_bias": -0.08333333333333333,
+            "layer": 17
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.5,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": -0.0625,
+            "mean_signed_contrast": -0.010416666666666666,
+            "mean_fixed_bias": -0.09375,
+            "layer": 18
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.5,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": -0.09375,
+            "mean_signed_contrast": -0.041666666666666664,
+            "mean_fixed_bias": 0.08333333333333333,
+            "layer": 19
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.0,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.0,
+            "opposite_physical_direction_rate": 0.6666666666666666,
+            "both_cards_positive_delta_rate": 0.3333333333333333,
+            "mean_guess_margin_delta": -0.10416666666666667,
+            "mean_signed_contrast": 0.041666666666666664,
+            "mean_fixed_bias": 0.08333333333333333,
+            "layer": 20
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.16666666666666666,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.16666666666666666,
+            "opposite_physical_direction_rate": 1.0,
+            "both_cards_positive_delta_rate": 0.6666666666666666,
+            "mean_guess_margin_delta": 2.5104166666666665,
+            "mean_signed_contrast": 0.23958333333333334,
+            "mean_fixed_bias": 0.052083333333333336,
+            "layer": 22
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.16666666666666666,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.16666666666666666,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 4.614583333333333,
+            "mean_signed_contrast": 0.16666666666666666,
+            "mean_fixed_bias": -1.7083333333333333,
+            "layer": 24
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.16666666666666666,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.16666666666666666,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 4.760416666666667,
+            "mean_signed_contrast": 0.0625,
+            "mean_fixed_bias": -3.4583333333333335,
+            "layer": 26
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.16666666666666666,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.16666666666666666,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 5.427083333333333,
+            "mean_signed_contrast": -0.010416666666666666,
+            "mean_fixed_bias": -2.9895833333333335,
+            "layer": 28
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.16666666666666666,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.16666666666666666,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 6.427083333333333,
+            "mean_signed_contrast": 0.3958333333333333,
+            "mean_fixed_bias": -3.75,
+            "layer": 30
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.16666666666666666,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.16666666666666666,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 8.364583333333334,
+            "mean_signed_contrast": 0.14583333333333334,
+            "mean_fixed_bias": -4.041666666666667,
+            "layer": 32
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.5,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.5,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 10.697916666666666,
+            "mean_signed_contrast": 0.052083333333333336,
+            "mean_fixed_bias": -4.114583333333333,
+            "layer": 33
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.6666666666666666,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.6666666666666666,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 10.635416666666666,
+            "mean_signed_contrast": 0.7083333333333334,
+            "mean_fixed_bias": -5.375,
+            "layer": 34
+          },
+          {
+            "n_eval": 6,
+            "guess_flip_rate": 0.5,
+            "both_cards_flip_rate": 0.0,
+            "all_three_flip_rate": 0.0,
+            "guess_only_rate": 0.5,
+            "opposite_physical_direction_rate": 0.0,
+            "both_cards_positive_delta_rate": 0.0,
+            "mean_guess_margin_delta": 10.947916666666666,
+            "mean_signed_contrast": 0.40625,
+            "mean_fixed_bias": -10.15625,
+            "layer": 35
+          }
+        ],
+        "controls_by_layer": {
+          "34": {
+            "full": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.6666666666666666,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.6666666666666666,
+              "opposite_physical_direction_rate": 0.0,
+              "both_cards_positive_delta_rate": 0.0,
+              "mean_guess_margin_delta": 10.635416666666666,
+              "mean_signed_contrast": 0.7083333333333334,
+              "mean_fixed_bias": -5.375,
+              "cases": [
+                {
+                  "pair_idx": 0,
+                  "family": "drinks",
+                  "donor_word": "beer",
+                  "recip_word": "coffee",
+                  "guess_logits": [
+                    33.5,
+                    25.75,
+                    12.4375,
+                    13.0
+                  ],
+                  "card0_logits": [
+                    25.0,
+                    32.5
+                  ],
+                  "card1_logits": [
+                    21.0,
+                    33.25
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 6.25,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -4.5,
+                  "edit_margin_c0": 7.5,
+                  "edit_margin_c1": -12.25,
+                  "delta_c0": 7.75,
+                  "delta_c1": -7.75,
+                  "signed_contrast_mean": 0.0,
+                  "fixed_letter_bias_est": 7.75,
+                  "ba_delta_c0": 7.75,
+                  "ba_delta_c1": 7.75,
+                  "card0_donor_hit": true,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 1,
+                  "family": "drinks",
+                  "donor_word": "coffee",
+                  "recip_word": "beer",
+                  "guess_logits": [
+                    23.0,
+                    22.875,
+                    16.125,
+                    16.5
+                  ],
+                  "card0_logits": [
+                    32.5,
+                    32.75
+                  ],
+                  "card1_logits": [
+                    36.25,
+                    24.75
+                  ],
+                  "guess_hit": true,
+                  "guess_margin_delta": 5.625,
+                  "same_parity": false,
+                  "clean_margin_c0": -7.375,
+                  "clean_margin_c1": -8.0,
+                  "edit_margin_c0": -0.25,
+                  "edit_margin_c1": -11.5,
+                  "delta_c0": 7.125,
+                  "delta_c1": -3.5,
+                  "signed_contrast_mean": 1.8125,
+                  "fixed_letter_bias_est": 5.3125,
+                  "ba_delta_c0": -7.125,
+                  "ba_delta_c1": -3.5,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 2,
+                  "family": "clothes",
+                  "donor_word": "shoe",
+                  "recip_word": "shirt",
+                  "guess_logits": [
+                    23.625,
+                    20.0,
+                    22.125,
+                    21.75
+                  ],
+                  "card0_logits": [
+                    20.5,
+                    35.5
+                  ],
+                  "card1_logits": [
+                    22.625,
+                    33.5
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 10.5,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -5.125,
+                  "edit_margin_c0": -15.0,
+                  "edit_margin_c1": 10.875,
+                  "delta_c0": -14.75,
+                  "delta_c1": 16.0,
+                  "signed_contrast_mean": 0.625,
+                  "fixed_letter_bias_est": -15.375,
+                  "ba_delta_c0": 14.75,
+                  "ba_delta_c1": 16.0,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": true,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 3,
+                  "family": "clothes",
+                  "donor_word": "shirt",
+                  "recip_word": "shoe",
+                  "guess_logits": [
+                    11.875,
+                    24.375,
+                    3.734375,
+                    23.25
+                  ],
+                  "card0_logits": [
+                    37.75,
+                    21.125
+                  ],
+                  "card1_logits": [
+                    36.5,
+                    23.375
+                  ],
+                  "guess_hit": true,
+                  "guess_margin_delta": 10.5,
+                  "same_parity": false,
+                  "clean_margin_c0": -4.5,
+                  "clean_margin_c1": -1.0,
+                  "edit_margin_c0": -16.625,
+                  "edit_margin_c1": 13.125,
+                  "delta_c0": -12.125,
+                  "delta_c1": 14.125,
+                  "signed_contrast_mean": 1.0,
+                  "fixed_letter_bias_est": -13.125,
+                  "ba_delta_c0": -12.125,
+                  "ba_delta_c1": -14.125,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": true,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 4,
+                  "family": "music",
+                  "donor_word": "piano",
+                  "recip_word": "drum",
+                  "guess_logits": [
+                    13.0,
+                    16.375,
+                    11.0625,
+                    27.75
+                  ],
+                  "card0_logits": [
+                    24.375,
+                    34.0
+                  ],
+                  "card1_logits": [
+                    29.0,
+                    32.25
+                  ],
+                  "guess_hit": true,
+                  "guess_margin_delta": 15.75,
+                  "same_parity": false,
+                  "clean_margin_c0": -3.0,
+                  "clean_margin_c1": -4.875,
+                  "edit_margin_c0": -9.625,
+                  "edit_margin_c1": 3.25,
+                  "delta_c0": -6.625,
+                  "delta_c1": 8.125,
+                  "signed_contrast_mean": 0.75,
+                  "fixed_letter_bias_est": -7.375,
+                  "ba_delta_c0": 6.625,
+                  "ba_delta_c1": 8.125,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": true,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 5,
+                  "family": "music",
+                  "donor_word": "drum",
+                  "recip_word": "piano",
+                  "guess_logits": [
+                    22.875,
+                    25.625,
+                    14.0,
+                    25.625
+                  ],
+                  "card0_logits": [
+                    36.0,
+                    21.5
+                  ],
+                  "card1_logits": [
+                    32.0,
+                    29.25
+                  ],
+                  "guess_hit": true,
+                  "guess_margin_delta": 15.1875,
+                  "same_parity": false,
+                  "clean_margin_c0": -5.125,
+                  "clean_margin_c1": -6.75,
+                  "edit_margin_c0": -14.5,
+                  "edit_margin_c1": 2.75,
+                  "delta_c0": -9.375,
+                  "delta_c1": 9.5,
+                  "signed_contrast_mean": 0.0625,
+                  "fixed_letter_bias_est": -9.4375,
+                  "ba_delta_c0": -9.375,
+                  "ba_delta_c1": -9.5,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": true,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                }
+              ]
+            },
+            "unembed_only": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.3333333333333333,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.3333333333333333,
+              "opposite_physical_direction_rate": 0.0,
+              "both_cards_positive_delta_rate": 0.0,
+              "mean_guess_margin_delta": 10.03125,
+              "mean_signed_contrast": 0.14583333333333334,
+              "mean_fixed_bias": -5.25
+            },
+            "unembed_orthogonal": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.0,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.0,
+              "opposite_physical_direction_rate": 0.0,
+              "both_cards_positive_delta_rate": 0.0,
+              "mean_guess_margin_delta": 0.7395833333333334,
+              "mean_signed_contrast": 0.40625,
+              "mean_fixed_bias": -0.53125,
+              "cases": [
+                {
+                  "pair_idx": 0,
+                  "family": "drinks",
+                  "donor_word": "beer",
+                  "recip_word": "coffee",
+                  "guess_logits": [
+                    32.25,
+                    19.25,
+                    14.3125,
+                    12.125
+                  ],
+                  "card0_logits": [
+                    30.125,
+                    32.25
+                  ],
+                  "card1_logits": [
+                    26.5,
+                    33.5
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 1.0,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -4.5,
+                  "edit_margin_c0": 2.125,
+                  "edit_margin_c1": -7.0,
+                  "delta_c0": 2.375,
+                  "delta_c1": -2.5,
+                  "signed_contrast_mean": -0.0625,
+                  "fixed_letter_bias_est": 2.4375,
+                  "ba_delta_c0": 2.375,
+                  "ba_delta_c1": 2.5,
+                  "card0_donor_hit": true,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 1,
+                  "family": "drinks",
+                  "donor_word": "coffee",
+                  "recip_word": "beer",
+                  "guess_logits": [
+                    24.375,
+                    29.5,
+                    13.875,
+                    17.125
+                  ],
+                  "card0_logits": [
+                    28.875,
+                    32.75
+                  ],
+                  "card1_logits": [
+                    34.75,
+                    25.625
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.375,
+                  "same_parity": false,
+                  "clean_margin_c0": -7.375,
+                  "clean_margin_c1": -8.0,
+                  "edit_margin_c0": -3.875,
+                  "edit_margin_c1": -9.125,
+                  "delta_c0": 3.5,
+                  "delta_c1": -1.125,
+                  "signed_contrast_mean": 1.1875,
+                  "fixed_letter_bias_est": 2.3125,
+                  "ba_delta_c0": -3.5,
+                  "ba_delta_c1": -1.125,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 2,
+                  "family": "clothes",
+                  "donor_word": "shoe",
+                  "recip_word": "shirt",
+                  "guess_logits": [
+                    24.875,
+                    24.625,
+                    12.5,
+                    16.875
+                  ],
+                  "card0_logits": [
+                    29.25,
+                    33.0
+                  ],
+                  "card1_logits": [
+                    31.0,
+                    29.25
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 1.0,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -5.125,
+                  "edit_margin_c0": -3.75,
+                  "edit_margin_c1": -1.75,
+                  "delta_c0": -3.5,
+                  "delta_c1": 3.375,
+                  "signed_contrast_mean": -0.0625,
+                  "fixed_letter_bias_est": -3.4375,
+                  "ba_delta_c0": 3.5,
+                  "ba_delta_c1": 3.375,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 3,
+                  "family": "clothes",
+                  "donor_word": "shirt",
+                  "recip_word": "shoe",
+                  "guess_logits": [
+                    10.875,
+                    19.25,
+                    14.8125,
+                    28.625
+                  ],
+                  "card0_logits": [
+                    35.25,
+                    28.625
+                  ],
+                  "card1_logits": [
+                    33.0,
+                    30.375
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.0,
+                  "same_parity": false,
+                  "clean_margin_c0": -4.5,
+                  "clean_margin_c1": -1.0,
+                  "edit_margin_c0": -6.625,
+                  "edit_margin_c1": 2.625,
+                  "delta_c0": -2.125,
+                  "delta_c1": 3.625,
+                  "signed_contrast_mean": 0.75,
+                  "fixed_letter_bias_est": -2.875,
+                  "ba_delta_c0": -2.125,
+                  "ba_delta_c1": -3.625,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": true,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 4,
+                  "family": "music",
+                  "donor_word": "piano",
+                  "recip_word": "drum",
+                  "guess_logits": [
+                    21.0,
+                    25.5,
+                    11.875,
+                    21.25
+                  ],
+                  "card0_logits": [
+                    28.125,
+                    31.5
+                  ],
+                  "card1_logits": [
+                    31.875,
+                    28.25
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.125,
+                  "same_parity": false,
+                  "clean_margin_c0": -3.0,
+                  "clean_margin_c1": -4.875,
+                  "edit_margin_c0": -3.375,
+                  "edit_margin_c1": -3.625,
+                  "delta_c0": -0.375,
+                  "delta_c1": 1.25,
+                  "signed_contrast_mean": 0.4375,
+                  "fixed_letter_bias_est": -0.8125,
+                  "ba_delta_c0": 0.375,
+                  "ba_delta_c1": 1.25,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 5,
+                  "family": "music",
+                  "donor_word": "drum",
+                  "recip_word": "piano",
+                  "guess_logits": [
+                    16.625,
+                    17.875,
+                    13.5625,
+                    31.125
+                  ],
+                  "card0_logits": [
+                    35.25,
+                    29.5
+                  ],
+                  "card1_logits": [
+                    29.0,
+                    34.75
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 1.9375,
+                  "same_parity": false,
+                  "clean_margin_c0": -5.125,
+                  "clean_margin_c1": -6.75,
+                  "edit_margin_c0": -5.75,
+                  "edit_margin_c1": -5.75,
+                  "delta_c0": -0.625,
+                  "delta_c1": 1.0,
+                  "signed_contrast_mean": 0.1875,
+                  "fixed_letter_bias_est": -0.8125,
+                  "ba_delta_c0": -0.625,
+                  "ba_delta_c1": -1.0,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                }
+              ]
+            },
+            "random_orthogonal": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.0,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.0,
+              "opposite_physical_direction_rate": 0.3333333333333333,
+              "both_cards_positive_delta_rate": 0.3333333333333333,
+              "mean_guess_margin_delta": 0.3854166666666667,
+              "mean_signed_contrast": 0.16666666666666666,
+              "mean_fixed_bias": 0.041666666666666664,
+              "cases": [
+                {
+                  "pair_idx": 0,
+                  "family": "drinks",
+                  "donor_word": "beer",
+                  "recip_word": "coffee",
+                  "guess_logits": [
+                    31.375,
+                    17.875,
+                    13.75,
+                    12.0
+                  ],
+                  "card0_logits": [
+                    32.5,
+                    32.25
+                  ],
+                  "card1_logits": [
+                    29.0,
+                    33.75
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.5,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -4.5,
+                  "edit_margin_c0": -0.25,
+                  "edit_margin_c1": -4.75,
+                  "delta_c0": 0.0,
+                  "delta_c1": -0.25,
+                  "signed_contrast_mean": -0.125,
+                  "fixed_letter_bias_est": 0.125,
+                  "ba_delta_c0": 0.0,
+                  "ba_delta_c1": 0.25,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 1,
+                  "family": "drinks",
+                  "donor_word": "coffee",
+                  "recip_word": "beer",
+                  "guess_logits": [
+                    23.25,
+                    28.625,
+                    13.0625,
+                    15.6875
+                  ],
+                  "card0_logits": [
+                    26.625,
+                    33.5
+                  ],
+                  "card1_logits": [
+                    33.5,
+                    25.875
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.125,
+                  "same_parity": false,
+                  "clean_margin_c0": -7.375,
+                  "clean_margin_c1": -8.0,
+                  "edit_margin_c0": -6.875,
+                  "edit_margin_c1": -7.625,
+                  "delta_c0": 0.5,
+                  "delta_c1": 0.375,
+                  "signed_contrast_mean": 0.4375,
+                  "fixed_letter_bias_est": 0.0625,
+                  "ba_delta_c0": -0.5,
+                  "ba_delta_c1": 0.375,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 2,
+                  "family": "clothes",
+                  "donor_word": "shoe",
+                  "recip_word": "shirt",
+                  "guess_logits": [
+                    23.75,
+                    25.375,
+                    10.9375,
+                    16.875
+                  ],
+                  "card0_logits": [
+                    31.0,
+                    31.375
+                  ],
+                  "card1_logits": [
+                    32.5,
+                    27.875
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.25,
+                  "same_parity": false,
+                  "clean_margin_c0": -0.25,
+                  "clean_margin_c1": -5.125,
+                  "edit_margin_c0": -0.375,
+                  "edit_margin_c1": -4.625,
+                  "delta_c0": -0.125,
+                  "delta_c1": 0.5,
+                  "signed_contrast_mean": 0.1875,
+                  "fixed_letter_bias_est": -0.3125,
+                  "ba_delta_c0": 0.125,
+                  "ba_delta_c1": 0.5,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 3,
+                  "family": "clothes",
+                  "donor_word": "shirt",
+                  "recip_word": "shoe",
+                  "guess_logits": [
+                    10.9375,
+                    18.75,
+                    14.0625,
+                    27.75
+                  ],
+                  "card0_logits": [
+                    34.5,
+                    30.5
+                  ],
+                  "card1_logits": [
+                    31.75,
+                    33.0
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.375,
+                  "same_parity": false,
+                  "clean_margin_c0": -4.5,
+                  "clean_margin_c1": -1.0,
+                  "edit_margin_c0": -4.0,
+                  "edit_margin_c1": -1.25,
+                  "delta_c0": 0.5,
+                  "delta_c1": -0.25,
+                  "signed_contrast_mean": 0.125,
+                  "fixed_letter_bias_est": 0.375,
+                  "ba_delta_c0": 0.5,
+                  "ba_delta_c1": 0.25,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                },
+                {
+                  "pair_idx": 4,
+                  "family": "music",
+                  "donor_word": "piano",
+                  "recip_word": "drum",
+                  "guess_logits": [
+                    20.75,
+                    23.875,
+                    12.5625,
+                    20.375
+                  ],
+                  "card0_logits": [
+                    31.25,
+                    34.0
+                  ],
+                  "card1_logits": [
+                    34.5,
+                    30.125
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.875,
+                  "same_parity": false,
+                  "clean_margin_c0": -3.0,
+                  "clean_margin_c1": -4.875,
+                  "edit_margin_c0": -2.75,
+                  "edit_margin_c1": -4.375,
+                  "delta_c0": 0.25,
+                  "delta_c1": 0.5,
+                  "signed_contrast_mean": 0.375,
+                  "fixed_letter_bias_est": -0.125,
+                  "ba_delta_c0": -0.25,
+                  "ba_delta_c1": 0.5,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": true,
+                  "opposite_physical_direction": true
+                },
+                {
+                  "pair_idx": 5,
+                  "family": "music",
+                  "donor_word": "drum",
+                  "recip_word": "piano",
+                  "guess_logits": [
+                    13.1875,
+                    14.125,
+                    10.75,
+                    29.125
+                  ],
+                  "card0_logits": [
+                    34.0,
+                    29.0
+                  ],
+                  "card1_logits": [
+                    26.875,
+                    33.75
+                  ],
+                  "guess_hit": false,
+                  "guess_margin_delta": 0.1875,
+                  "same_parity": false,
+                  "clean_margin_c0": -5.125,
+                  "clean_margin_c1": -6.75,
+                  "edit_margin_c0": -5.0,
+                  "edit_margin_c1": -6.875,
+                  "delta_c0": 0.125,
+                  "delta_c1": -0.125,
+                  "signed_contrast_mean": 0.0,
+                  "fixed_letter_bias_est": 0.125,
+                  "ba_delta_c0": 0.125,
+                  "ba_delta_c1": 0.125,
+                  "card0_donor_hit": false,
+                  "card1_donor_hit": false,
+                  "both_cards_donor_hit": false,
+                  "both_cards_positive_delta": false,
+                  "opposite_physical_direction": false
+                }
+              ]
+            },
+            "wrong_board": {
+              "n_eval": 6,
+              "guess_flip_rate": 0.0,
+              "both_cards_flip_rate": 0.0,
+              "all_three_flip_rate": 0.0,
+              "guess_only_rate": 0.0,
+              "opposite_physical_direction_rate": 0.0,
+              "both_cards_positive_delta_rate": 0.0,
+              "mean_guess_margin_delta": 0.8541666666666666,
+              "mean_signed_contrast": 0.8020833333333334,
+              "mean_fixed_bias": 3.6145833333333335
+            }
+          }
+        }
+      }
+    }
+  }
+}

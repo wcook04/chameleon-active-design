@@ -37,7 +37,9 @@ def family_mean(values):
 
 def probs(logits):
     values = {k: math.exp(z - max(logits.values())) for k, z in logits.items()}
-    total = sum(values.values())
+    # Built-in float summation changed in Python 3.12. One ulp near p=1
+    # can affect the reported digits of the very small loss -log(p).
+    total = math.fsum(values.values())
     return {k: value / total for k, value in values.items()}
 
 

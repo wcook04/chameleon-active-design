@@ -31,9 +31,11 @@ After a complete rerun, `python scripts/last_word/food_replay.py --pack "$OUT" -
 
 ### Item-level payouts and the Fish check
 
+The portable audit accepts both Food pilot archives. It checks the hashes of the raw scores and rendered reports exactly. If a recomputed analysis differs at the byte level, it first verifies the [reference analyses](../results/data/rescue_reference.json) against the original SHA-256 digests. All keys, labels, decisions, types and integer counts must agree. Only derived floating-point values allow rounding differences, with relative tolerance 1e-12 and absolute tolerance 1e-15. The frozen collection script retains its stricter byte-for-byte mode for the original environment.
+
 [Current design](../docs/last-word/stakes-pilot.md#rerun-with-a-payout-beside-each-answer) · [Prepare or collect](last_word/rescue_table.py) · [Compare positions and replay](last_word/rescue_table_analysis.py)
 
-[Replay the completed comparison](last_word/rescue_table_audit.py) from the [saved scores](../results/data/rescue_table.json) and [earlier archive](../results/data/rescue_stakes.json) with Python and NumPy. This regenerates the answer key, verifies the original analysis and report hashes and prints the [additional diagnostics](../docs/last-word/stakes-pilot.md#why-did-fish-win). The depth calculation uses saved projections for the printed and Pizza–Cake exchange pairs.
+[Replay the completed comparison](last_word/rescue_table_audit.py) from the [saved scores](../results/data/rescue_table.json) and [earlier archive](../results/data/rescue_stakes.json) with Python and NumPy. This regenerates the answer key, checks the analysis against the original hashes and prints the [additional diagnostics](../docs/last-word/stakes-pilot.md#why-did-fish-win). The depth calculation uses saved projections for the printed and Pizza–Cake exchange pairs.
 
     python scripts/last_word/rescue_table_audit.py results/data/rescue_table.json
 
@@ -57,7 +59,7 @@ python scripts/last_word/rescue_table_analysis.py "$OUT" --replay
 To reproduce the [reported comparisons](../docs/last-word/stakes-pilot.md#what-qwen-actually-chose) from the repository, run the following from the root. This needs no model weights or external run directory.
 
 ```sh
-python scripts/last_word/rescue_readout.py results/data/rescue_stakes.json --replay
+python scripts/last_word/rescue_table_audit.py results/data/rescue_stakes.json
 ```
 
 For fresh inference, use the local BF16 Qwen3-4B checkpoint, MLX and the same tokenizer. Set `QWEN4` to the checkpoint and `OUT` to a new external run directory. The collector checks the prepared input digest, keeps the main answer key separate and resumes verified checkpoints when called again with the same inputs. Reading out the saved states for the first time requires the tied embedding matrix.

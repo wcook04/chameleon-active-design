@@ -6,7 +6,7 @@ Start with [the day-run evidence](day_run/README.md) for the main paper. It incl
 
 **Speaker pilots.** [Prompts, sampled paths and gate checks](data/speaker_draws.json) · [What reached the table](../docs/last-word/copy-context.md#what-the-players-tried-to-say) · [Replay](../scripts/last_word/speaker_replay.py).
 
-**Payouts beside each answer.** [Food rerun](data/rescue_table.json) contains prompts, terminated scores, original report hashes and selected output projections at eleven depths. The two Food archives together support the [offline comparison](../scripts/README.md#item-level-payouts-and-the-fish-check). [Row order and incentives](../docs/last-word/stakes-pilot.md#why-did-fish-win)
+**Payouts beside each answer.** [Food rerun](data/rescue_table.json) contains prompts, terminated scores, original report hashes and selected output projections at eleven depths. The [reference analyses](data/rescue_reference.json) preserve both original analysis hashes for comparison across platforms. The two Food archives together support the [offline comparison](../scripts/README.md#item-level-payouts-and-the-fish-check). [Row order and incentives](../docs/last-word/stakes-pilot.md#why-did-fish-win)
 
 **Original final-guess calibration.** The [Food incentive archive](data/rescue_stakes.json) contains the input manifest and complete answer scores. [Findings and limitations](../docs/last-word/stakes-pilot.md#what-qwen-actually-chose) · [CPU replay](../scripts/README.md#final-guess-and-model-retirement). This test supplied explicit odds. No table played a round.
 

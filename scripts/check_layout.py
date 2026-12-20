@@ -95,6 +95,7 @@ REQUIRED = {
     "docs/last-word/copying.md",
     "docs/last-word/informed-play.md",
     "results/data/cell_pilot.json",
+    "results/data/rescue_reference.json",
     "results/data/rescue_stakes.json",
     "results/data/rescue_table.json",
     "src/chameleon_active_design/informed_play.py",

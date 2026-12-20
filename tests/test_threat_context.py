@@ -401,7 +401,7 @@ class FinalGuessReadoutTests(unittest.TestCase):
         archive = (
             Path(__file__).resolve().parents[1] / "results/data/rescue_stakes.json"
         )
-        result = readout.replay_archive(archive)
+        result = audit.restore_stakes(archive)
         pairs = readout.paired_checks(result)
         self.assertEqual(
             pairs["zero_bonus"], dict(pairs=8, top_changed=8, greedy_changed=8)
@@ -416,6 +416,37 @@ class FinalGuessReadoutTests(unittest.TestCase):
         self.assertEqual(result["control_groups"]["arithmetic"]["greedy_outside"], 10)
         self.assertLess(result["control_groups"]["arithmetic"]["mass"], 1e-18)
         self.assertLess(max(abs(x["difference"]) for x in result["checks"]), 6e-6)
+
+    def test_archive_uses_only_hash_verified_reference_and_tolerates_roundoff(self):
+        base = audit.ROOT / "results/data"
+        for name in ("stakes", "table"):
+            data = run.load(base / f"rescue_{name}.json")
+            result = run.load(base / "rescue_reference.json")[name]
+            # A one-ulp change is enough to break the serialized analysis hash.
+            row = result["rows"][0]
+            row["mass"] = float(np.nextafter(row["mass"], 0.0))
+            if name == "stakes":
+                original = audit.restore_stakes(base / "rescue_stakes.json")
+                report = readout.report(original)
+                score_key = "scores_sha256"
+            else:
+                with TemporaryDirectory() as tmp:
+                    original = audit.restore(data, Path(tmp))
+                report = table_analysis.render_report(original)
+                score_key = "scores"
+            audit.verify_summary(name, result, data, report)
+            with self.assertRaisesRegex(ValueError, "rendered report"):
+                audit.verify_summary(name, result, data, report + " ")
+            with self.assertRaisesRegex(ValueError, "reference"):
+                audit.verify_summary(name, result, dict(data, analysis_sha256="changed"), report)
+            with self.assertRaisesRegex(ValueError, score_key):
+                audit.verify_summary(name, {**result, score_key: "changed"}, data, report)
+            row["mass"] -= 0.001
+            with self.assertRaisesRegex(ValueError, "mass"):
+                audit.verify_summary(name, result, data, report)
+        for a, b in [(True, 1), (0, 1), ("Cake", "Pizza"), ([1], []), ({"a": 0}, {})]:
+            with self.assertRaises(ValueError):
+                audit.compare_values(a, b)
 
 
 class ItemPayoutTests(unittest.TestCase):

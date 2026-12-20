@@ -83,18 +83,79 @@ def project(folder, weights, m, rows):
     )
 
 
+def compare_values(actual, expected, path="analysis"):
+    """Compare JSON values, allowing roundoff only in derived floating-point values."""
+    if type(actual) is not type(expected):
+        raise ValueError(f"{path}: changed type")
+    if isinstance(actual, dict) and actual.keys() == expected.keys():
+        for name, item in actual.items():
+            compare_values(item, expected[name], f"{path}.{name}")
+    elif isinstance(actual, list) and len(actual) == len(expected):
+        for i, (a, b) in enumerate(zip(actual, expected, strict=True)):
+            compare_values(a, b, f"{path}[{i}]")
+    elif isinstance(actual, float):
+        if not (
+            math.isfinite(actual)
+            and math.isclose(actual, expected, rel_tol=1e-12, abs_tol=1e-15)
+        ):
+            raise ValueError(f"{path}: {actual} differs from {expected}")
+    elif actual != expected:
+        raise ValueError(f"{path}: changed value or structure")
+
+
+def verify_summary(name, result, data, report):
+    """Keep the source hashes exact across Python versions and math libraries."""
+
+    def digest(obj):
+        raw = json.dumps(
+            obj, sort_keys=True, ensure_ascii=False, allow_nan=False, indent=2
+        )
+        return hashlib.sha256(raw.encode()).hexdigest()
+
+    if hashlib.sha256(report.encode()).hexdigest() != data["report_sha256"]:
+        raise ValueError(f"{name}: rendered report changed")
+    if digest(result) == data["analysis_sha256"]:
+        return
+    reference = tc.load(ROOT / "results/data/rescue_reference.json")[name]
+    if digest(reference) != data["analysis_sha256"]:
+        raise ValueError(f"{name}: unverified reference analysis")
+    # Re-parse to compare JSON types, including tuple-to-list conversion.
+    # The summary embeds the SHA-256 of the entire original score file.
+    compare_values(json.loads(json.dumps(result, allow_nan=False)), reference)
+
+
+def restore_stakes(path):
+    """Rebuild the older calibration inputs without editing the frozen collector."""
+    data = tc.load(path)
+    with TemporaryDirectory() as tmp:
+        folder = Path(tmp)
+        for name in ("manifest", "scores"):
+            tc.save(folder / f"{name}.json", data[name])
+        inputs = folder / "inputs"
+        inputs.mkdir()
+        with (
+            (inputs / "inputs.jsonl").open("w") as prompts,
+            (inputs / "key.jsonl").open("w") as key,
+        ):
+            for i, case in enumerate(exp.v1.cases()):
+                row = data["manifest"]["rows"][i]
+                prompt = dict(index=i, body=case.pop("body"), ids=row["ids"])
+                print(json.dumps(prompt, ensure_ascii=False), file=prompts)
+                print(json.dumps(dict(index=i, **case), ensure_ascii=False), file=key)
+        result = exp.readout.analyze(folder)
+        verify_summary("stakes", result, data, exp.readout.report(result))
+    return result
+
+
 def restore(data, folder):
     for name in ("manifest", "scores"):
         tc.save(folder / f"{name}.json", data[name])
     tc.save(folder / "key.json", [exp.key(c) for c in exp.cases()])
     result = analysis.analyze(folder)
     tc.save(folder / "analysis.json", result)
-    report = analysis.render_report(result).encode()
-    if (
-        tc.digest(folder / "analysis.json") != data["analysis_sha256"]
-        or hashlib.sha256(report).hexdigest() != data["report_sha256"]
-        or analysis.render_report(tc.load(folder / "analysis.json")).encode() != report
-    ):
+    report = analysis.render_report(result)
+    verify_summary("table", result, data, report)
+    if analysis.render_report(tc.load(folder / "analysis.json")) != report:
         raise ValueError("Archived Food comparison failed replay")
     return result
 
@@ -307,6 +368,10 @@ def main():
                 data, f, allow_nan=False, ensure_ascii=False, separators=(",", ":")
             )
     data = tc.load(args.archive)
+    if data["manifest"]["protocol"] == exp.capture.PROTOCOL:
+        result = restore_stakes(args.archive)
+        print(json.dumps(exp.readout.paired_checks(result), indent=2))
+        return
     with TemporaryDirectory() as tmp:
         result = restore(data, Path(tmp))
     print(json.dumps(audit(result, data), allow_nan=False, indent=2))
